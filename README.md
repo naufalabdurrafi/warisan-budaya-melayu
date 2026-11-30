@@ -31,24 +31,28 @@ Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepu
 Dosen pengampu: Berta Erwin SLAM, S.T., M.Kom. dan Rifaldi Herikson, M.Kom.
 
 ## Fitur
-
-Daftar fitur dapat berubah setelah hasil survei dan analisis kebutuhan.
+Daftar fitur disusun dari hasil survei (35 responden) dan kebutuhan tugas.
 
 - [ ] Navigasi responsif dengan menu hamburger (Beranda)
-- [ ] Halaman kategori budaya (6 halaman)
+- [ ] Enam halaman kategori budaya yang saling terhubung, dengan seni pertunjukan, sejarah dan tokoh, dan kuliner menonjol di Beranda
 - [ ] Popup foto pada galeri (Kuliner)
 - [ ] Pantun acak (Bahasa dan pantun)
 - [ ] Accordion atau "baca selengkapnya" (Sejarah dan tokoh)
 - [ ] Pencarian atau urutan daftar (Tempat bersejarah)
-- [ ] Filter kategori (Seni pertunjukan)
+- [ ] Filter kategori tari, musik, dan teater (Seni pertunjukan)
 - [ ] Kuis berskor (Kuis)
 - [ ] Form saran dengan validasi (Kuis dan form saran)
+- [ ] Bagian "Sumber" di setiap halaman
+
+Konten tambahan jika waktu cukup: resep dan asal-usul kuliner khas, tahapan upacara adat pernikahan.
 
 Centang saat fitur selesai.
 
 ## Teknologi
 
 HTML, CSS, dan JavaScript murni. Desain di Figma. Dikelola dengan Git dan GitHub.
+
+Bahasa Website: Indonesia.
 
 ## Struktur File
 
@@ -96,6 +100,9 @@ Tidak perlu instalasi tambahan karena proyek ini tidak memakai framework atau li
 - Satu halaman HTML dikerjakan satu orang. Perubahan di navbar, footer, atau CSS global diminta lewat Issue ke koordinator.
 - Commit dengan awalan `feat:`, `fix:`, `style:`, `docs:`, atau `content:`.
 - Kerja di branch masing-masing, lalu gabungkan lewat pull request yang ditinjau koordinator.
+- Halaman baru dibuat dengan menyalin `html/tamplate.html`. Bagian header dan footer tidak boleh diubah.
+- Setiap halaman memiliki bagian "Sumber" dan foto diberi teks alt.
+- Tampilan diuji di lebar 360px (HP) dan 1366px (laptop).
 
 ## Sumber Konten
 
@@ -105,4 +112,4 @@ Daftar sumber teks dan foto (diisi bertahap oleh tiap anggota untuk halamannya).
 
 - [Analisis kebutuhan](docs/analisis-kebutuhan.md)
 - [Kontribusi tim](docs/kontribusi.md)
-- [Sitemap dan wireframe](https://www.figma.com/design/KQbnFEPJpNIjmKpY6u2cTF/Web-Warisan-Budaya-KEPRI?node-id=0-1&t=nQxGjCYnHrFdNzQG-1)
+- [Sitemap dan wireframe](https://www.figma.com/design/KQbnFEPJpNIjmKpY6u2cTF/Wireframe-Warisan-Budaya-KEPRI?node-id=0-1&p=f&t=nNbcjjzlKXDCrFxa-0)
