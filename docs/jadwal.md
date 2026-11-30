@@ -24,6 +24,6 @@ Presentasi: **17 Desember 2026** (pertemuan 15). Semua luaran ditargetkan siap *
 | 16 Des  | Semua luaran siap                              |
 | 17 Des  | Pertemuan 15: presentasi                       |
 
-## Rapat rutin (Selasa dan Jumat, maksimal 30 menit)
+## Rapat rutin
 
-24 Nov, 27 Nov, 1 Des, 4 Des, 8 Des, 11 Des, 15 Des. Jadwal dapat disesuaikan.
+jadwal rapat ditentukan saat akan rapat dan diumumkan di grup.
