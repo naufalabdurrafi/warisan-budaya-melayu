@@ -30,6 +30,10 @@
 - CSS dan JS dipisah per halaman. `style.css` dan `script.js` hanya untuk bagian global.
 - Foto dikecilkan sebelum di-commit, diberi nama kebab-case, dan punya teks alt.
 - Teks ditulis ulang dengan kata sendiri. Foto milik sendiri atau berlisensi bebas, dan sumber dicatat.
+- Bahasa website: Indonesia.
+- Halaman baru dibuat dari `html/tamplate.html`. Header dan footer tidak diubah.
+- Setiap halaman memiliki bagian "Sumber" untuk teks dan foto.
+- Tampilan diuji di lebar 360px dan 1366px.
 
 ## Laporan dan jurnal
 
@@ -40,7 +44,8 @@
 
 ## Komunikasi
 
+- Jam rapat ditentukan saat akan rapat dan diumumkan di grup. Tidak ada pencatat khusus.
 - Pesan di grup dibalas maksimal 24 jam.
 - Kendala disampaikan sejak dini, bukan di hari tenggat.
 - Kalau ada yang tidak bisa mengerjakan tugasnya: diingatkan di grup, dibicarakan di rapat, lalu tugas dialihkan atau dibantu anggota lain.
-- Keputusan penting dicatat di notulen, bukan hanya di chat.
+- Keputusan penting dicatat oleh koordinator di notulen, bukan hanya di chat.
