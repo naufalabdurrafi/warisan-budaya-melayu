@@ -6,12 +6,12 @@ yang diisi pada tahap ke-2 (27-30 November 2026).
 | Bagian                      | Penanggung jawab | Status                       |
 | --------------------------- | ---------------- | ---------------------------- |
 | 1. Tujuan dan pengguna      | Naufal           | Terisi dari README           |
-| 2. Metode survei            | Tara             | Belum                        |
-| 3. Hasil survei             | Tara             | Belum                        |
+| 2. Metode survei            | Tara             | sudah                        |
+| 3. Hasil survei             | Tara             | sudah                        |
 | 4. Analisis kompetitor      | Bagas            | Belum                        |
 | 5. Persona                  | Bagas            | Belum                        |
-| 6. Kebutuhan fungsional     | Tara             | Draf awal, perlu disesuaikan |
-| 7. Kebutuhan non-fungsional | Tara             | Draf awal, perlu disesuaikan |
+| 6. Kebutuhan fungsional     | Tara             | sudah                        |
+| 7. Kebutuhan non-fungsional | Tara             | sudah                        |
 
 Hint: Gantilah tulisan '(isi)' di bawah ini dengan data yang ditemukan dari hasil survei, analisis kompetitor, persona, dan kebutuhan website
 Warisan Budaya Melayu Kepulauan Riau.
@@ -30,40 +30,49 @@ Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepu
 ## 2. Metode Survei
 
 - Alat: Google Form
-- Tanggal Penyebaran: (isi) sampai (isi) 2026
-- Media Penyebaran: (isi, misalnya grup kampus dan media sosial)
-- Jumlah Responden: (isi)
-- Pertanyaan: (isi)
+- Tanggal Penyebaran: 23 november 2026
+- Media Penyebaran: whatsap
+- Jumlah Responden: 35 orang
+- Pertanyaan: 35 
 
 ## 3. Hasil Survei
 
-Masukkan disini persentase dari tab Tanggapan, lalu masukkan juga disini tautan atau link formnya.
+Survei dilakukan melalui Google Form dan diisi oleh 35 responden. Link from: https://docs.google.com/forms/d/e/1FAIpQLSfkT2jPStwx8djUC0yc-_y72JdT45Rg3qHMoamAxYhjmpnIBA/viewform?usp=header
 
 ### 3.1 Profil Responden
 
-| Aspek         | Hasil |
-| ------------- | ----- |
-| Usia          | (isi) |
-| Jenis kelamin | (isi) |
-| Status        | (isi) |
-| Domisili      | (isi) |
+| Kategori         | Jawaban         | Jumlah | Persentase |
+| -------------    | --------        |
+| Usia             | < 17 tahun      | 1      | 2,9%       |
+                   | 17 - 20 tahun   | 28     | 80,0%      |
+                   | 21 - 30 tahun   | 6      | 17,1%      |  
+| Jenis kelamin    | Perempuan       | 14     | 40,0%      |
+                   | Laki - Laki     | 21     | 60,0%      | 
+| Status           | Mahasiswa       | 26     | 74,3%      |
+                   | Pekerja         | 6      | 17,1%      |
+                   | Pelajar         | 1      | 2,9%       |
+                   | Lainnya         | 2      | 5,7%       |
+| Domisili         | Tanjung Pinang  | 22     | 62,9%      |
+                   | Batam           |        | 14,3%      |
+                   |Karimun          |        | 5,7%       |
+                   |Kinajng Kota     |        | 5,7%       |   
+                   |Lainnya          |        | 11,4%      | 
 
 ### 3.2 Kebiasaan dan Kebutuhan
 
-| Pertanyaan                                      | Jawaban terbanyak | Persentase |
-| ----------------------------------------------- | ----------------- | ---------- |
-| Seberapa sering mencari informasi budaya Melayu | (isi)             | (isi)      |
-| Media yang paling sering dipakai                | (isi)             | (isi)      |
-| Topik yang paling menarik                       | (isi)             | (isi)      |
-| Kesulitan utama                                 | (isi)             | (isi)      |
-| Perangkat yang paling sering dipakai            | (isi)             | (isi)      |
-| Gaya tampilan yang disukai                      | (isi)             | (isi)      |
-| Fitur yang paling dibutuhkan                    | (isi)             | (isi)      |
+| Pertanyaan                                      | Jawaban terbanyak                   | Persentase                 |
+| ----------------------------------------------- | -----------------                   | ----------                 |
+| Seberapa sering mencari informasi budaya Melayu | Jarang                              | 54,3%  (19 responden)      |
+| Media yang paling sering dipakai                | google                              |60%     (21responden)       |
+| Topik yang paling menarik                       | seni pertunjukan (tari,musik,teater)|40%     (14responden)       |
+| Kesulitan utama                                 | tidak lengkap                       |31,4%   (11responden)       |
+| Perangkat yang paling sering dipakai            | Smartphone                          |88,6%   (31responden)       |
+| Gaya tampilan yang disukai                      | modern dan tradsional               |57,1%   (20responden)       |
+| Fitur yang paling dibutuhkan                    | konten budaya terstruktur & lengkap | 60%    (21responden)       |
 
 ### 3.3 Temuan Utama
 
-Tulis 5-7 kalimat: perangkat yang dominan, kesulitan terbesar, topik paling diminati,
-gaya tampilan favorit, dan fitur yang paling diminta.
+urvei terhadap 35 responden, perangkat yang paling dominan digunakan untuk mengakses informasi adalah smartphone sebesar 88,6% (31 responden), sedangkan penggunaan laptop atau PC hanya sebesar 14,3% (5 responden). Sebagian besar responden masih jarang (54,3%) atau tidak pernah (11,4%) mencari informasi budaya Melayu, dengan Google (60%) dan Instagram/TikTok (31,4%) sebagai media pencarian utama. Kesulitan terbesar yang dialami saat mencari informasi adalah materi yang tidak lengkap atau tidak akurat sebesar 31,4% (11 responden) serta ketersediaan informasi yang terlalu sedikit sebesar 28,6% (10 responden). Untuk topik konten, tiga kategori yang paling diminati responden secara berurutan adalah seni pertunjukan sebesar 40% (14 responden), sejarah dan tokoh sebesar 34,3% (12 responden), serta kuliner sebesar 20% (7 responden). Dari segi visual, gaya tampilan favorit responden adalah perpaduan desain modern dan motif tradisional Melayu sebesar 57,1% (20 responden), disusul gaya tradisional bermotif Melayu sebesar 31,4% (11 responden). Adapun fitur dan elemen yang paling banyak diminta responden pada kolom saran meliputi penyajian konten yang ringkas, lengkap, dan akurat, galeri foto nyata beresolusi baik, serta fitur interaktif.
 
 (isi)
 
@@ -113,15 +122,16 @@ Prioritas: Tinggi, Sedang, Rendah.
 
 | Kode  | Kebutuhan                                          | Halaman             | Dasar dari survei | Prioritas |
 | ----- | -------------------------------------------------- | ------------------- | ----------------- | --------- |
-| KF-01 | Navigasi responsif dengan menu hamburger           | Semua               | (isi)             | Tinggi    |
-| KF-02 | Enam halaman kategori budaya yang saling terhubung | Semua               | (isi)             | Tinggi    |
-| KF-03 | Galeri foto dengan popup                           | Kuliner             | (isi)             | Sedang    |
-| KF-04 | Pantun acak                                        | Bahasa dan pantun   | (isi)             | Sedang    |
-| KF-05 | Accordion atau "baca selengkapnya"                 | Sejarah dan tokoh   | (isi)             | Sedang    |
-| KF-06 | Pencarian atau urutan daftar                       | Tempat bersejarah   | (isi)             | Sedang    |
-| KF-07 | Filter kategori                                    | Seni pertunjukan    | (isi)             | Sedang    |
-| KF-08 | Kuis berskor                                       | Kuis                | (isi)             | Tinggi    |
-| KF-09 | Form saran dengan validasi                         | Kuis dan form saran | (isi)             | Sedang    |
+| KF-01 | Navigasi responsif dengan menu hamburger           | Semua               | Survei: 88,6% memakai smartphone 
+dan 14,3% memakai laptop/PC; saran navigasi yang mudah digunakan                                       | Tinggi    |
+| KF-02 | Enam halaman kategori budaya yang saling terhubung | Semua               | Survei: seni pertunjukan 40%, sejarah dan tokoh 34,3%, kuliner 20%, tempat bersejarah 11,4%, bahasa dan pantun 2,9%; saran resep & upacara adat                       | Tinggi    |
+| KF-03 | Galeri foto dengan popup                           | Kuliner             | Saran: 3 responden meminta lebih banyak gambar, 1 di antaranya mengeluhkan foto asli budaya sulit ditemukan                                                           | Sedang    |
+| KF-04 | Pantun acak                                        | Bahasa dan pantun   | Ketentuan tugas (fitur JavaScript interaktif); 1 responden (2,9%) meminati topik bahasa dan pantun                                                                       | Sedang    |
+| KF-05 | Accordion atau "baca selengkapnya"                 | Sejarah dan tokoh   | Survei: 74,3% mahasiswa; 77,1% terkendala info tidak lengkap/akurat (31,4%) dan info sedikit (28,6%); saran info ringkas & tidak bertele-tele                       | Sedang    |
+| KF-06 | Pencarian atau urutan daftar                       | Tempat bersejarah   | Ketentuan tugas (fitur JavaScript interaktif); survei: 2 responden (5,7%) mengeluh informasi tersebar di banyak tempat                                                    | Sedang    |
+| KF-07 | Filter kategori                                    | Seni pertunjukan    |Survei: seni pertunjukan merupakan topik paling diminati (40%); ketentuan tugas (fitur JavaScript interaktif)                                                          | Sedang    |
+| KF-08 | Kuis berskor                                       | Kuis                | Ketentuan tugas (fitur JavaScript interaktif); survei: 80% responden berusia 17–20 tahun dan 1 responden meminta website interaktif                               | Tinggi    |
+| KF-09 | Form saran dengan validasi                         | Kuis dan form saran | Ketentuan tugas (fitur JavaScript interaktif); survei: 80% responden berusia 17–20 tahun dan 1 responden meminta website interaktif                               | Sedang    |
 
 ## 7. Kebutuhan non-fungsional
 
