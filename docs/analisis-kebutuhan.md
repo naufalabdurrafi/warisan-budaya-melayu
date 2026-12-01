@@ -1,4 +1,4 @@
-#Analisis Kebutuhan Website Warisan Budaya Melayu Kepualaun Riau
+# Analisis Kebutuhan Website Warisan Budaya Melayu Kepulauan Riau
 
 Dokumen ini berisi hasil survei, analisis kompetitor, persona, dan kebutuhan website Warisan Budaya Melayu Kepualauan Riau
 yang diisi pada tahap ke-2 (27-30 November 2026).
@@ -14,7 +14,7 @@ yang diisi pada tahap ke-2 (27-30 November 2026).
 | 7. Kebutuhan non-fungsional | Tara             | Draf awal, perlu disesuaikan |
 
 Hint: Gantilah tulisan '(isi)' di bawah ini dengan data yang ditemukan dari hasil survei, analisis kompetitor, persona, dan kebutuhan website
-Warisan Budaya Melayu Kepualuan Riau.
+Warisan Budaya Melayu Kepulauan Riau.
 
 ## 1. Tujuan dan Pengguna
 
