@@ -2,14 +2,15 @@
 
 ## Penyimpanan
 
-| Jenis file                      | Disimpan di                    |
-| ------------------------------- | ------------------------------ |
-| Kode (HTML, CSS, JS)            | GitHub                         |
-| Foto final yang dipakai website | GitHub, folder `assets/images` |
-| Foto mentah dan bahan riset     | Google Drive                   |
-| Laporan Word dan slide          | Google Drive                   |
-| Sitemap dan wireframe           | Figma, ekspor PDF ke Drive     |
-| Daftar bug                      | GitHub Issues                  |
+| Jenis file                      | Disimpan di                                 |
+| ------------------------------- | ------------------------------------------- |
+| Kode (HTML, CSS, JS)            | GitHub                                      |
+| Foto final yang dipakai website | GitHub, folder `assets/images/nama-halaman` |
+| Foto mentah dan bahan riset     | Google Drive                                |
+| Laporan Word dan slide          | Google Drive                                |
+| Sitemap dan wireframe           | Figma, ekspor PDF ke Drive                  |
+| Daftar bug                      | GitHub Issues                               |
+| Jurnal dan bahan landasan teori | Google Drive                                |
 
 ## Aturan GitHub
 
@@ -21,6 +22,7 @@
 - Commit kecil dan sering, minimal 3-4 kali per orang per minggu mulai tahap 4.
 - Jangan mengubah file milik orang lain tanpa memberi tahu. Perubahan navbar, footer, atau CSS global diminta lewat Issue ke koordinator.
 - Email Git harus sama dengan email akun GitHub.
+- Untuk dokumen yang diedit bersama (misalnya `docs/analisis-kebutuhan.md`), jalankan `git pull` dulu dan edit hanya bagian milik sendiri, supaya tidak bentrok.
 
 ## Aturan kode
 
@@ -40,7 +42,9 @@
 - Gaya sitasi: APA 7th edition.
 - Jurnal terbit maksimal 5 tahun terakhir (2021-2026). Total 15 jurnal.
 - Pengelola daftar pustaka: Naufal.
-- Bagian laporan diserahkan paling lambat 13 Des dengan nama file seragam, contoh: `Bab4-Implementasi-Kuliner-Dhan.docx`.
+- Bagian laporan diserahkan paling lambat 13 Des dengan nama file seragam `BabX-Judul-Nama.docx`. Nomor dan judul bab disesuaikan dengan template dosen.
+- Jurnal disimpan di Drive dengan nama `NamaBelakang-Tahun-Topik.pdf`.
+- Tiap jurnal dicatat datanya untuk daftar pustaka: nama jurnal, volume, nomor, halaman, dan DOI atau tautan.
 
 ## Komunikasi
 
