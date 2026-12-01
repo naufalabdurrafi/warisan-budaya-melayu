@@ -106,7 +106,7 @@ Tidak perlu instalasi tambahan karena proyek ini tidak memakai framework atau li
 
 ## Sumber Konten
 
-Daftar sumber teks dan foto (diisi bertahap oleh tiap anggota untuk halamannya).
+Daftar sumber diisi bertahap.
 
 ## Dokumen Perancangan
 
