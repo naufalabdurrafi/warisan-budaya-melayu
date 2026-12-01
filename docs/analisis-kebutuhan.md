@@ -29,7 +29,7 @@ Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepu
 
 - Alat: Google Form
 - Tanggal penyebaran: 24 sampai 29 November 2026
-- Media penyebaran: WhatsApp (isi media lain jika ada)
+- Media penyebaran: WhatsApp 
 - Jumlah responden: 35 orang
 - Pertanyaan: 12 pertanyaan, yaitu nama, usia, jenis kelamin, status, domisili, frekuensi mencari informasi,
   media yang digunakan, topik yang menarik, kesulitan utama, perangkat, gaya tampilan, serta saran dan harapan
@@ -82,7 +82,7 @@ jarang (54,3%) atau tidak pernah (11,4%) mencari informasi budaya Melayu, dengan
 beberapa responden meminta penyajian konten yang ringkas, lengkap, dan akurat, galeri foto nyata
 beresolusi baik, serta tampilan yang interaktif.
 
-Tautan grafik: (https://docs.google.com/spreadsheets/d/1qYwSpxg-LnJEROPpgbXpTm0N5oz8QbloEO8qNI1xcyU/edit?gid=0#gid=0)
+Tautan grafik: https://docs.google.com/spreadsheets/d/1qYwSpxg-LnJEROPpgbXpTm0N5oz8QbloEO8qNI1xcyU/edit?gid=0#gid=0
 
 ### 3.4 Keterbatasan Survei
  
@@ -158,6 +158,21 @@ Prioritas: Tinggi, Sedang, Rendah.
 
 ## 8. Daftar fitur final
 
-Diisi setelah bagian 3 sampai 7 selesai. Daftar ini disalin ke README bagian Fitur.
-
-(isi)
+Daftar ini disusun dari kebutuhan fungsional (bagian 6) dan disalin ke README bagian Fitur.
+ 
+| Halaman                                     | Fitur                                                                                  | Kode  | Pengembang |
+| ------------------------------------------- | -------------------------------------------------------------------------------------- | ----- | ---------- |
+| Semua halaman                               | Navigasi responsif dengan menu hamburger                                               | KF-01 | Naufal     |
+| Semua halaman                               | Bagian "Sumber" dan foto dengan teks alt                                               | -     | Semua      |
+| Beranda                                     | Lima kategori budaya dan satu halaman Kuis yang saling terhubung, dengan seni pertunjukan, sejarah dan tokoh, dan kuliner ditonjolkan | KF-02 | Naufal     |
+| Kuliner                                     | Galeri foto dengan popup                                                               | KF-03 | Dhan       |
+| Bahasa dan pantun                           | Pantun acak                                                                            | KF-04 | Fery       |
+| Sejarah dan tokoh                           | Accordion atau "baca selengkapnya"                                                     | KF-05 | Bagas      |
+| Tempat bersejarah                           | Pencarian atau urutan daftar                                                           | KF-06 | Alfin      |
+| Seni pertunjukan                            | Filter kategori tari, musik, dan teater                                                | KF-07 | Gina       |
+| Kuis dan form saran                         | Kuis berskor                                                                           | KF-08 | Tara       |
+| Kuis dan form saran                         | Form saran dengan validasi                                                             | KF-09 | Tara       |
+ 
+**Konten tambahan jika waktu cukup:** resep dan asal-usul kuliner khas (Kuliner), tahapan upacara adat pernikahan (Seni pertunjukan).
+ 
+**Pengembangan lanjutan (tidak dikerjakan pada versi ini):** filter wilayah kabupaten atau kota (diusulkan 1 responden), tombol bagikan ke media sosial.
