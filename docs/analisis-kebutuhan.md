@@ -8,8 +8,8 @@ yang diisi pada tahap ke-2 (27-30 November 2026).
 | 1. Tujuan dan pengguna      | Naufal           | Terisi dari README |
 | 2. Metode survei            | Tara             | Selesai            |
 | 3. Hasil survei             | Tara             | Selesai            |
-| 4. Analisis kompetitor      | Bagas            | Belum              |
-| 5. Persona                  | Bagas            | Belum              |
+| 4. Analisis kompetitor      | Bagas            | Selesai            |
+| 5. Persona                  | Bagas            | Selesai            |
 | 6. Kebutuhan fungsional     | Tara             | Selesai            |
 | 7. Kebutuhan non-fungsional | Tara             | Selesai            |
 | 8. Daftar fitur final       | Naufal           | Selesai            |
