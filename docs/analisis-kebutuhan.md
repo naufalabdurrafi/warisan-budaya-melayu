@@ -12,7 +12,7 @@ yang diisi pada tahap ke-2 (27-30 November 2026).
 | 5. Persona                  | Bagas            | Belum              |
 | 6. Kebutuhan fungsional     | Tara             | Selesai            |
 | 7. Kebutuhan non-fungsional | Tara             | Selesai            |
-| 8. Daftar fitur final       | Naufal           | Belum              |
+| 8. Daftar fitur final       | Naufal           | Selesai            |
 
 ## 1. Tujuan dan Pengguna
 
@@ -95,38 +95,38 @@ Tautan grafik: https://docs.google.com/spreadsheets/d/1qYwSpxg-LnJEROPpgbXpTm0N5
 
 | Website | Tautan | Kelebihan | Kekurangan | Fitur menarik |
 | ------- | ------ | --------- | ---------- | ------------- |
-| (isi)   | (isi)  | (isi)     | (isi)      | (isi)         |
-| (isi)   | (isi)  | (isi)     | (isi)      | (isi)         |
-| (isi)   | (isi)  | (isi)     | (isi)      | (isi)         |
+| Disbud Kepri   | https://disbud.kepriprov.go.id/⁠  | Menyediakan informasi resmi kebudayaan, profil instansi, publikasi, dan layanan informasi.     | Informasi masih berorientasi pada kebutuhan instansi dan belum secara khusus mengelompokkan seluruh informasi budaya Melayu berdasarkan kategori.      | Publikasi, layanan informasi, PPID, dan pencarian.         |
+| Indonesia.travel   | https://www.indonesia.travel/id/id/travel-ideas/heritage/balai-adat-melayu-pulau-penyengat⁠  | Memiliki tampilan menarik, foto destinasi, informasi budaya, serta pilihan bahasa.     | Informasi budaya masih berfokus pada destinasi tertentu dan belum mencakup pengelompokan budaya Melayu Kepulauan Riau secara menyeluruh.      | Galeri foto, pilihan bahasa, pencarian, dan informasi destinasi.         |
+| Warisan Kebudayaan Melayu Kepri   | Website yang sedang dikembangkan  | Berfokus pada pelestarian budaya Melayu Kepulauan Riau dengan informasi yang dikelompokkan berdasarkan kategori.     | Informasi dan fitur masih perlu dikembangkan serta dilengkapi sumber yang terpercaya.      | Kuis, pantun acak, filter, accordion, dan formulir saran.         |
 
-**Kesimpulan.** Apa yang bisa membedakan website kita dari kompetitor:
-(isi)
+**Kesimpulan.** 
+
+Website kelompok kami memiliki fokus khusus pada pengenalan dan pelestarian budaya Melayu Kepulauan Riau. Informasi disusun berdasarkan kategori agar mudah dipahami dan ditemukan. Selain itu, website dilengkapi fitur interaktif seperti kuis, pantun acak, filter, accordion, dan formulir saran sehingga pengunjung dapat memperoleh pengalaman belajar budaya yang lebih menarik.
 
 ## 5. Persona
 
 ### 5.1 Persona 1
 
-| Aspek                       | Isi   |
+| Aspek                       | Keterangan  |
 | --------------------------- | ----- |
-| Nama (rekaan)               | (isi) |
-| Usia dan status             | (isi) |
-| Perangkat                   | (isi) |
-| Kebiasaan mencari informasi | (isi) |
-| Kebutuhan                   | (isi) |
-| Kendala                     | (isi) |
+| Nama                        | Dinda |
+| Usia dan status             | 19 tahun, mahasiswa |
+| Perangkat                   | smartphone |
+| Kebiasaan mencari informasi | Beberapa kali mencari informasi budaya Melayu melalui Instagram dan Tiktok. |
+| Kebutuhan                   | Membutuhkan informasi kuliner Melayu yang mudah ditemukan, lengkap dengan resep dan asal-usul. |
+| Kendala                     | Informasi budaya yang dibutuhkan masih sedikit dan belum mudah ditemukan. |
 
 ### 5.2 Persona 2
 
-| Aspek                       | Isi   |
+| Aspek                       | Keterangan  |
 | --------------------------- | ----- |
-| Nama (rekaan)               | (isi) |
-| Usia dan status             | (isi) |
-| Perangkat                   | (isi) |
-| Kebiasaan mencari informasi | (isi) |
-| Kebutuhan                   | (isi) |
-| Kendala                     | (isi) |
+| Nama (rekaan)               | Rafi  |
+| Usia dan status             | 20 tahun, pekerja |
+| Perangkat                   | smartphone |
+| Kebiasaan mencari informasi | Beberapa kali mencari informasi budaya melayu menggunakan Google. |
+| Kebutuhan                   | Membutuhkan informasi seni pertunjukan Melayu,seperti tari,musik,dan teater, yang dilengkapi gambar agar lebih mudah dipahami. |
+| Kendala                     | Informasi budaya yang tersedia masih sedikit. |
 
-Persona dibuat dari data survei, bukan karangan bebas. Sebutkan data yang mendasarinya.
 
 ## 6. Kebutuhan Fungsional
 
