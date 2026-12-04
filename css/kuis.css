@@ -1,0 +1,54 @@
+:root{
+  --cream:#f6f0cd; --cream-dark:#efe6b4; --blue:#3a78b5; --blue-dark:#2c5f95;
+  --gold:#f1c84b; --ink:#1f2d3d; --ok:#2e8b57; --bad:#c0392b; --white:#fffdf2;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --cream:#f6f0cd; --ink:#1f2d3d; }
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Poppins',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 60px}
+h2.judul{font-family:'Pacifico',cursive;font-weight:400;color:var(--blue);font-size:2rem;margin:0 0 4px}
+.sub{margin:0 0 20px;font-size:.9rem}
+form{border:2px dotted var(--blue);border-radius:8px;padding:20px}
+.soal{margin-bottom:22px;padding:10px;border-radius:8px;border:2px solid transparent}
+.soal p{margin:0 0 8px;font-weight:600;color:var(--blue-dark)}
+.soal label{display:flex;align-items:center;gap:10px;padding:5px 2px;cursor:pointer;font-size:.92rem}
+.soal input{accent-color:var(--blue);width:16px;height:16px}
+.soal.benar{border-color:var(--ok);background:rgba(46,139,87,.08)}
+.soal.salah{border-color:var(--bad);background:rgba(192,57,43,.08)}
+.kunci{display:none;margin-top:6px;font-size:.82rem;font-weight:500}
+.soal.benar .kunci{display:block;color:var(--ok)}
+.soal.salah .kunci{display:block;color:var(--bad)}
+.btn{width:100%;border:0;border-radius:6px;background:var(--blue);color:#fff;font:600 .95rem 'Poppins',sans-serif;padding:11px;cursor:pointer}
+.btn:hover{background:var(--blue-dark)}
+.btn:focus-visible,.tutup:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pesan{min-height:1.4em;margin:0 0 10px;color:var(--bad);font-size:.85rem;font-weight:500}
+
+/* Pop-up hasil */
+.overlay{position:fixed;inset:0;background:rgba(20,30,45,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:10}
+.overlay.buka{display:flex}
+.popup{position:relative;background:var(--cream);border-radius:14px;padding:26px 28px;width:100%;max-width:330px;box-shadow:0 12px 40px rgba(0,0,0,.3);animation:muncul .25s ease-out}
+@keyframes muncul{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.popup{animation:none}}
+.tutup{position:absolute;top:10px;right:12px;border:0;background:none;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--ink)}
+.chip{display:inline-block;background:var(--gold);font-size:.62rem;font-weight:600;padding:2px 10px;border-radius:99px}
+.skor{font-size:3.2rem;font-weight:700;color:var(--blue);margin:6px 0 0;line-height:1.1}
+.garis{width:40px;height:3px;background:var(--gold);margin:8px 0 12px;border:0}
+.terima{font-weight:600;color:var(--blue-dark);font-size:1.1rem;margin:0 0 14px}
+.rekap{display:flex;gap:10px;margin-bottom:16px}
+.rekap div{flex:1;background:var(--white);border-radius:8px;padding:8px 10px;font-size:.78rem}
+.rekap b{display:block;font-size:1.4rem}
+.rekap .b b{color:var(--ok)} .rekap .s b{color:var(--bad)}
+.aksi{display:flex;gap:8px}
+.aksi .btn{padding:9px}
+.btn.alt{background:transparent;color:var(--blue);border:2px solid var(--blue)}
+.btn.alt:hover{background:rgba(58,120,181,.1)}
+
+/* Form saran */
+.saran-judul{margin-top:48px}
+.kotak-saran{border:0;background:var(--white);border-radius:10px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.kotak-saran label{display:block;font-weight:600;font-size:.85rem;color:var(--blue-dark);margin-bottom:4px}
+.kotak-saran input,.kotak-saran textarea{width:100%;font:inherit;font-size:.9rem;padding:9px 10px;margin-bottom:14px;border:1px solid var(--gold);border-radius:6px;background:var(--cream)}
+.kotak-saran textarea{resize:vertical}
+.pesan.sukses{color:var(--ok)}
