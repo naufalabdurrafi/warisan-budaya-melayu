@@ -92,38 +92,38 @@ Tautan grafik: https://docs.google.com/spreadsheets/d/1qYwSpxg-LnJEROPpgbXpTm0N5
 - Beberapa jawaban pada kolom saran tidak serius dan tidak dipakai dalam analisis.
 
 ## 4. Analisis Kompetitor
- 
+
 Bagian ini membandingkan dua website kompetitor dengan website kelompok berdasarkan tujuan, tampilan,
 navigasi, informasi budaya, dan fitur yang tersedia. Dokumentasi tangkapan layar tersedia pada lampiran
 laporan (A.1-A.6 untuk Disbud Kepri dan B.1-B.6 untuk Indonesia.travel).
- 
-| Website | Tautan | Kelebihan | Kekurangan | Fitur menarik |
-| ------- | ------ | --------- | ---------- | ------------- |
-| Disbud Kepri | https://disbud.kepriprov.go.id/ | Memiliki menu navigasi yang tersusun sehingga dapat memilih informasi sesuai kebutuhan; menjadi media informasi resmi instansi pemerintah bidang kebudayaan; memiliki menu publikasi dan layanan untuk menyampaikan informasi kegiatan dan informasi publik bagi masyarakat | Menu dan informasi yang ditampilkan lebih berorientasi pada kebutuhan administrasi dan informasi instansi pemerintah; pengunjung yang ingin mencari informasi budaya tertentu perlu membuka beberapa menu sehingga informasi tidak selalu dapat ditemukan secara langsung | Menu publikasi, layanan online, dan layanan informasi publik melalui PPID |
-| Indonesia.travel (halaman Balai Adat Melayu Pulau Penyengat) | https://www.indonesia.travel/id/id/travel-ideas/heritage/balai-adat-melayu-pulau-penyengat | Foto bangunan Balai Adat Melayu sebagai gambar utama untuk memberikan gambaran kepada pengunjung; navigasi cukup jelas (Destinasi, Pengalaman, Rencanakan Perjalanan Anda, Informasi, serta pilihan bahasa); menyediakan informasi warisan budaya Melayu; multibahasa; fitur pencarian | Informasi cukup panjang sehingga pengunjung perlu membaca beberapa bagian halaman untuk menemukan informasi yang dibutuhkan; navigasi kurang spesifik karena belum ada menu khusus yang mengelompokkan informasi sejarah, adat istiadat, kesenian, dan kerajinan Melayu; pengelompokan konten masih dapat disusun lebih terstruktur | Foto destinasi, informasi pengalaman perjalanan, dan pilihan bahasa |
- 
+
+| Website                                                      | Tautan                                                                                     | Kelebihan                                                                                                                                                                                                                                                                              | Kekurangan                                                                                                                                                                                                                                                                                                                          | Fitur menarik                                                             |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Disbud Kepri                                                 | https://disbud.kepriprov.go.id/                                                            | Memiliki menu navigasi yang tersusun sehingga dapat memilih informasi sesuai kebutuhan; menjadi media informasi resmi instansi pemerintah bidang kebudayaan; memiliki menu publikasi dan layanan untuk menyampaikan informasi kegiatan dan informasi publik bagi masyarakat            | Menu dan informasi yang ditampilkan lebih berorientasi pada kebutuhan administrasi dan informasi instansi pemerintah; pengunjung yang ingin mencari informasi budaya tertentu perlu membuka beberapa menu sehingga informasi tidak selalu dapat ditemukan secara langsung                                                           | Menu publikasi, layanan online, dan layanan informasi publik melalui PPID |
+| Indonesia.travel (halaman Balai Adat Melayu Pulau Penyengat) | https://www.indonesia.travel/id/id/travel-ideas/heritage/balai-adat-melayu-pulau-penyengat | Foto bangunan Balai Adat Melayu sebagai gambar utama untuk memberikan gambaran kepada pengunjung; navigasi cukup jelas (Destinasi, Pengalaman, Rencanakan Perjalanan Anda, Informasi, serta pilihan bahasa); menyediakan informasi warisan budaya Melayu; multibahasa; fitur pencarian | Informasi cukup panjang sehingga pengunjung perlu membaca beberapa bagian halaman untuk menemukan informasi yang dibutuhkan; navigasi kurang spesifik karena belum ada menu khusus yang mengelompokkan informasi sejarah, adat istiadat, kesenian, dan kerajinan Melayu; pengelompokan konten masih dapat disusun lebih terstruktur | Foto destinasi, informasi pengalaman perjalanan, dan pilihan bahasa       |
+
 ### Perbandingan
- 
-| Aspek | Disbud Kepri | Indonesia.travel (halaman Balai Adat Melayu Pulau Penyengat) | Website kelompok |
-| ----- | ------------ | ------------------------------------------------------------ | ---------------- |
-| Tujuan website | Menyampaikan informasi resmi instansi kebudayaan Provinsi Kepulauan Riau | Memberikan informasi mengenai pariwisata dan budaya kepada pengunjung | Memperkenalkan dan melestarikan budaya Melayu Kepulauan Riau sebagai media edukasi |
-| Tampilan | Berorientasi pada penyampaian informasi instansi pemerintah dan layanan kebudayaan | Menampilkan foto bangunan Balai Adat Melayu serta informasi destinasi wisata | Tampilan modern dan bersih dengan nuansa Melayu serta dilengkapi foto budaya |
-| Menu navigasi | Beranda, Profil, Transparansi, Layanan, Publikasi, dan PPID | Destinasi, Pengalaman, Rencanakan Perjalanan Anda, Informasi, serta pilihan bahasa | Lima kategori budaya dan satu halaman Kuis |
-| Informasi budaya | Melalui publikasi, berita, dokumentasi, dan layanan kebudayaan | Informasi warisan budaya Melayu, khususnya Balai Adat Melayu Pulau Penyengat | Informasi budaya Melayu Kepulauan Riau yang dikelompokkan dalam lima kategori, dilengkapi penjelasan dan sumber informasi |
-| Fitur pencarian | Kolom pencarian pada halaman layanan publik dan daftar informasi publik | Fitur pencarian untuk membantu pengunjung menemukan informasi | Fitur pencarian pada halaman Tempat Bersejarah |
-| Bahasa | Bahasa Indonesia. Pilihan bahasa lain belum ditemukan pada halaman yang diperiksa | Pilihan berbagai bahasa untuk memudahkan pengunjung dari berbagai negara | Bahasa Indonesia agar mudah dipahami pengunjung |
-| Fitur interaktif | Layanan online, FAQ, pengaduan, dan formulir permohonan informasi publik | Pada halaman Balai Adat Melayu yang dianalisis, belum ditemukan fitur edukasi interaktif khusus seperti kuis | Kuis, pantun acak, filter, accordion, dan formulir saran untuk meningkatkan interaksi pengguna |
-| Fitur menarik | Menu publikasi, layanan online, dan layanan informasi publik melalui PPID | Foto destinasi, informasi pengalaman perjalanan, dan pilihan bahasa | Kuis budaya, pantun acak, filter kategori, accordion, dan formulir saran |
- 
+
+| Aspek            | Disbud Kepri                                                                       | Indonesia.travel (halaman Balai Adat Melayu Pulau Penyengat)                                                 | Website kelompok                                                                                                          |
+| ---------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| Tujuan website   | Menyampaikan informasi resmi instansi kebudayaan Provinsi Kepulauan Riau           | Memberikan informasi mengenai pariwisata dan budaya kepada pengunjung                                        | Memperkenalkan dan melestarikan budaya Melayu Kepulauan Riau sebagai media edukasi                                        |
+| Tampilan         | Berorientasi pada penyampaian informasi instansi pemerintah dan layanan kebudayaan | Menampilkan foto bangunan Balai Adat Melayu serta informasi destinasi wisata                                 | Tampilan modern dan bersih dengan nuansa Melayu serta dilengkapi foto budaya                                              |
+| Menu navigasi    | Beranda, Profil, Transparansi, Layanan, Publikasi, dan PPID                        | Destinasi, Pengalaman, Rencanakan Perjalanan Anda, Informasi, serta pilihan bahasa                           | Lima kategori budaya dan satu halaman Kuis                                                                                |
+| Informasi budaya | Melalui publikasi, berita, dokumentasi, dan layanan kebudayaan                     | Informasi warisan budaya Melayu, khususnya Balai Adat Melayu Pulau Penyengat                                 | Informasi budaya Melayu Kepulauan Riau yang dikelompokkan dalam lima kategori, dilengkapi penjelasan dan sumber informasi |
+| Fitur pencarian  | Kolom pencarian pada halaman layanan publik dan daftar informasi publik            | Fitur pencarian untuk membantu pengunjung menemukan informasi                                                | Fitur pencarian pada halaman Tempat Bersejarah                                                                            |
+| Bahasa           | Bahasa Indonesia. Pilihan bahasa lain belum ditemukan pada halaman yang diperiksa  | Pilihan berbagai bahasa untuk memudahkan pengunjung dari berbagai negara                                     | Bahasa Indonesia agar mudah dipahami pengunjung                                                                           |
+| Fitur interaktif | Layanan online, FAQ, pengaduan, dan formulir permohonan informasi publik           | Pada halaman Balai Adat Melayu yang dianalisis, belum ditemukan fitur edukasi interaktif khusus seperti kuis | Kuis, pantun acak, filter, accordion, dan formulir saran untuk meningkatkan interaksi pengguna                            |
+| Fitur menarik    | Menu publikasi, layanan online, dan layanan informasi publik melalui PPID          | Foto destinasi, informasi pengalaman perjalanan, dan pilihan bahasa                                          | Kuis budaya, pantun acak, filter kategori, accordion, dan formulir saran                                                  |
+
 ### Kesimpulan
- 
+
 Berdasarkan perbandingan kedua website kompetitor dengan website kelompok, Disbud Kepri berfungsi sebagai
 website resmi instansi kebudayaan, sedangkan Indonesia.travel berfungsi sebagai media informasi dan promosi
 pariwisata. Kedua website kompetitor tersebut sama-sama menyajikan informasi kebudayaan, tetapi website
 kelompok memiliki fokus khusus pada pengenalan dan pelestarian budaya Melayu Kepulauan Riau.
- 
+
 Website kelompok memiliki tiga pembeda utama:
- 
+
 1. **Fokus dan struktur informasi:** secara khusus membahas budaya Melayu Kepulauan Riau yang dikelompokkan
    ke dalam lima kategori, sehingga pengguna lebih mudah menemukan informasi yang dibutuhkan.
 2. **Penyajian informasi:** informasi disajikan secara ringkas, dilengkapi gambar, accordion, dan sumber
@@ -135,29 +135,29 @@ Website kelompok memiliki tiga pembeda utama:
 
 ### 5.1 Persona 1: Mahasiswa
 
-| Aspek               | Keterangan                                                                                                                                            |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nama                | Dinda                                                                                                                                                 |
-| Usia dan status     | 19 tahun, mahasiswa                                                                                                                                   |
-| Perangkat           | smartphone                                                                                                                                            |
-| Kebiasaan           | Beberapa kali mencari informasi budaya Melayu melalui Instagram dan TikTok.                                                                           |
-| Kebutuhan           | Membutuhkan informasi kuliner Melayu yang mudah ditemukan, lengkap dengan resep dan asal-usul.                                                        |
-| Kendala             | Informasi budaya yang dibutuhkan masih sedikit dan belum mudah ditemukan.                                                                             |
+| Aspek               | Keterangan                                                                                                                                             |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Nama                | Dinda                                                                                                                                                  |
+| Usia dan status     | 19 tahun, mahasiswa                                                                                                                                    |
+| Perangkat           | smartphone                                                                                                                                             |
+| Kebiasaan           | Beberapa kali mencari informasi budaya Melayu melalui Instagram dan TikTok.                                                                            |
+| Kebutuhan           | Membutuhkan informasi kuliner Melayu yang mudah ditemukan, lengkap dengan resep dan asal-usul.                                                         |
+| Kendala             | Informasi budaya yang dibutuhkan masih sedikit dan belum mudah ditemukan.                                                                              |
 | Data pendukung      | 74,3% responden mahasiswa, 80% berusia 17–20 tahun, 88,6% memakai smartphone, 31,4% memakai Instagram atau TikTok, dan kuliner diminati 20% responden. |
-| Fitur yang melayani | KF-01, KF-02, KF-03, KF-05, KN-01                                                                                                                     |
+| Fitur yang melayani | KF-01, KF-02, KF-03, KF-05, KN-01                                                                                                                      |
 
 ### 5.2 Persona 2: Pekerja
 
-| Aspek               | Keterangan                                                                                                                                                                                                                         |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nama                | Rafi                                                                                                                                                                                                                               |
-| Usia dan status     | 20 tahun, pekerja                                                                                                                                                                                                                  |
-| Perangkat           | smartphone                                                                                                                                                                                                                         |
-| Kebiasaan           | Beberapa kali mencari informasi budaya Melayu menggunakan Google.                                                                                                                                                                  |
-| Kebutuhan           | Membutuhkan informasi seni pertunjukan Melayu, seperti tari, musik, dan teater yang dilengkapi gambar agar lebih mudah dipahami.                                                                                                   |
-| Kendala             | Informasi budaya yang tersedia masih sedikit.                                                                                                                                                                                      |
+| Aspek               | Keterangan                                                                                                                                                                                                                          |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nama                | Rafi                                                                                                                                                                                                                                |
+| Usia dan status     | 20 tahun, pekerja                                                                                                                                                                                                                   |
+| Perangkat           | smartphone                                                                                                                                                                                                                          |
+| Kebiasaan           | Beberapa kali mencari informasi budaya Melayu menggunakan Google.                                                                                                                                                                   |
+| Kebutuhan           | Membutuhkan informasi seni pertunjukan Melayu, seperti tari, musik, dan teater yang dilengkapi gambar agar lebih mudah dipahami.                                                                                                    |
+| Kendala             | Informasi budaya yang tersedia masih sedikit.                                                                                                                                                                                       |
 | Data pendukung      | 4 dari 6 responden pekerja berusia 17–20 tahun, 17,1% responden pekerja, 60% memakai Google, seni pertunjukan merupakan topik paling diminati (40%), dan terdapat saran agar website lebih banyak menampilkan gambar daripada teks. |
-| Fitur yang melayani | KF-02, KF-03, KF-07, KN-01                                                                                                                                                                                                         |
+| Fitur yang melayani | KF-02, KF-03, KF-07, KN-01                                                                                                                                                                                                          |
 
 Persona adalah tokoh rekaan yang mewakili kelompok responden. Nama dan detailnya fiktif.
 Wisatawan tidak terwakili di survei, sehingga tidak dibuat persona wisatawan.
