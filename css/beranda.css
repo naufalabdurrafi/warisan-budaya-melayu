@@ -1,0 +1,597 @@
+/* beranda.css : gaya khusus halaman Beranda (index.html) */
+/* Memakai variabel dari css/style.css */
+
+/* Beranda penuh lebar. Isi dibatasi oleh .wadah */
+main.beranda {
+  max-width: none;
+  padding: 0;
+}
+
+/* Wadah lebih lebar mengikuti wireframe (margin kiri-kanan sekitar 6,6%) */
+.wadah {
+  max-width: 1560px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 6.6vw, 110px);
+}
+
+.bagian {
+  padding: 48px 0;
+}
+
+.garis-kuning {
+  width: 60px;
+  height: 6px;
+  margin-bottom: 8px;
+  background-color: var(--kuning);
+  border-radius: 3px;
+}
+
+/* Judul bagian mengikuti ukuran di wireframe */
+.bagian h2 {
+  margin: 0 0 8px;
+  font-size: clamp(2.2rem, 3.2vw, 4rem);
+}
+
+.pengantar {
+  margin: 0 0 28px;
+  font-size: clamp(0.95rem, 1.2vw, 1.2rem);
+}
+
+.nama {
+  font-family: var(--font-serif);
+  color: var(--biru-tua);
+  margin: 0 0 4px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--teks);
+}
+
+.hero-foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* lapisan gelap supaya teks terbaca */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(34, 34, 34, 0.85), rgba(34, 34, 34, 0.55) 60%, rgba(34, 34, 34, 0.7));
+}
+
+.hero-isi {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--krem);
+}
+
+.hero-sapaan {
+  margin: 0;
+  font-family: var(--font-script);
+  font-size: 2rem;
+  color: var(--kuning);
+}
+
+.hero h1 {
+  margin: 0 0 16px;
+  font-size: 2.8rem;
+  text-transform: uppercase;
+  color: var(--kuning);
+}
+
+.hero-teks {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #FADA7A;
+}
+
+/* ---------- Kutipan dan foto pembuka ---------- */
+.pembuka {
+  padding: 30px 0;
+  background: linear-gradient(to bottom, var(--biru) 0, var(--krem) 205px);
+}
+
+.pembuka .garis-kuning {
+  margin: 30px auto 24px;
+}
+
+.pembuka blockquote {
+  max-width: 700px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.pembuka blockquote p {
+  margin: 0;
+  margin-bottom: 30px;
+  font-family: var(--font-script);
+  font-size: 1.9rem;
+  font-weight: 1000;
+  line-height: 1;
+  color: var(--biru-tua);
+}
+
+/* Tiga foto berukuran 3:4, yang tengah sedikit lebih besar */
+.galeri-tiga {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr 1fr;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.galeri-tiga img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.penanda-berlian {
+  position: relative;
+  width: 80px;
+  height: 2px;
+  margin: 0 auto 28px;
+  background-color: var(--kuning);
+}
+
+.penanda-berlian::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  background-color: var(--biru);
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.judul-tengah {
+  margin: 0 0 12px;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 2.4rem;
+  color: var(--biru);
+}
+
+.pengantar-tengah {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+/* ---------- Lini masa ---------- */
+.lini-masa {
+  --lebar-tahun: 64px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lini-masa li {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--lebar-tahun) 20px 1fr;
+  column-gap: 8px;
+  margin-bottom: 16px;
+}
+
+/* garis vertikal penghubung titik */
+.lini-masa li::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--lebar-tahun) + 8px + 9px);
+  top: 20px;
+  bottom: -35px;
+  width: 2px;
+  background-color: var(--biru);
+}
+
+.lini-masa li:last-child::before {
+  display: none;
+}
+
+.tahun strong {
+  display: block;
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+.tahun span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--biru);
+}
+
+.titik {
+  position: relative;
+  z-index: 1;
+  width: 14px;
+  height: 14px;
+  margin-top: 6px;
+  margin-left: 3px;
+  background-color: var(--krem);
+  border: 3px solid var(--biru);
+  border-radius: 50%;
+}
+
+.kotak {
+  padding: 14px 16px;
+  border: 1px solid var(--biru);
+  border-radius: var(--radius);
+}
+
+.kotak h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: var(--teks);
+}
+
+.kotak p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+/* ---------- Tokoh & Sejarah ---------- */
+.daftar-tokoh {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.kartu-tokoh,
+.kartu-tempat {
+  display: flex;
+}
+
+.kartu-tokoh img {
+  flex: 0 0 30%;
+  width: 30%;
+  height: auto;
+  object-fit: cover;
+}
+
+.kartu-tokoh .isi-kartu,
+.kartu-tempat .isi-kartu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px;
+}
+
+.kartu-tokoh .nama {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.tahun-hidup {
+  display: block;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  color: var(--teks);
+}
+
+.peran {
+  margin: 4px 0 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.kartu-tokoh p {
+  font-size: 0.85rem;
+}
+
+.isi-kartu p {
+  margin: 0 0 10px;
+}
+
+.isi-kartu .tombol-kuning {
+  margin-top: auto;
+  font-size: 0.85rem;
+  padding: 6px 14px;
+}
+
+/* ---------- Kesenian ---------- */
+.seni {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--biru);
+}
+
+.seni:last-child {
+  border-bottom: none;
+}
+
+.seni img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.8 / 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.seni-isi {
+  align-self: center;
+}
+
+.seni-isi .nama {
+  margin-top: 8px;
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.seni-isi .jenis {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+}
+
+.seni-isi p {
+  margin: 0 0 10px;
+}
+
+.tag + .tag {
+  margin-left: 4px;
+}
+
+/* ---------- Kuliner ---------- */
+.daftar-kuliner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.kartu-kuliner {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius);
+  color: white;
+  text-decoration: none;
+}
+
+.kartu-kuliner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 6 / 5;
+  object-fit: cover;
+}
+
+.keterangan {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 14px 12px;
+  background: linear-gradient(to top, rgba(34, 34, 34, 0.8), rgba(34, 34, 34, 0));
+}
+
+.keterangan strong {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+}
+
+.keterangan small {
+  font-size: 0.8rem;
+}
+
+/* ---------- Situs bersejarah ---------- */
+.daftar-tempat {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.kartu-tempat {
+  border-color: var(--biru);
+}
+
+.kartu-tempat img {
+  flex: 0 0 42%;
+  width: 42%;
+  height: auto;
+  object-fit: cover;
+}
+
+.kartu-tempat .nama {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--biru);
+}
+
+.kartu-tempat p {
+  font-size: 0.85rem;
+}
+
+/* ---------- Sastra ---------- */
+.kartu-pantun {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 24px;
+  background-color: var(--biru);
+  color: var(--krem);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 20px rgba(34, 34, 34, 0.2);
+}
+
+.kartu-pantun .tag {
+  align-self: flex-start;
+}
+
+.kartu-pantun .tombol-kuning {
+  align-self: flex-end;
+}
+
+.isi-pantun {
+  margin: 20px 0 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(246, 241, 207, 0.5);
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+.arti-pantun {
+  margin: 0 0 20px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Layar lebar ---------- */
+@media (min-width: 800px) {
+  .bagian {
+    padding: 64px 0;
+  }
+
+  .hero {
+    min-height: clamp(520px, 42vw, 760px);
+  }
+
+  .hero-sapaan {
+    font-size: clamp(2.2rem, 3.2vw, 3.6rem);
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 5.4vw, 6rem);
+  }
+
+  .hero-teks {
+    font-size: clamp(0.9rem, 1.05vw, 1.1rem);
+  }
+
+  .pembuka {
+    padding: 64px 0;
+  }
+
+  .pembuka blockquote {
+    margin-bottom: 64px;
+  }
+
+  .pembuka blockquote p {
+    font-size: clamp(2.2rem, 3vw, 3.2rem);
+  }
+
+  .galeri-tiga {
+    gap: 2.4%;
+    margin-bottom: 64px;
+  }
+
+  .judul-tengah {
+    font-size: clamp(2.8rem, 5.5vw, 6rem);
+  }
+
+  .pengantar-tengah {
+    font-size: clamp(1.05rem, 1.75vw, 1.7rem);
+  }
+
+  .lini-masa {
+    --lebar-tahun: clamp(110px, 11vw, 170px);
+  }
+
+  .tahun strong {
+    font-size: clamp(1.6rem, 2.2vw, 2.4rem);
+  }
+
+  .kotak {
+    padding: 18px 24px;
+  }
+
+  .kotak h3 {
+    font-size: clamp(1.05rem, 1.4vw, 1.4rem);
+  }
+
+  .kotak p {
+    font-size: clamp(0.9rem, 1.05vw, 1.05rem);
+  }
+
+  .daftar-tokoh,
+  .daftar-tempat {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .daftar-tokoh {
+    gap: 28px;
+  }
+
+  .kartu-tokoh .isi-kartu {
+    padding: 24px;
+  }
+
+  .kartu-tokoh .nama {
+    font-size: clamp(1.4rem, 2.2vw, 2.4rem);
+  }
+
+  .kartu-tokoh p {
+    font-size: clamp(0.85rem, 1.05vw, 1.05rem);
+  }
+
+  .seni {
+    grid-template-columns: 1fr 1fr;
+    gap: 5%;
+    align-items: center;
+  }
+
+  .seni-balik img {
+    order: 2;
+  }
+
+  .seni-isi .nama {
+    font-size: clamp(1.7rem, 2.4vw, 2.6rem);
+  }
+
+  .seni-isi p {
+    font-size: clamp(0.95rem, 1.1vw, 1.1rem);
+  }
+
+  /* kuliner sedikit menjorok ke dalam, seperti di wireframe */
+  .daftar-kuliner {
+    grid-template-columns: repeat(3, 1fr);
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .kartu-tempat .nama {
+    font-size: clamp(1.1rem, 1.6vw, 1.6rem);
+  }
+
+  .kartu-tempat p {
+    font-size: clamp(0.85rem, 1vw, 1rem);
+  }
+
+  .kartu-pantun {
+    padding: 40px 48px;
+  }
+
+  .isi-pantun {
+    font-size: clamp(1.6rem, 2.2vw, 2.4rem);
+  }
+
+  .arti-pantun {
+    font-size: clamp(0.85rem, 1vw, 1rem);
+  }
+}
