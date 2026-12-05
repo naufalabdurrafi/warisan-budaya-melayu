@@ -184,6 +184,34 @@ nav.terbuka {
   background-color: var(--krem);
 }
 
+/* Bagian Sumber (dipakai semua halaman) */
+.sumber {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--garis);
+  font-size: 0.85rem;
+}
+
+section.sumber h2 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+}
+
+.sumber h3 {
+  margin: 12px 0 4px;
+  font-size: 0.95rem;
+}
+
+.sumber ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.sumber li {
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+}
+
 /* Footer */
 footer {
   background-color: var(--biru-tua);
