@@ -8,7 +8,9 @@
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/beranda.css">
+  <link rel="stylesheet" href="css/kuliner.css">
   <script src="js/script.js" defer></script>
+  <script src="js/kuliner.js" defer></script>
   <!-- <script src="js/beranda.js" defer></script> -->
 </head>
 <body>
@@ -205,20 +207,13 @@
         <h2>Tiga Rekomendasi Kuliner yang Enak</h2>
         <p class="pengantar">Cita rasa Melayu Kepri yang wajib dicoba.</p>
 
-        <div class="daftar-kuliner">
-          <a class="kartu-kuliner" href="html/kuliner.html">
-            <img src="assets/images/beranda/kuliner-section/gulai-ikan.png" alt="Semangkuk gulai ikan berkuah kuning dengan irisan ikan dan cabai">
-            <span class="keterangan"><strong>Gulai Ikan</strong><small>Riau</small></span>
-          </a>
-          <a class="kartu-kuliner" href="html/kuliner.html">
-            <img src="assets/images/beranda/kuliner-section/lakse.png" alt="Lakse, mi sagu berkuah santan dengan jeruk kasturi">
-            <span class="keterangan"><strong>Lakse</strong><small>Riau dan Lingga</small></span>
-          </a>
-          <a class="kartu-kuliner" href="html/kuliner.html">
-            <img src="assets/images/beranda/kuliner-section/otak-otak.png" alt="Otak-otak panggang dengan cabai hijau, jahe, dan bumbu segar">
-            <span class="keterangan"><strong>Otak-otak</strong><small>Kepulauan Riau</small></span>
-          </a>
-        </div>
+        <div
+          id="galeri-kuliner"
+          class="daftar-kuliner"
+          data-jalur-aset=""
+          data-pilihan="otak-otak,mie-tarempa,gonggong"
+          aria-live="polite"
+        ></div>
       </div>
     </section>
 
@@ -321,6 +316,43 @@
       </div>
     </section>
   </main>
+
+  <!-- Pop-Up Modal Detail Kuliner -->
+  <div id="modal-kuliner" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-judul" hidden>
+    <div id="modal-kartu" class="modal-kartu">
+      <button type="button" id="tombol-tutup-modal" class="modal-tutup" aria-label="Tutup detail kuliner">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" />
+        </svg>
+      </button>
+
+      <div class="modal-badan">
+        <div class="modal-kiri">
+          <span class="modal-badge">Kuliner Khas Kepri</span>
+          <h2 id="modal-judul" class="modal-judul"></h2>
+          <div class="modal-garis-aksen" aria-hidden="true"></div>
+
+          <h3 class="modal-subjudul">Asal Usul</h3>
+          <p id="modal-asal-usul" class="modal-asal-usul"></p>
+
+          <div class="modal-resep-grid">
+            <div class="modal-kolom">
+              <h4 id="modal-judul-kolom1" class="modal-kolom-judul"></h4>
+              <ul id="modal-isi-kolom1" class="modal-daftar"></ul>
+            </div>
+            <div class="modal-kolom">
+              <h4 id="modal-judul-kolom2" class="modal-kolom-judul"></h4>
+              <ul id="modal-isi-kolom2" class="modal-daftar"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-kanan">
+          <img id="modal-gambar" class="modal-gambar" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
 
   <footer>
     <div class="footer-atas">
