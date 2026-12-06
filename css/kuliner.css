@@ -1,0 +1,452 @@
+/* kuliner.css : gaya khusus halaman Kuliner (html/kuliner.html) */
+/* Memakai variabel warna dan font global dari css/style.css */
+
+/* Hilangkan batas lebar default main agar hero bisa penuh selebar layar */
+main.kuliner {
+  max-width: none;
+  padding: 0;
+}
+
+body.modal-terbuka {
+  overflow: hidden;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-kuliner {
+  position: relative;
+  min-height: clamp(320px, 30vw, 420px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--teks);
+}
+
+.hero-kuliner-foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-kuliner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 20, 26, 0.74),
+    rgba(16, 20, 26, 0.56) 55%,
+    rgba(16, 20, 26, 0.74)
+  );
+}
+
+.hero-kuliner-isi {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 680px;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.hero-kuliner-isi h1 {
+  margin: 0 0 10px;
+  font-size: clamp(3rem, 5.2vw, 4.6rem);
+  font-weight: 600;
+  color: var(--kuning);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.hero-kuliner-subjudul {
+  margin: 0 auto;
+  max-width: 600px;
+  font-size: clamp(0.9rem, 1.15vw, 1.05rem);
+  font-weight: 500;
+  line-height: 1.55;
+  color: #ffffff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- Bagian Galeri Kuliner ---------- */
+.bagian-kuliner {
+  padding: 56px 0 64px;
+}
+
+.wadah-kuliner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 6.5vw, 96px);
+}
+
+.garis-aksen {
+  width: 56px;
+  height: 5px;
+  margin-bottom: 10px;
+  background-color: var(--kuning);
+  border-radius: 3px;
+}
+
+.bagian-kuliner h2 {
+  margin: 0 0 10px;
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem);
+  font-weight: 600;
+}
+
+.kuliner-pengantar {
+  margin: 0 0 36px;
+  max-width: 920px;
+  font-size: clamp(0.9rem, 1.05vw, 1rem);
+  line-height: 1.6;
+  color: var(--teks);
+}
+
+/* Grid 3 kolom x 3 baris pada desktop */
+.galeri-kuliner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.kartu-kuliner {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: var(--teks);
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 6 / 5;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  box-shadow: 0 4px 14px rgba(34, 34, 34, 0.12);
+}
+
+.kartu-kuliner:focus-visible {
+  outline: 3px solid var(--biru-tua);
+  outline-offset: 3px;
+}
+
+.kartu-kuliner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.kartu-kuliner:hover img,
+.kartu-kuliner:focus-visible img {
+  transform: scale(1.05);
+}
+
+.kartu-keterangan {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 46px 18px 14px;
+  background: linear-gradient(
+    to top,
+    rgba(16, 24, 36, 0.88) 0%,
+    rgba(16, 24, 36, 0.48) 55%,
+    rgba(16, 24, 36, 0) 100%
+  );
+  color: #ffffff;
+  pointer-events: none;
+}
+
+.kartu-nama {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 1.3vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.kartu-wilayah {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* ---------- Pop-Up Modal Detail Kuliner ---------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: rgba(18, 22, 28, 0.68);
+  backdrop-filter: blur(2px);
+}
+
+.modal-overlay[hidden] {
+  display: none;
+}
+
+.modal-kartu {
+  position: relative;
+  width: min(980px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  background-color: var(--krem);
+  color: var(--teks);
+  border-radius: 16px;
+  padding: 34px 38px 32px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.modal-tutup {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  color: var(--teks);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.modal-tutup:hover {
+  background-color: rgba(34, 34, 34, 0.1);
+}
+
+.modal-tutup:focus-visible {
+  outline: 2px solid var(--biru-tua);
+  outline-offset: 2px;
+}
+
+.modal-badan {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.modal-kiri {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.modal-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  margin-bottom: 10px;
+  background-color: var(--kuning);
+  color: var(--teks);
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.4;
+  border-radius: 999px;
+}
+
+.modal-judul {
+  margin: 0;
+  font-family: var(--font-script);
+  font-size: clamp(2.2rem, 3.2vw, 2.9rem);
+  font-weight: 600;
+  color: var(--biru);
+  line-height: 1.15;
+}
+
+.modal-garis-aksen {
+  width: 56px;
+  height: 4px;
+  margin: 6px 0 14px;
+  background-color: var(--kuning);
+  border-radius: 2px;
+}
+
+.modal-subjudul {
+  margin: 0 0 6px;
+  font-family: var(--font-script);
+  font-size: clamp(1.45rem, 1.9vw, 1.8rem);
+  font-weight: 600;
+  color: var(--biru);
+  line-height: 1.2;
+}
+
+.modal-asal-usul {
+  margin: 0 0 18px;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--teks);
+}
+
+.modal-resep-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.modal-kolom {
+  min-width: 0;
+}
+
+.modal-kolom-judul {
+  margin: 0 0 6px;
+  font-family: var(--font-sans);
+  font-size: 0.83rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--teks);
+}
+
+.modal-daftar {
+  margin: 0;
+  padding-left: 18px;
+  list-style-type: disc;
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--teks);
+}
+
+.modal-daftar li {
+  margin-bottom: 3px;
+}
+
+.modal-daftar li:last-child {
+  margin-bottom: 0;
+}
+
+.modal-kanan {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.modal-gambar {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ---------- Responsif Tablet / Layar Sedang ---------- */
+@media (max-width: 960px) {
+  .galeri-kuliner {
+    width: 100%;
+    gap: 18px;
+  }
+
+  .modal-kartu {
+    padding: 36px 28px 30px;
+  }
+
+  .modal-badan {
+    gap: 24px;
+  }
+}
+
+/* ---------- Responsif Mobile (<= 768px / referensi 390px) ---------- */
+@media (max-width: 768px) {
+  .hero-kuliner {
+    min-height: 220px;
+  }
+
+  .hero-kuliner-isi {
+    padding: 28px 20px;
+  }
+
+  .hero-kuliner-isi h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-kuliner-subjudul {
+    font-size: 0.84rem;
+  }
+
+  .bagian-kuliner {
+    padding: 32px 0 40px;
+  }
+
+  .wadah-kuliner {
+    padding: 0 20px;
+  }
+
+  .bagian-kuliner h2 {
+    font-size: 2.1rem;
+  }
+
+  .kuliner-pengantar {
+    margin-bottom: 24px;
+    font-size: 0.9rem;
+  }
+
+  .galeri-kuliner {
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 18px;
+  }
+
+  .kartu-nama {
+    font-size: 1.22rem;
+  }
+
+  .kartu-wilayah {
+    font-size: 0.84rem;
+  }
+
+  .modal-overlay {
+    padding: 16px;
+  }
+
+  .modal-kartu {
+    padding: 48px 20px 24px;
+    border-radius: 14px;
+  }
+
+  .modal-tutup {
+    top: 10px;
+    right: 12px;
+  }
+
+  .modal-badan {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Foto di atas pada mobile */
+  .modal-kanan {
+    order: -1;
+  }
+
+  .modal-gambar {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .modal-resep-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

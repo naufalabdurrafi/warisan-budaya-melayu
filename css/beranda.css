@@ -358,47 +358,11 @@ main.beranda {
 }
 
 /* ---------- Kuliner ---------- */
+/* Gaya kartu kuliner dan pop-up modal dimuat dari css/kuliner.css */
 .daftar-kuliner {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 12px;
-}
-
-.kartu-kuliner {
-  position: relative;
-  display: block;
-  overflow: hidden;
-  border-radius: var(--radius);
-  color: white;
-  text-decoration: none;
-}
-
-.kartu-kuliner img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 6 / 5;
-  object-fit: cover;
-}
-
-.keterangan {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  display: flex;
-  flex-direction: column;
-  padding: 24px 14px 12px;
-  background: linear-gradient(to top, rgba(34, 34, 34, 0.8), rgba(34, 34, 34, 0));
-}
-
-.keterangan strong {
-  font-family: var(--font-serif);
-  font-size: 1.1rem;
-}
-
-.keterangan small {
-  font-size: 0.8rem;
+  gap: 18px;
 }
 
 /* ---------- Situs bersejarah ---------- */
@@ -571,6 +535,7 @@ main.beranda {
   /* kuliner sedikit menjorok ke dalam, seperti di wireframe */
   .daftar-kuliner {
     grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
     width: 90%;
     margin: 0 auto;
   }
