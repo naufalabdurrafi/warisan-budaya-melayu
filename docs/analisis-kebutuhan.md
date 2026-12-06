@@ -1,7 +1,6 @@
 # Analisis Kebutuhan Website Warisan Budaya Melayu Kepulauan Riau
 
-Dokumen ini berisi hasil survei, analisis kompetitor, persona, dan kebutuhan website Warisan Budaya Melayu Kepulauan Riau
-yang diisi pada tahap ke-2 (27 November sampai 1 Desember 2026).
+Dokumen ini berisi hasil survei, analisis kompetitor, persona, dan kebutuhan website Warisan Budaya Melayu Kepulauan Riau yang diisi pada tahap ke-2 (27 November sampai 1 Desember 2026).
 
 | Bagian                      | Penanggung jawab | Status             |
 | --------------------------- | ---------------- | ------------------ |
@@ -17,7 +16,7 @@ yang diisi pada tahap ke-2 (27 November sampai 1 Desember 2026).
 ## 1. Tujuan dan Pengguna
 
 **Tujuan**
-Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepulauan Riau, mencakup sejarah dan tokoh, tempat bersejarah, seni pertunjukan, kuliner, serta bahasa dan pantun, sebagai media edukasi bagi generasi muda, mahasiswa, dan wisatawan.
+Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepulauan Riau, mencakup Tokoh dan Sejarah, Situs Bersejarah, Kesenian (seni pertunjukan), Kuliner, serta Sastra (bahasa dan pantun), sebagai media edukasi bagi generasi muda, mahasiswa, dan wisatawan.
 
 **Pengguna:**
 
@@ -110,7 +109,7 @@ laporan (A.1-A.6 untuk Disbud Kepri dan B.1-B.6 untuk Indonesia.travel).
 | Tampilan         | Berorientasi pada penyampaian informasi instansi pemerintah dan layanan kebudayaan | Menampilkan foto bangunan Balai Adat Melayu serta informasi destinasi wisata                                 | Tampilan modern dan bersih dengan nuansa Melayu serta dilengkapi foto budaya                                              |
 | Menu navigasi    | Beranda, Profil, Transparansi, Layanan, Publikasi, dan PPID                        | Destinasi, Pengalaman, Rencanakan Perjalanan Anda, Informasi, serta pilihan bahasa                           | Lima kategori budaya dan satu halaman Kuis                                                                                |
 | Informasi budaya | Melalui publikasi, berita, dokumentasi, dan layanan kebudayaan                     | Informasi warisan budaya Melayu, khususnya Balai Adat Melayu Pulau Penyengat                                 | Informasi budaya Melayu Kepulauan Riau yang dikelompokkan dalam lima kategori, dilengkapi penjelasan dan sumber informasi |
-| Fitur pencarian  | Kolom pencarian pada halaman layanan publik dan daftar informasi publik            | Fitur pencarian untuk membantu pengunjung menemukan informasi                                                | Fitur pencarian pada halaman Tempat Bersejarah                                                                            |
+| Fitur pencarian  | Kolom pencarian pada halaman layanan publik dan daftar informasi publik            | Fitur pencarian untuk membantu pengunjung menemukan informasi                                                | Fitur pencarian pada halaman Situs Bersejarah                                                                            |
 | Bahasa           | Bahasa Indonesia. Pilihan bahasa lain belum ditemukan pada halaman yang diperiksa  | Pilihan berbagai bahasa untuk memudahkan pengunjung dari berbagai negara                                     | Bahasa Indonesia agar mudah dipahami pengunjung                                                                           |
 | Fitur interaktif | Layanan online, FAQ, pengaduan, dan formulir permohonan informasi publik           | Pada halaman Balai Adat Melayu yang dianalisis, belum ditemukan fitur edukasi interaktif khusus seperti kuis | Kuis, pantun acak, filter, accordion, dan formulir saran untuk meningkatkan interaksi pengguna                            |
 | Fitur menarik    | Menu publikasi, layanan online, dan layanan informasi publik melalui PPID          | Foto destinasi, informasi pengalaman perjalanan, dan pilihan bahasa                                          | Kuis budaya, pantun acak, filter kategori, accordion, dan formulir saran                                                  |
@@ -154,7 +153,7 @@ Website kelompok memiliki tiga pembeda utama:
 | Usia dan status     | 20 tahun, pekerja                                                                                                                                                                                                                   |
 | Perangkat           | smartphone                                                                                                                                                                                                                          |
 | Kebiasaan           | Beberapa kali mencari informasi budaya Melayu menggunakan Google.                                                                                                                                                                   |
-| Kebutuhan           | Membutuhkan informasi seni pertunjukan Melayu, seperti tari, musik, dan teater yang dilengkapi gambar agar lebih mudah dipahami.                                                                                                    |
+| Kebutuhan           | Membutuhkan informasi kesenian (seni pertunjukan) Melayu, seperti tari, musik, dan teater yang dilengkapi gambar agar lebih mudah dipahami.                                                                                                    |
 | Kendala             | Informasi budaya yang tersedia masih sedikit.                                                                                                                                                                                       |
 | Data pendukung      | 4 dari 6 responden pekerja berusia 17–20 tahun, 17,1% responden pekerja, 60% memakai Google, seni pertunjukan merupakan topik paling diminati (40%), dan terdapat saran agar website lebih banyak menampilkan gambar daripada teks. |
 | Fitur yang melayani | KF-02, KF-03, KF-07, KN-01                                                                                                                                                                                                          |
@@ -170,14 +169,14 @@ Prioritas: Tinggi, Sedang, Rendah.
 | Kode  | Kebutuhan                                                        | Halaman             | Dasar dari survei                                                                                                                                                                              | Prioritas |
 | ----- | ---------------------------------------------------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
 | KF-01 | Navigasi responsif dengan menu hamburger                         | Semua               | Survei: 88,6% memakai smartphone dan 14,3% memakai laptop/PC; saran navigasi yang mudah digunakan                                                                                              | Tinggi    |
-| KF-02 | Lima kategori budaya dan satu halaman Kuis yang saling terhubung | Semua               | Survei: seni pertunjukan 40%, sejarah dan tokoh 34,3%, kuliner 20%, tempat bersejarah 11,4%, bahasa dan pantun 2,9%; saran resep & upacara adat                                                | Tinggi    |
+| KF-02 | Lima kategori budaya dan satu halaman Kuis dan Saran yang saling terhubung | Semua               | Survei: seni pertunjukan 40%, sejarah dan tokoh 34,3%, kuliner 20%, tempat bersejarah 11,4%, bahasa dan pantun 2,9%; saran resep & upacara adat                                                | Tinggi    |
 | KF-03 | Galeri foto dengan popup                                         | Kuliner             | Saran: 3 responden meminta lebih banyak gambar, 1 di antaranya mengeluhkan foto asli budaya sulit ditemukan                                                                                    | Sedang    |
-| KF-04 | Pantun acak                                                      | Bahasa dan pantun   | Ketentuan tugas (fitur JavaScript interaktif); pantun merupakan bagian dari warisan budaya Melayu yang dibahas di website                                                                      | Sedang    |
-| KF-05 | Accordion atau "baca selengkapnya"                               | Sejarah dan tokoh   | Survei: 74,3% mahasiswa; 77,1% terkendala info tidak lengkap/akurat (31,4%) dan info sedikit (28,6%); saran info ringkas & tidak bertele-tele                                                  | Sedang    |
-| KF-06 | Pencarian atau urutan daftar                                     | Tempat bersejarah   | Ketentuan tugas (fitur JavaScript interaktif); survei: 2 responden (5,7%) mengeluh informasi tersebar di banyak tempat                                                                         | Sedang    |
-| KF-07 | Filter kategori                                                  | Seni pertunjukan    | Survei: seni pertunjukan merupakan topik paling diminati (40%); ketentuan tugas (fitur JavaScript interaktif)                                                                                  | Sedang    |
-| KF-08 | Kuis berskor                                                     | Kuis                | Ketentuan tugas (fitur JavaScript interaktif: event dan perhitungan skor); survei: 80% responden berusia 17–20 tahun (sasaran generasi muda) dan 1 responden (2,9%) meminta website interaktif | Tinggi    |
-| KF-09 | Form saran dengan validasi                                       | Kuis dan form saran | Ketentuan tugas (event dan validasi form dengan JavaScript); survei: 23 dari 35 responden (65,7%) mengisi kolom saran dan harapan, sehingga dibutuhkan saluran masukan                         | Sedang    |
+| KF-04 | Pantun acak                                                      | Sastra   | Ketentuan tugas (fitur JavaScript interaktif); pantun merupakan bagian dari warisan budaya Melayu yang dibahas di website                                                                      | Sedang    |
+| KF-05 | Accordion atau "baca selengkapnya"                               | Tokoh dan Sejarah   | Survei: 74,3% mahasiswa; 77,1% terkendala info tidak lengkap/akurat (31,4%) dan info sedikit (28,6%); saran info ringkas & tidak bertele-tele                                                  | Sedang    |
+| KF-06 | Pencarian atau urutan daftar                                     | Situs Bersejarah   | Ketentuan tugas (fitur JavaScript interaktif); survei: 2 responden (5,7%) mengeluh informasi tersebar di banyak tempat                                                                         | Sedang    |
+| KF-07 | Filter kategori                                                  | Kesenian    | Survei: seni pertunjukan merupakan topik paling diminati (40%); ketentuan tugas (fitur JavaScript interaktif)                                                                                  | Sedang    |
+| KF-08 | Kuis berskor                                                     | Kuis dan Saran                | Ketentuan tugas (fitur JavaScript interaktif: event dan perhitungan skor); survei: 80% responden berusia 17–20 tahun (sasaran generasi muda) dan 1 responden (2,9%) meminta website interaktif | Tinggi    |
+| KF-09 | Form saran dengan validasi                                       | Kuis dan Saran | Ketentuan tugas (event dan validasi form dengan JavaScript); survei: 23 dari 35 responden (65,7%) mengisi kolom saran dan harapan, sehingga dibutuhkan saluran masukan                         | Sedang    |
 
 ## 7. Kebutuhan non-fungsional
 
@@ -198,14 +197,14 @@ Daftar ini disusun dari kebutuhan fungsional (bagian 6) dan disalin ke README ba
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----- | ---------- |
 | Semua halaman       | Navigasi responsif dengan menu hamburger                                                                                              | KF-01 | Naufal     |
 | Semua halaman       | Bagian "Sumber" dan foto dengan teks alt                                                                                              | -     | Semua      |
-| Beranda             | Lima kategori budaya dan satu halaman Kuis yang saling terhubung, dengan seni pertunjukan, sejarah dan tokoh, dan kuliner ditonjolkan | KF-02 | Naufal     |
+| Beranda             | Lima kategori budaya dan satu halaman Kuis yang saling terhubung, dengan kesenian (seni pertunjukan), tokoh dan sejarah, dan kuliner ditonjolkan | KF-02 | Naufal     |
 | Kuliner             | Galeri foto dengan popup                                                                                                              | KF-03 | Dhan       |
-| Bahasa dan pantun   | Pantun acak                                                                                                                           | KF-04 | Fery       |
-| Sejarah dan tokoh   | Accordion atau "baca selengkapnya"                                                                                                    | KF-05 | Bagas      |
-| Tempat bersejarah   | Pencarian atau urutan daftar                                                                                                          | KF-06 | Alfin      |
-| Seni pertunjukan    | Filter kategori tari, musik, dan teater                                                                                               | KF-07 | Gina       |
-| Kuis dan form saran | Kuis berskor                                                                                                                          | KF-08 | Tara       |
-| Kuis dan form saran | Form saran dengan validasi                                                                                                            | KF-09 | Tara       |
+| Sastra   | Pantun acak                                                                                                                           | KF-04 | Fery       |
+| Tokoh dan Sejarah   | Accordion atau "baca selengkapnya"                                                                                                    | KF-05 | Bagas      |
+| Situs Bersejarah   | Pencarian atau urutan daftar                                                                                                          | KF-06 | Alfin      |
+| Kesenian    | Filter kategori tari, musik, dan teater                                                                                               | KF-07 | Gina       |
+| Kuis dan Saran | Kuis berskor                                                                                                                          | KF-08 | Tara       |
+| Kuis dan Saran | Form saran dengan validasi                                                                                                            | KF-09 | Tara       |
 
 **Konten tambahan jika waktu cukup:** resep dan asal-usul kuliner khas (Kuliner), tahapan upacara adat pernikahan (Seni pertunjukan).
 

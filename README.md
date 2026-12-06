@@ -1,6 +1,6 @@
 # Warisan Budaya Melayu Kepulauan Riau
 
-Website pengenalan budaya Melayu Kepulauan Riau untuk generasi muda, pelajar, mahasiswa, dan wisatawan.
+**Lestari Melayu Kepri** adalah website pengenalan budaya Melayu Kepulauan Riau untuk generasi muda, pelajar, mahasiswa, dan wisatawan.
 Proyek akhir mata kuliah Perancangan Web (INF11115), Teknik Informatika,
 Universitas Maritim Raja Ali Haji, 2026.
 
@@ -8,7 +8,7 @@ Universitas Maritim Raja Ali Haji, 2026.
 
 ## Tujuan
 
-Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepulauan Riau, mencakup sejarah dan tokoh, tempat bersejarah, seni pertunjukan, kuliner, serta bahasa dan pantun, sebagai media edukasi bagi generasi muda, mahasiswa, dan wisatawan.
+Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepulauan Riau, mencakup Tokoh dan Sejarah, Situs Bersejarah, Kesenian (seni pertunjukan), Kuliner, serta Sastra (bahasa dan pantun), sebagai media edukasi bagi generasi muda, mahasiswa, dan wisatawan.
 
 ## Pengguna
 
@@ -22,31 +22,33 @@ Website ini bertujuan memperkenalkan dan melestarikan warisan budaya Melayu Kepu
 | --- | -------------------------------- | ---------- | ------------------------ | -------------------------------- |
 | 1   | M. Naufal Abdurrafi              | 2501020014 | Beranda dan fondasi kode | Koordinator, penyunting laporan  |
 | 2   | Akhdan Dana Diaksa               | 2501020048 | Kuliner                  | Desainer Figma, slide presentasi |
-| 3   | Fery Febrian                     | 2501020049 | Bahasa dan pantun        | Penguji                          |
-| 4   | Bagas Argasaputra                | 2501020036 | Sejarah dan tokoh        | Analis kebutuhan dan survei      |
-| 5   | Mohammad Alfin Faris Adz Dzikkri | 2501020032 | Tempat bersejarah        | Penguji                          |
-| 6   | Gina Mulandari                   | 2501020039 | Seni pertunjukan         | Desainer Figma                   |
-| 7   | Thara De Seniamarcahanda         | 2501020037 | Kuis dan form saran      | Analis kebutuhan dan survei      |
+| 3   | Fery Febrian                     | 2501020049 | Sastra        | Penguji                          |
+| 4   | Bagas Argasaputra                | 2501020036 | Tokoh dan Sejarah        | Analis kebutuhan dan survei      |
+| 5   | Mohammad Alfin Faris Adz Dzikkri | 2501020032 | Situs bersejarah        | Penguji                          |
+| 6   | Gina Mulandari                   | 2501020039 | Kesenian         | Desainer Figma                   |
+| 7   | Thara De Seniamarcahanda         | 2501020037 | Kuis dan Saran      | Analis kebutuhan dan survei      |
 
 Dosen pengampu: Berta Erwin SLAM, S.T., M.Kom. dan Rifaldi Herikson, M.Kom.
 
+```markdown
 ## Fitur
 Daftar fitur disusun dari hasil survei (35 responden) dan kebutuhan tugas.
-
-- [ ] Navigasi responsif dengan menu hamburger (Beranda)
-- [ ] Enam halaman kategori budaya yang saling terhubung, dengan seni pertunjukan, sejarah dan tokoh, dan kuliner menonjol di Beranda
-- [ ] Popup foto pada galeri (Kuliner)
-- [ ] Pantun acak (Bahasa dan pantun)
-- [ ] Accordion atau "baca selengkapnya" (Sejarah dan tokoh)
-- [ ] Pencarian atau urutan daftar (Tempat bersejarah)
-- [ ] Filter kategori tari, musik, dan teater (Seni pertunjukan)
-- [ ] Kuis berskor (Kuis)
-- [ ] Form saran dengan validasi (Kuis dan form saran)
+ 
+- [ ] Navigasi responsif dengan menu hamburger (semua halaman)
+- [ ] Lima kategori budaya dan satu halaman Kuis dan Saran yang saling terhubung, dengan Kesenian, Tokoh dan Sejarah, dan Kuliner ditonjolkan di Beranda
+- [ ] Galeri foto dengan popup (Kuliner)
+- [ ] Pantun acak (Sastra)
+- [ ] Accordion atau "baca selengkapnya" (Tokoh dan Sejarah)
+- [ ] Pencarian atau urutan daftar (Situs Bersejarah)
+- [ ] Filter kategori tari, musik, dan teater (Kesenian)
+- [ ] Kuis berskor (Kuis dan Saran)
+- [ ] Form saran dengan validasi (Kuis dan Saran)
 - [ ] Bagian "Sumber" di setiap halaman
-
+ 
 Konten tambahan jika waktu cukup: resep dan asal-usul kuliner khas, tahapan upacara adat pernikahan.
-
+ 
 Centang saat fitur selesai.
+```
 
 ## Teknologi
 
@@ -60,18 +62,30 @@ Bahasa Website: Indonesia.
 warisan-budaya-melayu/
 ├── index.html              # beranda
 ├── html/                   # halaman lainnya
+│   ├── kesenian.html
+│   ├── kuis-saran.html
 │   ├── kuliner.html
-│   ├── bahasa-pantun.html
-│   ├── sejarah-tokoh.html
-│   ├── tempat-bersejarah.html
-│   ├── seni-pertunjukan.html
-│   └── kuis.html
+│   ├── sastra.html
+│   ├── situs-bersejarah.html
+│   ├── tokoh-sejarah.html
+|   └── tamplate.html
 ├── css/
 │   ├── style.css           # gaya global (variabel warna, navbar, footer)
-│   └── kuliner.css, ...    # satu file CSS per halaman
+│   ├── beranda.css
+|   ├── kesenian.css
+|   ├── kuis-saran.css
+│   ├── kuliner.css
+│   ├── sastra.css
+│   ├── situs-bersejarah.css
+│   └── tokoh-sejarah.css
 ├── js/
 │   ├── script.js           # fungsi global (menu hamburger)
-│   └── kuliner.js, ...     # satu file JS per halaman
+│   ├── kesenian.js
+|   ├── kuis-saran.js
+│   ├── kuliner.js
+│   ├── sastra.js
+│   ├── situs-bersejarah.js
+│   └── tokoh-sejarah.js
 ├── assets/
 │   └── images/             # foto dan gambar
 ├── docs/                   # analisis kebutuhan, jadwal, kesepakatan, kontribusi
