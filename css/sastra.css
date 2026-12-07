@@ -72,7 +72,7 @@
 .isi-sastra {
   max-width: 1560px;
   margin: 0 auto;
-  padding: 70px 24px 40px;
+  padding: 56px clamp(20px, 6.5vw, 96px) 64px;
 }
 
 .garis-kuning {
@@ -85,8 +85,9 @@
 }
 
 .isi-sastra h2 {
-  margin: 0;
-  font-size: 4rem;
+ margin: 0 0 10px;
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem);
+  font-weight: 600;
 }
 
 .sub-sastra {
@@ -252,7 +253,7 @@
   }
 
   .isi-sastra {
-    padding: 36px 20px 24px;
+    padding: 32px 20px 40px;
   }
 
   .garis-kuning {
