@@ -1,272 +1,174 @@
-(() => {
+/* kuis-saran.js : logika kuis dan form saran (html/kuis-saran.html) */
 
-// ============================================================
-// DAFTAR SOAL
-// Tambah / ubah soal di sini.
-// "benar" = nomor pilihan yang benar (mulai dari 0).
-// Skor otomatis menyesuaikan jumlah soal (100 / jumlah soal per soal).
-// ============================================================
+/* ---------- Data soal ----------
+   q = pertanyaan, o = pilihan jawaban, k = nomor jawaban benar (mulai dari 0) */
 const SOAL = [
   {
-    tanya: "Siapa penulis Gurindam Dua Belas?",
-    pilihan: [
-      "Raja Ali Haji",
-      "Raja Haji Fisabilillah",
-      "Sultan Mahmud Riayat Syah"
-    ],
-    benar: 0
+    q: "Siapa penulis Gurindam Dua Belas?",
+    o: ["Raja Ali Haji", "Sultan Mahmud Riayat Syah", "Raja Haji Fisabilillah"],
+    k: 0
   },
   {
-    tanya: "Pada tahun berapa Kesultanan Riau-Lingga resmi berdiri setelah Traktat London?",
-    pilihan: [
-      "1722",
-      "1824",
-      "1911"
-    ],
-    benar: 1
+    q: "Pada tahun berapa Kesultanan Riau-Lingga resmi berdiri setelah Traktat London?",
+    o: ["1911", "1722", "1824"],
+    k: 2
   },
   {
-    tanya: "Raja Haji Fisabilillah, Yang Dipertuan Muda Riau IV, gugur saat melawan Belanda di...",
-    pilihan: [
-      "Teluk Ketapang",
-      "Batavia",
-      "Banda Aceh"
-    ],
-    benar: 0
+    q: "Raja Haji Fisabilillah, Yang Dipertuan Muda Riau IV, gugur saat melawan Belanda di...",
+    o: ["Batavia", "Banda Aceh", "Teluk Ketapang"],
+    k: 2
   },
   {
-    tanya: "Pulau Penyengat diberikan oleh Sultan Mahmud Riayat Syah kepada Engku Puteri Raja Hamidah sebagai...",
-    pilihan: [
-      "Hadiah kemenangan perang",
-      "Mas kawin",
-      "Tanda persahabatan dagang"
-    ],
-    benar: 1
+    q: "Pulau Penyengat diberikan oleh Sultan Mahmud Riayat Syah kepada Engku Puteri Raja Hamidah sebagai...",
+    o: ["Mas kawin", "Tanda persahabatan dagang", "Hadiah kemenangan perang"],
+    k: 0
   },
   {
-    tanya: "Kuliner khas Kepulauan Riau yang terbuat dari mi sagu kenyal dengan kuah kari ikan bersantan adalah...",
-    pilihan: [
-      "Gulai Ikan",
-      "Lakse",
-      "Otak-Otak"
-    ],
-    benar: 1
+    q: "Kuliner khas Kepulauan Riau yang terbuat dari mi sagu kenyal dengan kuah kari ikan bersantan adalah...",
+    o: ["Gulai Ikan", "Otak-Otak", "Lakse"],
+    k: 2
   },
   {
-    tanya: "Gonggong, hidangan khas Kepulauan Riau, adalah olahan dari...",
-    pilihan: [
-      "Siput laut",
-      "Udang galah",
-      "Ubur-ubur"
-    ],
-    benar: 0
+    q: "Gonggong, hidangan khas Kepulauan Riau, adalah olahan dari...",
+    o: ["Siput laut", "Ubur-ubur", "Udang galah"],
+    k: 0
   },
   {
-    tanya: "Hidangan khas Natuna dari sagu butir yang dipanggang pipih dan dijuluki \"piza ala Natuna\" adalah...",
-    pilihan: [
-      "Tabel Mando",
-      "Mie Lendir",
-      "Luti Gendang"
-    ],
-    benar: 0
+    q: 'Hidangan khas Natuna dari sagu butir yang dipanggang pipih dan dijuluki "pizza ala Natuna" adalah...',
+    o: ["Luti Gendang", "Tabel Mando", "Mie Lendir"],
+    k: 1
   },
   {
-    tanya: "Tarian Melayu yang dipengaruhi budaya Arab dan diiringi gambus serta marwas adalah...",
-    pilihan: [
-      "Zapin",
-      "Kecak",
-      "Saman"
-    ],
-    benar: 0
+    q: "Tarian Melayu yang dipengaruhi budaya Arab dan diiringi gambus serta marwas adalah...",
+    o: ["Zapin", "Kecak", "Saman"],
+    k: 0
   },
   {
-    tanya: "Satu bait pantun terdiri atas sampiran dan...",
-    pilihan: [
-      "Isi",
-      "Refrain",
-      "Prolog"
-    ],
-    benar: 0
+    q: "Satu bait pantun terdiri atas sampiran dan...",
+    o: ["Isi", "Refrain", "Prolog"],
+    k: 0
   },
   {
-    tanya: "Apa julukan puitis yang sering disematkan untuk Provinsi Kepulauan Riau?",
-    pilihan: [
-      "Bumi Segantang Lada",
-      "Serambi Mekkah",
-      "Bumi Lancang Kuning"
-    ],
-    benar: 0
+    q: "Apa julukan puitis yang sering disematkan untuk Provinsi Kepulauan Riau?",
+    o: ["Serambi Mekkah", "Bumi Segantang Lada", "Bumi Lancang Kuning"],
+    k: 1
   }
 ];
 
+/* ---------- Elemen halaman ---------- */
+const $ = id => document.getElementById(id);
 
-// ============================================================
-// ELEMEN HALAMAN
-// ============================================================
-const form    = document.getElementById('kuis');
-const daftar  = document.getElementById('daftarSoal');
-const pesan   = document.getElementById('pesan');
-const overlay = document.getElementById('overlay');
+const daftar = $("daftarSoal");
+const pesan = $("pesanKuis");
+const overlay = $("overlay");
 
-let sesi = [];
-
-
-// ============================================================
-// FUNGSI BANTU
-// ============================================================
-
-// Mengacak urutan isi array (algoritma Fisher-Yates)
-function acak(arr) {
-  const a = arr.slice();
-
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-
-  return a;
-}
-
-function tutupPopup() {
-  overlay.classList.remove('buka');
-}
-
-
-// ============================================================
-// TAMPILKAN SOAL
-// ============================================================
+/* ---------- Tampilkan soal ---------- */
 function render() {
-  // Urutan pilihan diacak tiap kali kuis dimulai
-  sesi = SOAL.map(s => ({
-    tanya: s.tanya,
-    kunci: s.pilihan[s.benar],
-    pilihan: acak(s.pilihan)
-  }));
+  daftar.innerHTML = SOAL.map((s, i) =>
+    `<div class="soal" id="s${i}">` +
+      `<p>${s.q}</p>` +
+      s.o.map((t, j) =>
+        `<label><input type="radio" name="q${i}" value="${j}">${t}</label>`
+      ).join("") +
+      `<div class="kunci"></div>` +
+    `</div>`
+  ).join("");
 
-  daftar.innerHTML = sesi.map((s, i) => `
-    <fieldset class="soal" id="soal${i}" style="border:2px solid transparent;margin:0 0 22px;min-width:0">
-      <legend style="display:none">Soal ${i + 1}</legend>
-      <p>${i + 1}. ${s.tanya}</p>
-      ${s.pilihan.map((p, j) => `
-        <label>
-          <input type="radio" name="q${i}" value="${j}"> ${p}
-        </label>`).join('')}
-      <span class="kunci"></span>
-    </fieldset>`).join('');
-
-  pesan.textContent = '';
+  pesan.textContent = "";
 }
 
-
-// ============================================================
-// KIRIM JAWABAN KUIS
-// ============================================================
-form.addEventListener('submit', e => {
-  e.preventDefault();
-
-  // 1. Cari soal yang belum dijawab
-  const kosong = [];
-
-  sesi.forEach((s, i) => {
-    const terpilih = form.querySelector(`input[name="q${i}"]:checked`);
-    if (!terpilih) {
-      kosong.push(i + 1);
-    }
-  });
-
-  if (kosong.length) {
-    pesan.textContent = `Jawab dulu soal nomor ${kosong.join(', ')} ya.`;
-    document.getElementById('soal' + (kosong[0] - 1)).scrollIntoView({
-      behavior: 'smooth',
-      block: 'center'
-    });
-    return;
-  }
-
-  // 2. Periksa jawaban
-  let benar = 0;
-
-  sesi.forEach((s, i) => {
-    const terpilih = form.querySelector(`input[name="q${i}"]:checked`);
-    const pilih = s.pilihan[+terpilih.value];
-    const box = document.getElementById('soal' + i);
-    const ok = pilih === s.kunci;
-
-    if (ok) {
-      benar++;
-    }
-
-    box.classList.remove('benar', 'salah');
-    box.classList.add(ok ? 'benar' : 'salah');
-    box.querySelector('.kunci').textContent = ok
-      ? 'Benar!'
-      : 'Salah. Jawaban yang tepat: ' + s.kunci;
-  });
-
-  // 3. Hitung dan tampilkan skor
-  const salah = sesi.length - benar;
-  const skor = Math.round(benar / sesi.length * 100);
-
-  document.getElementById('skorTeks').textContent = skor + '/100';
-  document.getElementById('jmlBenar').textContent = benar;
-  document.getElementById('jmlSalah').textContent = salah;
-
-  pesan.textContent = '';
-  overlay.classList.add('buka');
-  document.getElementById('lihat').focus();
-});
-
-
-// ============================================================
-// TOMBOL POP-UP HASIL
-// ============================================================
-document.getElementById('tutup').onclick = tutupPopup;
-document.getElementById('lihat').onclick = tutupPopup;
-
-overlay.addEventListener('click', e => {
-  if (e.target === overlay) {
-    tutupPopup();
-  }
-});
-
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') {
-    tutupPopup();
-  }
-});
-
-document.getElementById('ulang').onclick = () => {
-  tutupPopup();
-  render();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-};
-
-
-// Tampilkan soal saat halaman dibuka
 render();
 
-
-// ============================================================
-// FORM SARAN
-// (belum terhubung ke server: hanya validasi dan pesan terima kasih)
-// ============================================================
-const formSaran  = document.getElementById('formSaran');
-const pesanSaran = document.getElementById('pesanSaran');
-
-formSaran.addEventListener('submit', e => {
+/* ---------- Tombol Jawab ---------- */
+$("kuis").addEventListener("submit", e => {
   e.preventDefault();
 
-  const isi = document.getElementById('isiSaran').value.trim();
-  pesanSaran.classList.remove('sukses');
+  const jawab = SOAL.map((_, i) =>
+    document.querySelector(`input[name=q${i}]:checked`)
+  );
 
-  if (!isi) {
-    pesanSaran.textContent = 'Saran tidak boleh kosong ya.';
+  // Semua soal harus dijawab dulu
+  if (jawab.some(j => !j)) {
+    pesan.className = "pesan";
+    pesan.textContent = "Jawab semua soal dulu sebelum menekan Jawab.";
     return;
   }
 
-  pesanSaran.classList.add('sukses');
-  pesanSaran.textContent = 'Terima kasih atas sarannya!';
-  formSaran.reset();
+  // Periksa jawaban satu per satu
+  let benar = 0;
+
+  SOAL.forEach((s, i) => {
+    const ok = +jawab[i].value === s.k;
+    const el = $("s" + i);
+
+    el.classList.remove("benar", "salah");
+    el.classList.add(ok ? "benar" : "salah");
+
+    el.querySelector(".kunci").textContent = ok
+      ? "Jawaban kamu benar."
+      : "Jawaban yang benar: " + s.o[s.k];
+
+    if (ok) benar++;
+  });
+
+  // Hitung skor dan isi pop-up
+  const skor = Math.round(benar / SOAL.length * 100);
+
+  $("skor").textContent = skor;
+  $("nBenar").textContent = benar;
+  $("nSalah").textContent = SOAL.length - benar;
+
+  $("terima").textContent =
+    skor === 100 ? "Luar biasa, sempurna!" :
+    skor >= 50 ? "Bagus, terus belajar ya!" :
+    "Ayo coba lagi!";
+
+  pesan.textContent = "";
+  overlay.classList.add("buka");
+  $("lihat").focus();
 });
 
-})();
+/* ---------- Pop-up hasil ---------- */
+const tutup = () => overlay.classList.remove("buka");
+
+$("tutup").onclick = tutup;
+
+$("lihat").onclick = () => {
+  tutup();
+  $("s0").scrollIntoView({ behavior: "smooth", block: "start" });
+};
+
+$("ulang").onclick = () => {
+  tutup();
+  render();
+  $("kuis").scrollIntoView({ behavior: "smooth" });
+};
+
+// Klik area gelap di luar pop-up untuk menutup
+overlay.addEventListener("click", e => {
+  if (e.target === overlay) tutup();
+});
+
+// Tekan Esc untuk menutup
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") tutup();
+});
+
+/* ---------- Form saran ---------- */
+$("formSaran").addEventListener("submit", e => {
+  e.preventDefault();
+
+  const p = $("pesanSaran");
+
+  if (!$("saran").value.trim()) {
+    p.className = "pesan";
+    p.textContent = "Tulis saran kamu dulu sebelum menekan Kirim.";
+    return;
+  }
+
+  p.className = "pesan sukses";
+  p.textContent = "Terima kasih, saran kamu sudah terkirim.";
+
+  $("nama").value = "";
+  $("saran").value = "";
+});

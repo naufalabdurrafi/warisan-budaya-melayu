@@ -4,10 +4,12 @@
 main.kuis-halaman {
   --kz-blue: var(--biru, #2f6db5);
   --kz-blue-dark: #265a96;
+  --kz-btn: var(--biru-tua, #3574b7);
+  --kz-btn-hover: #2a5f98;
   --kz-gold: var(--kuning, #f5c842);
-  --kz-cream: var(--krem, #f7f1d0);
+  --kz-cream: var(--krem, #f5c842);
   --kz-ink: var(--teks, #222);
-  --kz-white: #fffdf2;
+  --kz-white:#f5c842;
   --kz-ok: #2e8b57;
   --kz-bad: #c0392b;
   max-width: none;
@@ -15,10 +17,10 @@ main.kuis-halaman {
   text-align: left;
 }
 
-/* ---------- Hero (gaya sama dengan hero Beranda) ---------- */
+/* ---------- Hero ---------- */
 .hero-kuis {
   position: relative;
-  min-height: clamp(280px, 30vw, 420px);
+  min-height: clamp(240px, 33vw, 420px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -44,43 +46,33 @@ main.kuis-halaman {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(10,14,20,.40), rgba(10,14,20,.20) 45%, rgba(10,14,20,.45));
+  background: linear-gradient(to bottom, rgba(10,14,20,.45), rgba(10,14,20,.10) 50%, rgba(10,14,20,.30));
 }
 .hero-kuis-isi {
   position: relative;
   z-index: 1;
-  box-sizing: border-box;
-  width: calc(100% - 48px);
-  max-width: 980px;
-  padding: 28px 24px;
-  border: 2px dotted var(--biru-muda, #3b8cff);
+  width: 100%;
+  max-width: 680px;
+  padding: 0 24px;
   text-align: center;
 }
-.hero-kuis-pembuka {
-  margin: 0 0 4px;
-  font-family: var(--font-script, cursive);
-  font-size: clamp(1.4rem, 2.6vw, 2.2rem);
-  color: var(--kz-gold);
-  text-shadow: 0 2px 10px rgba(0,0,0,.6);
-}
 .hero-kuis h1 {
-  margin: 0 0 14px;
+  margin: 0 0 10px;
   font-family: var(--font-judul, var(--font-script, cursive));
-  font-size: clamp(2.2rem, 6vw, 4.6rem);
-  font-weight: 600;
-  line-height: 1.05;
-  text-transform: uppercase;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-weight: 400;
+  line-height: 1.1;
   color: var(--kuning, #ffd86b);
   text-shadow: 0 3px 14px rgba(0,0,0,.65);
 }
 .hero-kuis-subjudul {
   margin: 0 auto;
-  max-width: 760px;
-  font-size: clamp(.78rem, 1vw, .95rem);
-  font-weight: 600;
-  line-height: 1.55;
+  max-width: 440px;
+  font-size: clamp(.74rem, 1vw, .86rem);
+  font-weight: 700;
+  line-height: 1.35;
   color: var(--kuning, #ffd86b);
-  text-shadow: 0 1px 6px rgba(0,0,0,.8);
+  text-shadow: 0 1px 6px rgba(0,0,0,.85);
 }
 
 /* ---------- Bagian utama ---------- */
@@ -89,9 +81,18 @@ main.kuis-halaman {
   padding: 56px 0 64px;
 }
 .wadah-kuis {
-  max-width: 760px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 0 clamp(20px, 6vw, 48px);
+}
+.kuis-halaman .judul::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 5px;
+  margin-bottom: 14px;
+  border-radius: 99px;
+  background: var(--kz-gold);
 }
 .kuis-halaman .judul {
   margin: 0 0 6px;
@@ -110,35 +111,58 @@ main.kuis-halaman {
 
 /* ---------- Kuis ---------- */
 .kuis-halaman #kuis {
-  border: 2px dotted var(--kz-blue);
+  background: var(--kz-white);
   border-radius: 8px;
-  padding: 20px;
+  padding: 26px 28px 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.08);
 }
 .kuis-halaman .soal {
-  margin: 0 0 22px;
-  padding: 10px;
+  margin: 0 0 14px !important; /* menimpa margin bawaan dari kuis-saran.js */
+  padding: 8px 10px;
   border-radius: 8px;
   border: 2px solid transparent;
 }
 .kuis-halaman .soal p {
-  margin: 0 0 8px;
-  font-weight: 600;
-  color: var(--kz-blue-dark);
+  margin: 0 0 6px;
+  font-size: .92rem;
+  font-weight: 700;
+  color: var(--kz-btn);
   text-align: left;
 }
 .kuis-halaman .soal label {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 5px 2px;
+  padding: 4px 2px;
   cursor: pointer;
-  font-size: .92rem;
+  font-size: .86rem;
 }
-.kuis-halaman .soal input {
-  accent-color: var(--kz-blue);
+/* Tombol pilihan (radio) bulat dengan garis biru */
+.kuis-halaman .soal input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-grid;
+  place-content: center;
   width: 16px;
   height: 16px;
+  margin: 0;
   flex-shrink: 0;
+  border: 1.5px solid var(--kz-btn);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.kuis-halaman .soal input[type="radio"]::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--kz-btn);
+  transform: scale(0);
+  transition: transform .12s ease-in-out;
+}
+.kuis-halaman .soal input[type="radio"]:checked::before {
+  transform: scale(1);
 }
 .kuis-halaman .soal.benar { border-color: var(--kz-ok); background: rgba(46,139,87,.08); }
 .kuis-halaman .soal.salah { border-color: var(--kz-bad); background: rgba(192,57,43,.08); }
@@ -150,15 +174,15 @@ main.kuis-halaman {
 .kuis-halaman .btn {
   width: 100%;
   border: 0;
-  border-radius: 6px;
-  background: var(--kz-blue);
+  border-radius: 4px;
+  background: var(--kz-btn);
   color: #fff;
-  font-weight: 600;
-  font-size: .95rem;
+  font-weight: 700;
+  font-size: .85rem;
   padding: 11px;
   cursor: pointer;
 }
-.kuis-halaman .btn:hover { background: var(--kz-blue-dark); }
+.kuis-halaman .btn:hover { background: var(--kz-btn-hover); }
 .kuis-halaman .btn:focus-visible,
 .kuis-halaman .tutup:focus-visible,
 .kuis-halaman input:focus-visible,
@@ -272,8 +296,8 @@ main.kuis-halaman {
 
 .kuis-halaman .btn.alt {
   background: transparent;
-  color: var(--kz-blue);
-  border: 2px solid var(--kz-blue);
+  color: var(--kz-btn);
+  border: 2px solid var(--kz-btn);
 }
 .kuis-halaman .btn.alt:hover {
   background: rgba(47,109,181,.1);
@@ -282,11 +306,11 @@ main.kuis-halaman {
 /* ---------- Form saran ---------- */
 .kuis-halaman .kotak-saran {
   background: var(--kz-white);
-  border-radius: 10px;
-  padding: 20px;
+  border-radius: 8px;
+  padding: 26px 28px 24px;
   box-shadow: 0 2px 10px rgba(0,0,0,.08);
 }
-.kuis-halaman .kotak-saran label { display: block; margin-bottom: 4px; font-weight: 600; font-size: .85rem; color: var(--kz-blue-dark); }
+.kuis-halaman .kotak-saran label { display: block; margin-bottom: 4px; font-weight: 700; font-size: .75rem; color: var(--kz-btn); }
 .kuis-halaman .kotak-saran input,
 .kuis-halaman .kotak-saran textarea {
   width: 100%;
@@ -295,18 +319,567 @@ main.kuis-halaman {
   padding: 9px 10px;
   font: inherit;
   font-size: .9rem;
-  border: 1px solid var(--kz-gold);
-  border-radius: 6px;
-  background: var(--kz-cream);
+  border: 1px solid var(--kz-btn);
+  border-radius: 4px;
+  background: #f5c842;
 }
 .kuis-halaman .kotak-saran textarea { resize: vertical; }
 
 /* ---------- Responsif ---------- */
 @media (max-width: 768px) {
-  .hero-kuis { min-height: 260px; }
-  .hero-kuis-isi { width: calc(100% - 32px); padding: 20px 14px; }
-  .hero-kuis-subjudul { font-size: .8rem; }
+  .hero-kuis { min-height: 220px; }
+  .hero-kuis-isi { padding: 0 16px; }
+  .hero-kuis-subjudul { font-size: .78rem; }
   .bagian-kuis { padding: 32px 0 40px; }
-  .kuis-halaman #kuis { padding: 12px; }
+  .kuis-halaman #kuis,
+  .kuis-halaman .kotak-saran { padding: 18px 14px; }
 }
 
+
+/* ---------- Footer (di luar <main>) ---------- */
+footer.footer-kuis {
+  background: var(--kz-btn, #3574b7);
+  color: #fff;
+  padding: 34px clamp(20px, 4vw, 36px) 22px;
+  text-align: left;
+}
+.footer-kuis-atas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 24px;
+}
+.footer-kuis-merek { max-width: 230px; }
+.footer-kuis-logo {
+  margin: 0 0 6px;
+  font-family: var(--font-script, cursive);
+  font-size: 1.7rem;
+  line-height: 1.15;
+  color: #fff8e0;
+}
+.footer-kuis-tagline {
+  margin: 0;
+  font-size: .66rem;
+  line-height: 1.4;
+}
+.footer-kuis-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 24px;
+}
+.footer-kuis-menu a {
+  color: #e9eef7;
+  font-size: .82rem;
+  text-decoration: none;
+}
+.footer-kuis-menu a:hover { text-decoration: underline; }
+.footer-kuis-garis {
+  height: 0;
+  margin: 18px 0 12px;
+  border: 0;
+  border-top: 1px solid rgba(255,255,255,.55);
+}
+.footer-kuis-hak {
+  margin: 0;
+  font-size: .66rem;
+  line-height: 1.4;
+}/* kuis-saran.css : gaya halaman Kuis dan Saran (html/kuis-saran.html) */
+:root {
+  --biru: #4a86c8;
+  --biru-tua: #3574b7;
+  --biru-judul: #3b78bd;
+  --emas: #f5c842;
+  --emas-teks: #ffd86b;
+  --krem: #f6f1cf;
+  --ink: #222;
+  --ok: #2e8b57;
+  --bad: #c0392b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: var(--ink);
+  background: var(--krem);
+}
+
+/* Navigasi */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px 28px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  background: var(--biru);
+  border-bottom: 4px solid #f3e7a0;
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--emas-teks);
+  margin-right: auto;
+  text-decoration: none;
+}
+
+.nav a {
+  font-weight: 600;
+  font-size: .85rem;
+  color: var(--emas-teks);
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: clamp(300px, 44vw, 580px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 24px 0;
+  background-color: #10141a;
+  background-image:
+    linear-gradient(45deg, rgba(245, 200, 66, .12) 25%, transparent 25%, transparent 75%, rgba(245, 200, 66, .12) 75%),
+    linear-gradient(45deg, rgba(245, 200, 66, .12) 25%, transparent 25%, transparent 75%, rgba(245, 200, 66, .12) 75%);
+  background-size: 48px 48px;
+  background-position: 0 0, 24px 24px;
+}
+
+.hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  filter: brightness(1.6) contrast(1.05) saturate(1.1);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 14, 20, .22), rgba(10, 14, 20, 0) 55%, rgba(10, 14, 20, .12));
+}
+
+.hero-isi {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 680px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-family: 'Caveat Brush', cursive;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--emas-teks);
+  text-shadow: 0 3px 14px rgba(0, 0, 0, .65);
+}
+
+.hero p {
+  margin: 0 auto;
+  max-width: 440px;
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--emas-teks);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, .85);
+}
+
+/* Isi */
+.bagian {
+  background: var(--krem);
+  padding: 24px 0 64px;
+}
+
+.wadah {
+  max-width: 1560px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 6vw, 48px);
+}
+
+.judul {
+  margin: 0 0 6px;
+  font-family: 'Kaushan Script', cursive;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  font-weight: 400;
+  color: var(--biru-judul);
+}
+
+.judul::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 5px;
+  margin-bottom: 14px;
+  border-radius: 99px;
+  background: var(--emas);
+}
+
+.saran-judul {
+  margin-top: 56px;
+}
+
+.sub {
+  margin: 0 0 22px;
+  font-size: .88rem;
+  line-height: 1.6;
+}
+
+.kotak {
+  background: var(--krem);
+  border-radius: 8px;
+  padding: 26px 28px 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .12);
+}
+
+/* Soal */
+.soal {
+  margin: 0 0 14px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+}
+
+.soal p {
+  margin: 0 0 6px;
+  font-size: .92rem;
+  font-weight: 700;
+  color: var(--biru-tua);
+}
+
+.soal label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 2px;
+  cursor: pointer;
+  font-size: .86rem;
+}
+
+.soal input[type=radio] {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-grid;
+  place-content: center;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  flex-shrink: 0;
+  border: 1.5px solid var(--biru-tua);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.soal input[type=radio]::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--biru-tua);
+  transform: scale(0);
+  transition: transform .12s;
+}
+
+.soal input[type=radio]:checked::before {
+  transform: scale(1);
+}
+
+.soal.benar {
+  border-color: var(--ok);
+  background: rgba(46, 139, 87, .08);
+}
+
+.soal.salah {
+  border-color: var(--bad);
+  background: rgba(192, 57, 43, .08);
+}
+
+.kunci {
+  display: none;
+  margin-top: 6px;
+  font-size: .82rem;
+}
+
+.soal.benar .kunci {
+  display: block;
+  color: var(--ok);
+}
+
+.soal.salah .kunci {
+  display: block;
+  color: var(--bad);
+}
+
+/* Tombol, form, pesan */
+.btn {
+  width: 100%;
+  border: 0;
+  border-radius: 4px;
+  background: var(--biru-tua);
+  color: #fff;
+  font: 700 .85rem 'Poppins', sans-serif;
+  padding: 11px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #2a5f98;
+}
+
+.btn:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.tutup:focus-visible {
+  outline: 3px solid var(--emas);
+  outline-offset: 2px;
+}
+
+.pesan {
+  min-height: 1.4em;
+  margin: 0 0 10px;
+  color: var(--bad);
+  font-size: .85rem;
+  font-weight: 500;
+}
+
+.pesan.sukses {
+  color: var(--ok);
+}
+
+.kotak label.f {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+  font-size: .75rem;
+  color: var(--biru-tua);
+}
+
+.kotak input[type=text],
+.kotak textarea {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 9px 10px;
+  font: inherit;
+  font-size: .9rem;
+  border: 1px solid var(--biru-tua);
+  border-radius: 4px;
+  background: #f8f4dc;
+}
+
+.kotak textarea {
+  resize: vertical;
+}
+
+/* Pop-up hasil */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 30, 45, .55);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.overlay.buka {
+  display: flex;
+}
+
+.popup {
+  position: relative;
+  background: var(--krem);
+  border-radius: 14px;
+  padding: 26px 28px;
+  width: 100%;
+  max-width: 330px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .3);
+}
+
+.tutup {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: 0;
+  background: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.chip {
+  display: inline-block;
+  background: var(--emas);
+  font-size: .62rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 99px;
+}
+
+.skor {
+  margin: 6px 0 0;
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: var(--biru-judul);
+  line-height: 1.1;
+}
+
+.garis {
+  width: 40px;
+  height: 3px;
+  background: var(--emas);
+  margin: 8px 0 12px;
+  border: 0;
+}
+
+.terima {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #265a96;
+}
+
+.rekap {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.rekap div {
+  flex: 1;
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: .78rem;
+}
+
+.rekap b {
+  display: block;
+  font-size: 1.4rem;
+}
+
+.rekap .b b {
+  color: var(--ok);
+}
+
+.rekap .s b {
+  color: var(--bad);
+}
+
+.aksi {
+  display: flex;
+  gap: 8px;
+}
+
+.aksi .btn {
+  padding: 9px;
+}
+
+.btn.alt {
+  background: transparent;
+  color: var(--biru-tua);
+  border: 2px solid var(--biru-tua);
+}
+
+.btn.alt:hover {
+  background: rgba(47, 109, 181, .1);
+}
+
+/* Footer */
+footer {
+  background: var(--biru-tua);
+  color: #fff;
+  padding: 40px clamp(20px, 4vw, 36px) 28px;
+}
+
+.f-atas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 26px;
+}
+
+.f-merek {
+  max-width: 340px;
+}
+
+.f-logo {
+  margin: 0 0 8px;
+  font-family: 'Kaushan Script', cursive;
+  font-size: 2.4rem;
+  line-height: 1.15;
+  color: #fff8e0;
+}
+
+.f-tag {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.f-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+}
+
+.f-menu a {
+  color: #fff;
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.f-menu a:hover {
+  text-decoration: underline;
+}
+
+.f-garis {
+  height: 0;
+  margin: 24px 0 16px;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, .6);
+}
+
+.f-hak {
+  margin: 0;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+
+@media(max-width:768px) {
+  .bagian {
+    padding: 20px 0 40px;
+  }
+  .kotak {
+    padding: 18px 14px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .soal input[type=radio]::before {
+    transition: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-kuis-menu { justify-content: flex-start; }
+}
