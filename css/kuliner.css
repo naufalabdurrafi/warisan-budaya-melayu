@@ -76,7 +76,7 @@ body.modal-terbuka {
 }
 
 .wadah-kuliner {
-  max-width: 1320px;
+  max-width: 1560px;
   margin: 0 auto;
   padding: 0 clamp(20px, 6.5vw, 96px);
 }
