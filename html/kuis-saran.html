@@ -3,69 +3,102 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Deskripsi singkat halaman ini (ganti sesuai halaman).">
-  <title>Nama Halaman | Lestari Melayu Kepri</title>
+  <title>Kuis dan Saran | Warisan Budaya Melayu</title>
 
   <link rel="stylesheet" href="../css/style.css">
-  <!-- <link rel="stylesheet" href="../css/halaman.css"> -->
+  <link rel="stylesheet" href="../css/kuis.css">
   <script src="../js/script.js" defer></script>
-  <!-- <script src="../js/halaman.js" defer></script> -->
+  <script src="../js/kuis.js" defer></script>
 </head>
 <body>
 
-  <!-- HEADER: jangan diubah -->
   <header>
-    <a class="logo" href="../index.html">Lestari Melayu Kepri</a>
+    <a class="logo" href="../index.html">Warisan Budaya Melayu</a>
     <button id="tombol-menu">Menu</button>
     <nav id="menu">
       <a href="../index.html">Beranda</a>
-      <a href="sejarah-tokoh.html">Tokoh &amp; Sejarah</a>
-      <a href="kesenian.html">Kesenian</a>
+      <a href="sejarah-tokoh.html">Sejarah dan Tokoh</a>
+      <a href="tempat-bersejarah.html">Tempat Bersejarah</a>
+      <a href="seni-pertunjukan.html">Seni Pertunjukan</a>
       <a href="kuliner.html">Kuliner</a>
-      <a href="tempat-bersejarah.html">Situs Bersejarah</a>
-      <a href="sastra.html">Sastra</a>
-      <a href="kuis-saran.html">Kuis &amp; Saran</a>
+      <a href="bahasa-pantun.html">Bahasa dan Pantun</a>
+      <a href="kuis.html">Kuis</a>
     </nav>
   </header>
 
-  <main>
-    <h1>Judul Halaman</h1>
-    <p>Isi halaman ditulis di sini.</p>
+  <main class="kuis-halaman">
 
-    <!-- SUMBER: wajib ada di setiap halaman -->
+    <section class="hero-kuis">
+      <!-- Mau pakai foto? Hapus tanda komentar dan ganti nama filenya:
+      <img class="hero-kuis-foto" src="../assets/images/NAMA-FOTO.jpg" alt=""> -->
+      <div class="hero-kuis-isi">
+        <h1>Kuis dan Saran</h1>
+        <p class="hero-kuis-subjudul">Seberapa jauh Anda mengenal Bumi Segantang Lada? Ikuti kuis interaktifnya atau kirimkan saran terbaik Anda di sini.</p>
+      </div>
+    </section>
+
+    <section class="bagian-kuis">
+    <div class="wadah-kuis">
+
+    <h2 class="judul">Kuis</h2>
+    <p class="sub">Uji pengetahuanmu tentang Kepulauan Riau melalui rangkaian soal interaktif berikut.</p>
+
+    <form id="kuis" novalidate>
+      <div id="daftarSoal"></div>
+      <p class="pesan" id="pesan" role="alert"></p>
+      <button type="submit" class="btn">Jawab</button>
+    </form>
+
+    <h2 class="judul saran-judul">Saran</h2>
+    <p class="sub">Berikan saran, kritik, atau masukan membangun untuk membantu kami menyempurnakan konten dan tampilan website Warisan Budaya Melayu Kepulauan Riau.</p>
+    <form id="formSaran" class="kotak-saran" novalidate>
+      <label for="namaSaran">Nama</label>
+      <input type="text" id="namaSaran" placeholder="Masukkan nama kamu (Opsional)">
+      <label for="isiSaran">Saran</label>
+      <textarea id="isiSaran" rows="5"></textarea>
+      <p class="pesan" id="pesanSaran" role="alert"></p>
+      <button type="submit" class="btn">Kirim</button>
+    </form>
+
+    </div>
+    </section>
+
     <section class="sumber">
       <h2>Sumber</h2>
       <h3>Teks</h3>
       <ul>
-        <li>Nama penulis atau lembaga. Tahun. Judul. Tautan.</li>
+        <li>Soal kuliner (Lakse, Gonggong, Tabel Mando) disusun dari data kuliner pada halaman Kuliner website Warisan Budaya Melayu Kepulauan Riau (Proyek Perancangan Web UMRAH, 2026).</li>
+        <li>Soal lainnya disusun dari halaman Sejarah dan Tokoh, Tempat Bersejarah, Seni Pertunjukan, serta Bahasa dan Pantun pada website yang sama.</li>
+        <!-- Tambahkan rujukan luar kalau ada. Format: Nama penulis atau lembaga. Tahun. Judul. Tautan. -->
       </ul>
       <h3>Foto</h3>
       <ul>
-        <li>nama-file.jpg: pemilik atau sumber foto, lisensi.</li>
+        <li>Halaman ini tidak memakai foto.</li>
       </ul>
     </section>
+
+    <!-- Pop-up hasil kuis -->
+    <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="skorTeks">
+      <div class="popup">
+        <button class="tutup" id="tutup" aria-label="Tutup">&times;</button>
+        <span class="chip">Skor Anda</span>
+        <p class="skor" id="skorTeks">0/100</p>
+        <hr class="garis">
+        <p class="terima">Terimakasih Sudah Menjawab Kuis Kami</p>
+        <div class="rekap">
+          <div class="b"><b id="jmlBenar">0</b>Jawaban benar</div>
+          <div class="s"><b id="jmlSalah">0</b>Jawaban salah</div>
+        </div>
+        <div class="aksi">
+          <button class="btn alt" id="ulang" type="button">Ulangi</button>
+          <button class="btn" id="lihat" type="button">Lihat jawaban</button>
+        </div>
+      </div>
+    </div>
   </main>
 
-  <!-- FOOTER: jangan diubah -->
   <footer>
-    <div class="footer-atas">
-      <div class="footer-merek">
-        <a class="footer-nama" href="../index.html">LESTARI MELAYU KEPRI</a>
-        <p>Merawat ingatan sejarah dan merayakan keelokan budaya Bumi Segantang Lada untuk generasi masa kini.</p>
-      </div>
-      <div class="footer-menu">
-        <a href="../index.html">Beranda</a>
-        <a href="sejarah-tokoh.html">Tokoh &amp; Sejarah</a>
-        <a href="kesenian.html">Kesenian</a>
-        <a href="kuliner.html">Kuliner</a>
-        <a href="tempat-bersejarah.html">Situs Bersejarah</a>
-        <a href="sastra.html">Sastra</a>
-        <a href="kuis-saran.html">Kuis &amp; Saran</a>
-      </div>
-    </div>
-    <div class="footer-bawah">
-      <p>&copy; 2026 Kelompok 2<br>Perancangan Web - Kelas A</p>
-    </div>
+    <p>Warisan Budaya Melayu Kepulauan Riau - Proyek Perancangan Web UMRAH 2026</p>
   </footer>
 
 </body>
