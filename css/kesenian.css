@@ -10,7 +10,7 @@ main.kesenian {
 /* ---------- Hero ---------- */
 .hero-kesenian {
   position: relative;
-  min-height: clamp(320px, 30vw, 420px);
+  min-height: clamp(320px, 30vw, 600px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -56,13 +56,14 @@ main.kesenian {
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
+/* Warna subjudul memakai --subjudul-hero bila ada di style.css. Nilai cadangan: kuning. */
 .hero-kesenian-subjudul {
   margin: 0 auto;
   max-width: 600px;
   font-size: clamp(0.9rem, 1.15vw, 1.05rem);
   font-weight: 500;
   line-height: 1.55;
-  color: #ffffff;
+  color: var(--subjudul-hero, #ffd86b);
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
 }
 
@@ -95,31 +96,69 @@ main.kesenian {
 }
 
 .kesenian-pengantar {
-  margin: 0 0 36px;
+  margin: 0 0 28px;
   max-width: 920px;
   font-size: clamp(0.9rem, 1.05vw, 1rem);
   line-height: 1.6;
   color: var(--teks, #222);
 }
 
-/* ---------- Item kesenian (dua kolom, tanpa kartu) ---------- */
-.seni-item {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  align-items: center;
-  padding: 36px 0;
-  border-bottom: 1px solid #d8c9a0;
-  text-align: left;
+/* ---------- Filter ---------- */
+.filter-kesenian {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 32px;
 }
 
-.seni-item.dibalik .seni-gambar {
-  order: 2;
+.tombol-filter {
+  padding: 8px 18px;
+  border: 2px solid var(--biru, #2f6db5);
+  background: transparent;
+  color: var(--biru, #2f6db5);
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tombol-filter:hover,
+.tombol-filter.aktif {
+  background: var(--biru, #2f6db5);
+  color: #ffffff;
+}
+
+.tombol-filter:focus-visible {
+  outline: 3px solid var(--biru, #2f6db5);
+  outline-offset: 3px;
+}
+
+/* ---------- Kartu kesenian ---------- */
+.daftar-kesenian {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 28px;
+  margin-bottom: 48px;
+}
+
+.seni-item {
+  display: flex;
+  flex-direction: column;
+  background-color: #fffdf3;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(34, 34, 34, 0.1);
+  overflow: hidden;
+}
+
+/* Atribut hidden harus selalu menyembunyikan kartu */
+.seni-item[hidden] {
+  display: none;
 }
 
 .seni-gambar {
   width: 100%;
-  min-width: 0;
 }
 
 .seni-gambar img {
@@ -129,11 +168,10 @@ main.kesenian {
   height: auto;
   object-fit: cover;
   object-position: center;
-  border-radius: 12px;
-  box-shadow: 0 4px 14px rgba(34, 34, 34, 0.12);
 }
 
 .seni-teks {
+  padding: 20px 22px 24px;
   text-align: left;
   min-width: 0;
 }
@@ -152,7 +190,7 @@ main.kesenian {
 .seni-teks h3 {
   margin: 0 0 4px;
   font-family: var(--font-script, cursive);
-  font-size: clamp(1.8rem, 2.4vw, 2.2rem);
+  font-size: clamp(1.7rem, 2.2vw, 2rem);
   font-weight: 600;
   color: var(--biru, #2f6db5);
   line-height: 1.2;
@@ -213,12 +251,6 @@ main.kesenian {
 }
 
 /* ---------- Responsif ---------- */
-@media (max-width: 960px) {
-  .seni-item {
-    gap: 28px;
-  }
-}
-
 @media (max-width: 768px) {
   .hero-kesenian {
     min-height: 220px;
@@ -245,13 +277,7 @@ main.kesenian {
     padding: 0 20px;
   }
 
-  .seni-item {
-    grid-template-columns: 1fr;
+  .daftar-kesenian {
     gap: 20px;
-    padding: 28px 0;
-  }
-
-  .seni-item.dibalik .seni-gambar {
-    order: 0;
   }
 }
