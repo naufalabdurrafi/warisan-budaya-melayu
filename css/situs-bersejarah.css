@@ -1,0 +1,299 @@
+main.situs-bersejarah {
+  max-width: none;
+  padding: 0;
+  text-align: left;
+}
+
+/* ---------- Hero ---------- */
+.hero-situs-bersejarah {
+  position: relative;
+  min-height: clamp(320px, 30vw, 420px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--teks, #222);
+}
+
+.hero-situs-bersejarah-foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-situs-bersejarah::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 20, 26, 0.74),
+    rgba(16, 20, 26, 0.56) 55%,
+    rgba(16, 20, 26, 0.74)
+  );
+}
+
+.hero-situs-bersejarah-isi {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 680px;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.hero-situs-bersejarah h1 {
+  margin: 0 0 10px;
+  font-size: clamp(3rem, 5.2vw, 4.6rem);
+  font-weight: 600;
+  color: var(--kuning, #ffd86b);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.hero-situs-bersejarah-subjudul {
+  margin: 0 auto;
+  max-width: 600px;
+  font-size: clamp(0.9rem, 1.15vw, 1.05rem);
+  font-weight: 500;
+  line-height: 1.55;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+  color: var(--kuning, #ffd86b);
+} 
+
+/* Gaya tambahan untuk fitur search, lokasi, dan sumber */
+    .pencarian-situs {
+      margin: 0 0 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pencarian-situs input {
+      flex: 1 1 260px;
+      max-width: 420px;
+      padding: 10px 14px;
+      border: 1px solid #c9b789;
+      border-radius: 8px;
+      background-color: #ffffff;
+      color: var(--teks, #222);
+      font-size: 0.92rem;
+    }
+
+    .pencarian-situs input:focus {
+      outline: 2px solid var(--biru, #2f6db5);
+      outline-offset: 1px;
+    }
+
+    .info-hasil-cari {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--teks, #222);
+    }
+
+    .lokasi-situs {
+      margin: 0 0 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--biru, #2f6db5);
+    }
+
+    .sumber ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+/* ---------- Bagian utama ---------- */
+.bagian-situs-bersejarah {
+  background-color: var(--krem, #f7f1d0);
+  padding: 56px 0 64px;
+}
+
+.wadah-situs-bersejarah {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 6.5vw, 96px);
+  text-align: left;
+}
+
+.garis-aksen {
+  width: 56px;
+  height: 5px;
+  margin-bottom: 10px;
+  background-color: var(--kuning, #f5c842);
+  border-radius: 3px;
+}
+
+.wadah-situs-bersejarah > h2 {
+  margin: 0 0 10px;
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem);
+  font-weight: 600;
+  color: var(--biru, #2f6db5);
+}
+
+.situs-bersejarah-pengantar {
+  margin: 0 0 36px;
+  max-width: 920px;
+  font-size: clamp(0.9rem, 1.05vw, 1rem);
+  line-height: 1.6;
+  color: var(--teks, #222);
+}
+
+/* ---------- Item situs bersejarah (dua kolom, tanpa kartu) ---------- */
+.situs-bersejarah-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 36px 0;
+  border-bottom: 1px solid #d8c9a0;
+  text-align: left;
+}
+
+.situs-bersejarah-item.dibalik .situs-bersejarah-gambar {
+  order: 2;
+}
+
+.situs-bersejarah-gambar {
+  width: 100%;
+  min-width: 0;
+}
+
+.situs-bersejarah-gambar img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(34, 34, 34, 0.12);
+}
+
+.situs-bersejarah-teks {
+  text-align: left;
+  min-width: 0;
+}
+
+.situs-bersejarah-teks .nomor {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 10px;
+  background-color: var(--kuning, #f5c842);
+  color: var(--teks, #222);
+  font-size: 0.76rem;
+  font-weight: 700;
+  border-radius: 4px;
+}
+
+.situs-bersejarah-teks h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-script, cursive);
+  font-size: clamp(1.8rem, 2.4vw, 2.2rem);
+  font-weight: 600;
+  color: var(--biru, #2f6db5);
+  line-height: 1.2;
+}
+
+.situs-bersejarah-teks .jenis {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+}
+
+.situs-bersejarah-teks .tag {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 4px 14px;
+  background-color: var(--kuning, #f5c842);
+  font-size: 0.76rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.situs-bersejarah-teks p {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* ---------- Penutup ---------- */
+.penutup {
+  max-width: 620px;
+  margin: 48px auto 0;
+  text-align: center;
+}
+
+.penutup .garis-aksen {
+  margin: 0 auto 12px;
+}
+
+.penutup h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-script, cursive);
+  font-size: 1.6rem;
+  color: var(--biru, #2f6db5);
+}
+
+.penutup p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ---------- Sumber ---------- */
+.sumber {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 32px clamp(20px, 6.5vw, 96px);
+  text-align: left;
+}
+
+/* ---------- Responsif ---------- */
+@media (max-width: 960px) {
+  .situs-bersejarah-item {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-situs-bersejarah {
+    min-height: 220px;
+  }
+
+  .hero-situs-bersejarah-isi {
+    padding: 28px 20px;
+  }
+
+  .hero-situs-bersejarah h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-situs-bersejarah-subjudul {
+    font-size: 0.84rem;
+  }
+
+  .bagian-situs-bersejarah {
+    padding: 32px 0 40px;
+  }
+
+  .wadah-situs-bersejarah,
+  .sumber {
+    padding: 0 20px;
+  }
+
+  .situs-bersejarah-item {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 28px 0;
+  }
+
+  .situs-bersejarah-item.dibalik .situs-bersejarah-gambar {
+    order: 0;
+  }
+}

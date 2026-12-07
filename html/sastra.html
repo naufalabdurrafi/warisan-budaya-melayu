@@ -3,38 +3,229 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nama Halaman | Warisan Budaya Melayu</title>
+  <meta name="description" content="Pantun dan kata bijak dari tanah Melayu Kepri.">
+  <title>Sastra | Lestari Melayu Kepri</title>
 
   <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/bahasa-pantun.css">
-  <!-- <link rel="stylesheet" href="../css/halaman.css"> -->
+  <link rel="stylesheet" href="../css/sastra.css">
   <script src="../js/script.js" defer></script>
-  <script src="../js/bahasa-pantun.js"></script>
-  <!-- <script src="../js/halaman.js" defer></script> -->
+  <!-- <script src="../js/sastra.js" defer></script> -->
 </head>
 <body>
 
+  <!-- HEADER: jangan diubah -->
   <header>
-    <a class="logo" href="../index.html">Warisan Budaya Melayu</a>
+    <a class="logo" href="../index.html">Lestari Melayu Kepri</a>
     <button id="tombol-menu">Menu</button>
     <nav id="menu">
       <a href="../index.html">Beranda</a>
-      <a href="sejarah-tokoh.html">Sejarah dan Tokoh</a>
-      <a href="tempat-bersejarah.html">Tempat Bersejarah</a>
-      <a href="seni-pertunjukan.html">Seni Pertunjukan</a>
+      <a href="tokoh-sejarah.html">Tokoh &amp; Sejarah</a>
+      <a href="kesenian.html">Kesenian</a>
       <a href="kuliner.html">Kuliner</a>
-      <a href="bahasa-pantun.html">Bahasa dan Pantun</a>
-      <a href="kuis.html">Kuis</a>
+      <a href="situs-bersejarah.html">Situs Bersejarah</a>
+      <a href="sastra.html">Sastra</a>
+      <a href="kuis-saran.html">Kuis &amp; Saran</a>
     </nav>
   </header>
 
-  <main>
-    <h1>Judul Halaman</h1>
-    <p>Isi halaman ditulis di sini.</p>
+  <main class="halaman-sastra">
+
+    <!-- HERO -->
+    <section class="hero-sastra">
+      <img class="hero-sastra-foto" src="../assets/images/beranda/gambar-hero-section/welcome-section.png" alt="Penari Melayu berbusana adat dengan mahkota emas">
+      <div class="hero-sastra-isi">
+        <h1>Sastra</h1>
+        <p class="hero-sastra-subjudul">Pantun dan Bahasa Melayu Kepri.</p>
+      </div>
+    </section>
+
+    <!-- BAHASA DAN PANTUN -->
+    <section class="isi-sastra">
+      <span class="garis-kuning" aria-hidden="true"></span>
+      <h2>Bahasa &amp; Pantun</h2>
+
+      <!-- Pengenalan bahasa -->
+      <div class="pengenalan-bahasa">
+        <h3>Mengenal Bahasa Melayu</h3>
+        <p>
+          Bahasa Melayu sejak lama menjadi bahasa penghubung (lingua franca) di Nusantara.
+          Bahasa ini dipakai dalam perdagangan dan ikut menyebar seiring masuknya agama Islam.
+          Dari bahasa Melayu inilah bahasa Indonesia berasal.
+        </p>
+        <p>
+          Di Kepulauan Riau, Pulau Penyengat pada abad ke-19 menjadi pusat kegiatan intelektual Melayu-Riau.
+          Dari sana Raja Ali Haji, yang dijuluki Bapak Bahasa, menulis karya seperti Gurindam Dua Belas,
+          Kitab Pengetahuan Bahasa, dan Bustanul Katibin. Ia diangkat menjadi Pahlawan Nasional pada 2004.
+        </p>
+
+        <div class="fakta-grid">
+          <div class="kartu fakta">
+            <strong>Bahasa penghubung</strong>
+            <p>Dipakai dalam perdagangan dan pergaulan di Nusantara.</p>
+          </div>
+          <div class="kartu fakta">
+            <strong>28 Oktober 1928</strong>
+            <p>Ikrar Sumpah Pemuda, tonggak lahirnya bahasa Indonesia.</p>
+          </div>
+          <div class="kartu fakta">
+            <strong>18 Agustus 1945</strong>
+            <p>Bahasa Indonesia ditetapkan sebagai bahasa negara.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Area pantun acak (tampilan dulu, fungsi acak menyusul di js/sastra.js) -->
+      <article class="pantun-utama" id="pantun-acak">
+        <span class="tag">Pantun Perkenalan</span>
+        <p class="pantun-isi" id="pantun-teks">
+          Buah cempedak di luar pagar<br>
+            Ambil galah tolong jolokkan<br>
+            Saya budak baru belajar<br>
+            Kalau salah tolong tunjukkan
+        </p>
+        <div class="pantun-aksi">
+          <button type="button" class="tombol-kuning" id="tombol-pantun-acak">Pantun Lain</button>
+        </div>
+      </article>
+
+      <!-- Penjelasan bahasa -->
+      <h3>Struktur Pantun</h3>
+      <p class="penjelasan">
+        Pantun terdiri dari empat baris. Dua baris pertama adalah sampiran, yaitu gambaran dari alam atau benda sekitar.
+        Dua baris berikutnya adalah isi, yang berisi pesan utama. Rima akhirnya biasanya berpola a-b-a-b.
+      </p>
+
+      <!-- Kumpulan pantun -->
+      <div class="pantun-grid" id="kumpulan-pantun">
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Sindiran</span>
+          <p>Telah pulang ke tanah Melayu sang Haji<br>Bawa kopiah putih dan buah tangannya<br>Sudahlah tak pandai mengaji<br>Dengan orang tua melawan pula</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Sindiran</span>
+          <p>Alangkah ramah Cik Gu menyapa<br>Manis senyumnya macam gula<br>Sudahlah buruk rupa<br>Tak tahu adat pula</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Sukacita</span>
+          <p>Mengait benang dengan peniti<br>Hati-hati terkena jemari<br>Gembiranya perasaan hati<br>Melihat anak cucu datang kemari</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Nasihat</span>
+          <p>Ribut sekali makcik arisan<br>Suara liar macam cambukan cemeti<br>Jika hanya bermalasan<br>Entah bagaimana hidupmu nanti</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Sukacita</span>
+          <p>Berjalan kaki menuju Jimbaran<br>Cuaca hujan segera muncul pelangi<br>Alangkah senangnya menyambut lebaran<br>Keluarga besar datang mengunjungi</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Kasih Sayang</span>
+          <p>Ingin hati memakan kari<br>Kari cendawan batang keladi<br>Girang hati tidak terperi<br>Bertemu adik yang baik budi</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Jenaka</span>
+          <p>Pakcik dan makcik saling berkedip mata<br>Bercanda mesra sambil makan kue serabi<br>Sekelompok lanun memegang senjata<br>Dikira hendak merampok malah bernyanyi</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Teka-teki</span>
+          <p>Alangkah elok emas dan intan<br>Mencari logam itu setengah mati<br>Kelompok lanun berlayar ke lautan<br>Tak tahu apa yang ia cari</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Sindiran</span>
+          <p>Saling tegur sapa saat berpapasan<br>Senyum mengembang di antara mereka<br>Sudahlah tak tampan rupawan<br>Kelakuan macam setan pula</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Sindiran</span>
+          <p>Para berandal pembuat rusuh<br>Ke mana polisi yang harusnya menangkapnya<br>Mengenakan safari kebesaran dan lusuh<br>Ternyata dari datuk juga</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Teka-teki</span>
+          <p>Panglima Kelantan dari Bacuk<br>Hendak meminang puteri seberang<br>Banyak hutan sudah kumasuk<br>Belum kujumpa harimau yang garang</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Jenaka</span>
+          <p>Orang seberang menjual cawan<br>Sambil menjual membawa raga<br>Harimau garang dibuat kawan<br>Lama-lama dimakan juga</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Kasih Sayang</span>
+          <p>Rotan dilipat panjang lima<br>Naik perahu belayar ke Jawa<br>Kalau dapat mati bersama<br>Biar sekubur kita berdua</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Nasihat</span>
+          <p>Orang Jawa hendak ke seberang<br>Naik rakit berdayung galah<br>Jangan percaya kasih dan sayang<br>Salah sedikit hati berubah</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Kasih Sayang</span>
+          <p>Terbang melayang burung tekukur<br>Hinggap mari di dahan jambu<br>Kasih sayang boleh kau ukur<br>Asalkan hati pada yang satu</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Kasih Sayang</span>
+          <p>Jatuh bertabur buah mengkudu<br>Malam-malam ditampar kelawar<br>Bila dah kena penyakit rindu<br>Pujuk rayu tak jadi penawar</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Kasih Sayang</span>
+          <p>Kelapa hijau dimasak minyak<br>Buat mengubat Bentara Dalam<br>Makan tak kenyang tidur tak nyenyak<br>Rindu meracau siang malam</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Kiasan</span>
+          <p>Bunyi berderap suara di padang<br>Serta pedang senapang peluru<br>Harap juga bunga berkembang<br>Kembang tak lama berbalik layu</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Nasihat</span>
+          <p>Dalam petak disemai padi<br>Buat pagar kayu berduri<br>Memang belum pernah terjadi<br>Orang bijak menonjol diri</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Perkenalan</span>
+          <p>Buah cempedak di luar pagar<br>Ambil galah tolong jolokkan<br>Saya budak baru belajar<br>Kalau salah tolong tunjukkan</p>
+        </article>
+
+        <article class="pantun-kartu">
+          <span class="tag">Pantun Nasihat</span>
+          <p>Elok kayu kerana daunnya<br>Dahannya tinggi batangnya besar<br>Elok Melayu kerana pantunnya<br>Pantun berisi tunjuk ajar</p>
+        </article>
+      </div>
+    </section>
   </main>
 
+  <!-- FOOTER: jangan diubah -->
   <footer>
-    <p>Warisan Budaya Melayu Kepulauan Riau - Proyek Perancangan Web UMRAH 2026</p>
+    <div class="footer-atas">
+      <div class="footer-merek">
+        <a class="footer-nama" href="../index.html">LESTARI MELAYU KEPRI</a>
+        <p>Merawat ingatan sejarah dan merayakan keelokan budaya Bumi Segantang Lada untuk generasi masa kini.</p>
+      </div>
+      <div class="footer-menu">
+        <a href="../index.html">Beranda</a>
+        <a href="tokoh-sejarah.html">Tokoh &amp; Sejarah</a>
+        <a href="kesenian.html">Kesenian</a>
+        <a href="kuliner.html">Kuliner</a>
+        <a href="situs-bersejarah.html">Situs Bersejarah</a>
+        <a href="sastra.html">Sastra</a>
+        <a href="kuis-saran.html">Kuis &amp; Saran</a>
+      </div>
+    </div>
+    <div class="footer-bawah">
+      <p>&copy; 2026 Kelompok 2<br>Perancangan Web - Kelas A</p>
+      <a class="footer-sumber" href="LINK_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" aria-label="Sumber informasi dan foto (dibuka di tab baru)"> Cek Sumber Website</a>
+    </div>
   </footer>
 
 </body>
