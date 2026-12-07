@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Deskripsi singkat halaman ini (ganti sesuai halaman).">
-  <title>Nama Halaman | Lestari Melayu Kepri</title>
+  <meta name="description" content="Situs Melayu Kepulauan Riau: Masjid Raya Sultan Riau, Balai Adat Melayu, Benteng Bukit Kursi dan Kompleks Makam Raja Abdurahman.">
+  <title>Situs Bersejarah | Lestari Melayu Kepri</title>
 
   <link rel="stylesheet" href="../css/style.css">
-  <!-- <link rel="stylesheet" href="../css/halaman.css"> -->
+  <link rel="stylesheet" href="../css/situs-bersejarah.css">
   <script src="../js/script.js" defer></script>
-  <!-- <script src="../js/halaman.js" defer></script> -->
+  <script src="../js/situs-bersejarah.js" defer></script>
 </head>
 <body>
-
-  <!-- HEADER: jangan diubah -->
+  
   <header>
     <a class="logo" href="../index.html">Lestari Melayu Kepri</a>
     <button id="tombol-menu">Menu</button>
@@ -22,27 +21,127 @@
       <a href="sejarah-tokoh.html">Tokoh &amp; Sejarah</a>
       <a href="kesenian.html">Kesenian</a>
       <a href="kuliner.html">Kuliner</a>
-      <a href="tempat-bersejarah.html">Situs Bersejarah</a>
+      <a href="situs-bersejarah.html">Situs Bersejarah</a>
       <a href="sastra.html">Sastra</a>
       <a href="kuis-saran.html">Kuis &amp; Saran</a>
     </nav>
   </header>
 
-  <main>
-    <h1>Judul Halaman</h1>
-    <p>Isi halaman ditulis di sini.</p>
+  <main class="situs-bersejarah">
+    <!-- Hero Section -->
+    <section class="hero-situs-bersejarah">
+      <img
+        class="hero-situs-bersejarah-foto"
+        src="../assets/images/beranda/gambar-hero-section/welcome-section.png"
+        alt="Para penari Melayu berpakaian adat"
+      >
+      <div class="hero-situs-bersejarah-isi">
+        <h1>Situs Bersejarah</h1>
+        <p class="hero-situs-bersejarah-subjudul">Situs bersejarah yang mengandung kebudayaan melayu yang kental.</p>
+      </div>
+    </section>
 
-    <!-- SUMBER: wajib ada di setiap halaman -->
-    <section class="sumber">
-      <h2>Sumber</h2>
-      <h3>Teks</h3>
-      <ul>
-        <li>Nama penulis atau lembaga. Tahun. Judul. Tautan.</li>
-      </ul>
-      <h3>Foto</h3>
-      <ul>
-        <li>nama-file.jpg: pemilik atau sumber foto, lisensi.</li>
-      </ul>
+    <!-- Konten situs Bersejarah -->
+    <section class="bagian-situs-bersejarah">
+      <div class="wadah-situs-bersejarah">
+        <div class="kepala-daftar-tempat">
+          <h2 class="judul-daftar-tempat">Tempat Bersejarah Yang Terkenal</h2>
+          <p class="subjudul-daftar-tempat">Jejak kerajaan Melayu di Kepulauan Riau.</p>
+
+          <div class="kotak-cari-tempat">
+            <svg class="ikon-cari-tempat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="cariTempat"
+              class="input-cari-tempat"
+              placeholder="Cari tempat bersejarah..."
+              aria-label="Cari tempat bersejarah"
+            >
+          </div>
+
+          <div class="baris-filter-info">
+            <span id="infoHasilCari">Menampilkan 4 dari 4 tempat</span>
+            <div class="contoh-filter-grup">
+              <span>Contoh filter:</span>
+              <button type="button" class="pil-filter" data-filter="Penyengat">Penyengat</button>
+              <button type="button" class="pil-filter" data-filter="Benteng">Benteng</button>
+              <button type="button" class="pil-filter" data-filter="Masjid">Masjid</button>
+              <button type="button" class="pil-filter" data-filter="Makam">Makam</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="daftar-kartu-tempat">
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/masjid-sultan-riau.png" alt="Masjid Raya Sultan Riau">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Masjid Raya Sultan Riau</h3>
+              <p class="lokasi-tempat lokasi-situs">Pulau Penyengat, Tanjung Pinang</p>
+              <div class="tag-grup">
+                <span class="tag">Masjid</span>
+                <span class="tag">Arsitektur Melayu</span>
+              </div>
+              <p>Masjid Sultan Riau berdiri di Pulau Penyengat dan dikenal dengan arsitektur khas Melayu yang kental. Bangunannya berwarna kuning dengan ornamen yang rapi, dan sering menjadi ikon kebanggaan masyarakat Kepulauan Riau. Masjid ini juga menjadi pusat kegiatan ibadah dan kebudayaan Melayu sampai sekarang.</p>
+            </div>
+          </article>
+
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/pulau-penyengat.png" alt="Pulau Penyengat">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Pulau Penyengat</h3>
+              <p class="lokasi-tempat lokasi-situs">Tanjung Pinang</p>
+              <div class="tag-grup">
+                <span class="tag">Tempat Bersejarah</span>
+                <span class="tag">Kerajaan Melayu</span>
+              </div>
+              <p>Pulau Penyengat adalah pulau kecil di Tanjung Pinang yang dahulu menjadi pusat pemerintahan dan kebudayaan Melayu. Di sini berdiri berbagai bangunan bersejarah, seperti istana dan masjid, yang masih menyimpan cerita tentang kejayaan Kesultanan Riau-Lingga. Pulau ini juga menjadi tempat lahirnya banyak karya sastra dan pemikiran Melayu yang dikenal sampai sekarang.</p>
+            </div>
+          </article>
+
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/benteng-bukit-kursi.png" alt="Benteng Bukit Kursi">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Benteng Bukit Kursi</h3>
+              <p class="lokasi-tempat lokasi-situs">Tanjung Pinang</p>
+              <div class="tag-grup">
+                <span class="tag">Benteng</span>
+                <span class="tag">Peninggalan Pertahanan</span>
+              </div>
+              <p>Benteng Bukit Kursi adalah peninggalan pertahanan yang berdiri di kawasan Pulau Penyengat. Dari bukit ini, pengunjung bisa melihat laut dan kawasan sekitarnya dengan jelas. Benteng ini menjadi saksi masa ketika wilayah Riau berada dalam perhatian kekuatan kolonial. Kawasannya cocok dikunjungi sambil menikmati suasana pulau yang tenang.</p>
+            </div>
+          </article>
+
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/makan-raja-ali-haji.png" alt="Kompleks Makam Raja Abdurahman">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Makam Raja Ali Haji</h3>
+              <p class="lokasi-tempat lokasi-situs">Pulau Penyengat</p>
+              <div class="tag-grup">
+                <span class="tag">Makam</span>
+                <span class="tag">Tokoh Sejarah</span>
+              </div>
+              <p>Makam Raja Ali Haji terletak di Pulau Penyengat, tempat pujangga besar Melayu itu dimakamkan. Banyak pengunjung datang untuk mengenang jasa Raja Ali Haji, terutama lewat karya-karyanya yang membentuk bahasa Melayu. Lokasinya tenang dan sering dijadikan bagian dari perjalanan wisata sejarah di Penyengat.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="penutup">
+          <div class="garis-aksen" aria-hidden="true"></div>
+          <h2>Penutup</h2>
+          <p>situs Melayu adalah bagian dari sejarah melayu kita di Kepulauan Riau. Dengan mempelajari dan mendatangi langsung untuk melihatnya kita ikut menjaga sejarah ini agar tetap hidup untuk generasi berikutnya.</p>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -58,13 +157,14 @@
         <a href="sejarah-tokoh.html">Tokoh &amp; Sejarah</a>
         <a href="kesenian.html">Kesenian</a>
         <a href="kuliner.html">Kuliner</a>
-        <a href="tempat-bersejarah.html">Situs Bersejarah</a>
+        <a href="situs-bersejarah.html">Situs Bersejarah</a>
         <a href="sastra.html">Sastra</a>
         <a href="kuis-saran.html">Kuis &amp; Saran</a>
       </div>
     </div>
     <div class="footer-bawah">
       <p>&copy; 2026 Kelompok 2<br>Perancangan Web - Kelas A</p>
+      <a class="footer-sumber" href="LINK_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" aria-label="Sumber informasi dan foto (dibuka di tab baru)"> Cek Sumber Website</a>
     </div>
   </footer>
 

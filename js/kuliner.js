@@ -5,7 +5,7 @@ const daftarKuliner = [
     id: "gulai-ikan",
     nama: "Gulai Ikan",
     wilayah: "Pesisir Kepulauan Riau",
-    gambar: "assets/images/kuliner/gulai_ikan.jpg",
+    gambar: "assets/images/kuliner/gulai-ikan.jpg",
     alt: "Semangkuk gulai ikan laut segar khas Kepulauan Riau berkuah kuning dengan cabai merah utuh",
     asalUsul:
       "Gulai ikan merupakan salah satu hidangan paling populer di kawasan Melayu, termasuk Kepulauan Riau, yang mengolah ikan laut segar tangkapan pesisir dengan racikan rempah kuat. Di masyarakat Melayu Kepri, hidangan ini berkembang dalam dua karakter utama: gulai bersantan kental yang gurih dengan asam kandis, serta variasi gulai ikan asam pedas tanpa santan yang mengandalkan kesegaran asam jawa atau jeruk kasturi.",
@@ -60,7 +60,7 @@ const daftarKuliner = [
     id: "otak-otak",
     nama: "Otak-Otak",
     wilayah: "Tanjungpinang & Bintan",
-    gambar: "assets/images/kuliner/otak_otak.jpg",
+    gambar: "assets/images/kuliner/otak-otak.jpg",
     alt: "Otak-otak ikan khas Tanjungpinang dan Bintan berwarna jingga kemerahan yang dibungkus daun kelapa dan dibakar",
     asalUsul:
       "Menurut rujukan ensiklopedia komunitas Wikipedia bahasa Melayu, asal-usul otak-otak banyak dikaitkan dengan tradisi nelayan di pesisir Muar (Johor) yang mengolah sisa hasil tangkapan laut bernilai tinggi agar tidak terbuang sebelum menyebar ke Kepulauan Riau dan Singapura. Di Tanjungpinang dan Bintan, otak-otak berkembang menjadi kudapan ikonik dan buah tangan khas dengan ciri adonan ikan tenggiri atau sotong berwarna jingga kemerahan yang dibungkus daun kelapa atau daun pisang lalu dibakar di atas bara.",
@@ -83,7 +83,7 @@ const daftarKuliner = [
     id: "gonggong",
     nama: "Gonggong",
     wilayah: "Tanjungpinang, Bintan & Batam",
-    gambar: "assets/images/kuliner/Siput_Gonggong.jpg",
+    gambar: "assets/images/kuliner/siput-gonggong.jpg",
     alt: "Sajian siput laut gonggong rebus bercangkang utuh disajikan bersama sambal cocolan merah",
     asalUsul:
       "Gonggong adalah siput laut lokal (Laevistrombus canarium atau Strombus turturella) yang banyak hidup di perairan dangkal berpasir lumpur sekitar Pulau Bintan dan Batam. Menjadi ikon kuliner Kota Tanjungpinang—hingga diangkat menjadi motif batik daerah yang mencerminkan geografi Kepri yang 95% berupa lautan—sajian yang sering dijuluki 'escargot khas Kepri' ini lazim direbus lalu dicungkil dagingnya yang kenyal dengan tusuk gigi.",
@@ -104,7 +104,7 @@ const daftarKuliner = [
     id: "mie-lendir",
     nama: "Mie Lendir",
     wilayah: "Tanjungpinang, Batam & Karimun",
-    gambar: "assets/images/kuliner/mie_lendir.jpg",
+    gambar: "assets/images/kuliner/mie-lendir.jpg",
     alt: "Sepiring mie lendir dengan kuah kacang kental, irisan telur rebus, tauge, cabai rawit hijau, dan bawang goreng",
     asalUsul:
       "Merujuk catatan budayawan Melayu Riau Rida K. Liamsi yang dikutip media IDN Times, kuliner sarapan ini bermula sekitar tahun 1960 saat dijajakan berkeliling oleh seorang pedagang asal Jawa bernama Pak Sailun sehingga dikenal sebagai 'Mie Pak Sailun', sebelum diteruskan pedagang lain di kedai-kedai Tanjungpinang, Batam, dan Tanjung Balai Karimun. Julukan 'mie lendir' diberikan karena kuah kacangnya yang berwarna cokelat pekat bertekstur sangat kental mengilap.",
@@ -130,7 +130,7 @@ const daftarKuliner = [
     id: "tabel-mando",
     nama: "Tabel Mando",
     wilayah: "Kabupaten Natuna",
-    gambar: "assets/images/kuliner/Tabel_Mando.jpg",
+    gambar: "assets/images/kuliner/tabel-mando.jpg",
     alt: "Tabel mando khas Kabupaten Natuna berbahan sagu butir dan suwiran ikan panggang di atas piring hijau",
     asalUsul:
       "Tabel mando—juga disebut tipeng mando—merupakan hidangan utama tradisional masyarakat Kabupaten Natuna yang menurut penuturan warga Natuna dalam liputan Kompas tercipta sebagai pangan lokal saat menghadapi cuaca ekstrem. Sagu butir dipipihkan dan dipanggang di atas loyang tipis dengan sedikit minyak menyerupai martabak datar, sehingga kerap dijuluki 'piza ala Natuna' yang paling nikmat disantap selagi hangat sebelum mengeras saat dingin.",
@@ -150,7 +150,7 @@ const daftarKuliner = [
     id: "kernas",
     nama: "Kernas",
     wilayah: "Kabupaten Natuna",
-    gambar: "assets/images/kuliner/Kernas_Natuna.jpg",
+    gambar: "assets/images/kuliner/kernas-natuna.jpg",
     alt: "Kernas goreng khas Kabupaten Natuna berbalut butiran sagu renyah disajikan dengan sambal",
     asalUsul:
       "Kernas (atau kasam) merupakan olahan tradisional khas Kabupaten Natuna yang telah masuk dalam daftar 26 warisan budaya Natuna berstatus Hak Kekayaan Intelektual (HAKI) komunal dari Kemenkumham. Memanfaatkan melimpahnya hasil laut ikan tongkol dan tuna, adonan ikan berbumbu dibalut sagu butir lalu digoreng renyah hingga butiran sagunya menonjol menyerupai nugget, sehingga dikenal luas sebagai 'nuget Natuna'.",
@@ -174,7 +174,7 @@ const daftarKuliner = [
     id: "mie-tarempa",
     nama: "Mie Tarempa",
     wilayah: "Kepulauan Anambas",
-    gambar: "assets/images/kuliner/mie_tarempa.jpg",
+    gambar: "assets/images/kuliner/mie-tarempa.jpg",
     alt: "Sepiring mie tarempa pipih berwarna kemerahan khas Kepulauan Anambas dengan suwiran ikan tongkol dan acar cabai",
     asalUsul:
       "Mie Tarempa berasal dari daerah Tarempa di Kabupaten Kepulauan Anambas dan berkembang luas menjadi menu sarapan serta santapan favorit di Tanjungpinang dan Batam. Mi telur pipihnya (lebih ramping daripada kwetiau) dimasak hingga berwarna kemerahan dengan rasa asam, manis, pedas, dan gurih dari suwiran ikan tongkol; versi otentiknya disajikan kering tanpa kuah, lalu muncul variasi lembab (sedikit kuah) yang paling diminati serta versi basah.",
@@ -199,7 +199,7 @@ const daftarKuliner = [
     id: "luti-gendang",
     nama: "Luti Gendang",
     wilayah: "Kepulauan Anambas & Batam",
-    gambar: "assets/images/kuliner/luti_gendang.jpeg",
+    gambar: "assets/images/kuliner/luti-gendang.jpeg",
     alt: "Roti goreng lonjong luti gendang khas Kepulauan Anambas berisi abon ikan tongkol berbumbu",
     asalUsul:
       "Luti gendang adalah roti goreng lonjong berisi abon atau serunding ikan tongkol berbumbu dari Tarempa, Kepulauan Anambas, yang juga menjadi oleh-oleh khas Batam serta camilan populer di kedai kopi. Menurut penelusuran Tribun Batam dan IDN Times, nama unik ini lahir ketika warga peranakan Tionghoa-Melayu di Anambas melafalkan kata 'roti' menjadi luti, sedangkan kata gendang berasal dari istilah ghendang (atau rendang) yang dalam bahasa Tarempa bermakna digoreng.",
