@@ -44,80 +44,97 @@
     <!-- Konten situs Bersejarah -->
     <section class="bagian-situs-bersejarah">
       <div class="wadah-situs-bersejarah">
-        <div class="garis-aksen" aria-hidden="true"></div>
-        <h2>Situs Bersejarah di Kepulauan Riau</h2>
-        <p class="situs-bersejarah-pengantar">Bekas Warisan Budaya Melayu yang masih ada hingga sekarang.</p>
+        <div class="kepala-daftar-tempat">
+          <h2 class="judul-daftar-tempat">Tempat Bersejarah Yang Terkenal</h2>
+          <p class="subjudul-daftar-tempat">Jejak kerajaan Melayu di Kepulauan Riau.</p>
 
-        <!-- Fitur Kolom Search -->
-        <div class="pencarian-situs">
-          <input
-            type="search"
-            id="carisitus"
-            placeholder="Cari nama situs, lokasi, atau kategori..."
-            aria-label="Cari situs bersejarah"
-          >
-          <p class="info-hasil-cari" id="infoHasilCari">Menampilkan 4 situs bersejarah</p>
+          <div class="kotak-cari-tempat">
+            <svg class="ikon-cari-tempat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="cariTempat"
+              class="input-cari-tempat"
+              placeholder="Cari tempat bersejarah..."
+              aria-label="Cari tempat bersejarah"
+            >
+          </div>
+
+          <div class="baris-filter-info">
+            <span id="infoHasilCari">Menampilkan 4 dari 4 tempat</span>
+            <div class="contoh-filter-grup">
+              <span>Contoh filter:</span>
+              <button type="button" class="pil-filter" data-filter="Penyengat">Penyengat</button>
+              <button type="button" class="pil-filter" data-filter="Benteng">Benteng</button>
+              <button type="button" class="pil-filter" data-filter="Masjid">Masjid</button>
+              <button type="button" class="pil-filter" data-filter="Makam">Makam</button>
+            </div>
+          </div>
         </div>
 
-        <article class="situs-bersejarah-item">
-          <div class="situs-bersejarah-gambar">
-            <img src="../assets/images/situs-bersejarah/masjid_raya_sultan_riau.webp" alt="Masjid Raya Sultan Riau">
-          </div>
-          <div class="situs-bersejarah-teks">
-            <span class="nomor">01</span>
-            <h3>Masjid Raya Sultan Riau</h3>
-            <p class="jenis">Arsitektur Melayu</p>
-            <p class="lokasi-situs">Lokasi: Pulau Penyengat, Kota Tanjungpinang, Kepulauan Riau</p>
-            <span class="tag">Arsitektur, Religi, Lokal</span>
-            <p>Masjid Raya Sultan Riau diyakini dibangun pada abad ke-17. Arsitekturnya menggabungkan elemen arsitektur Melayu dan Islam, menciptakan kesan estetika yang unik. Masjid ini menjadi simbol keagamaan dan budaya Melayu di Kepulauan Riau.</p>
-            <p>Masjid Raya Sultan Riau sering menjadi tujuan wisata religius dan budaya bagi pengunjung dari berbagai penjuru negeri.</p>
-          </div>
-        </article>
+        <div class="daftar-kartu-tempat">
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/masjid-sultan-riau.png" alt="Masjid Raya Sultan Riau">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Masjid Raya Sultan Riau</h3>
+              <p class="lokasi-tempat lokasi-situs">Pulau Penyengat, Tanjung Pinang</p>
+              <div class="tag-grup">
+                <span class="tag">Masjid</span>
+                <span class="tag">Arsitektur Melayu</span>
+              </div>
+              <p>Masjid Sultan Riau berdiri di Pulau Penyengat dan dikenal dengan arsitektur khas Melayu yang kental. Bangunannya berwarna kuning dengan ornamen yang rapi, dan sering menjadi ikon kebanggaan masyarakat Kepulauan Riau. Masjid ini juga menjadi pusat kegiatan ibadah dan kebudayaan Melayu sampai sekarang.</p>
+            </div>
+          </article>
 
-        <article class="situs-bersejarah-item dibalik">
-          <div class="situs-bersejarah-gambar">
-            <img src="../assets/images/situs-bersejarah/balai_adat_melayu.jpeg" alt="Balai Adat Melayu">
-          </div>
-          <div class="situs-bersejarah-teks">
-            <span class="nomor">02</span>
-            <h3>Balai Adat Melayu</h3>
-            <p class="jenis">Arsitektur Melayu</p>
-            <p class="lokasi-situs">Lokasi: Pulau Penyengat, Kota Tanjungpinang, Kepulauan Riau</p>
-            <span class="tag">Arsitektur, Budaya, Lokal</span>
-            <p>Balai Adat Melayu adalah bangunan yang digunakan untuk pertemuan dan acara adat. Arsitekturnya menggabungkan elemen arsitektur Melayu dan tradisional, menciptakan kesan estetika yang unik. Balai ini menjadi simbol kebudayaan dan tradisi Melayu di Kepulauan Riau.</p>
-            <p>Balai Adat Melayu sering menjadi tujuan wisata budaya bagi pengunjung dari berbagai penjuru negeri.</p>
-          </div>
-        </article>
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/pulau-penyengat.png" alt="Pulau Penyengat">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Pulau Penyengat</h3>
+              <p class="lokasi-tempat lokasi-situs">Tanjung Pinang</p>
+              <div class="tag-grup">
+                <span class="tag">Tempat Bersejarah</span>
+                <span class="tag">Kerajaan Melayu</span>
+              </div>
+              <p>Pulau Penyengat adalah pulau kecil di Tanjung Pinang yang dahulu menjadi pusat pemerintahan dan kebudayaan Melayu. Di sini berdiri berbagai bangunan bersejarah, seperti istana dan masjid, yang masih menyimpan cerita tentang kejayaan Kesultanan Riau-Lingga. Pulau ini juga menjadi tempat lahirnya banyak karya sastra dan pemikiran Melayu yang dikenal sampai sekarang.</p>
+            </div>
+          </article>
 
-        <article class="situs-bersejarah-item">
-          <div class="situs-bersejarah-gambar">
-            <img src="../assets/images/situs-bersejarah/benteng_bukit_kursi.jpeg" alt="Benteng Bukit Kursi">
-          </div>
-          <div class="situs-bersejarah-teks">
-            <span class="nomor">03</span>
-            <h3>Benteng Bukit Kursi</h3>
-            <p class="jenis">Arsitektur Melayu</p>
-            <p class="lokasi-situs">Lokasi: Kampung Bukit Kursi, Tanjungpinang Barat, Kota Tanjungpinang</p>
-            <span class="tag">Arsitektur, Sejarah, Lokal</span>
-            <p>Benteng Bukit Kursi adalah bangunan pertahanan yang dibangun pada abad ke-17. Arsitekturnya menggabungkan elemen arsitektur Melayu dan tradisional, menciptakan kesan estetika yang unik. Benteng ini menjadi simbol kekuatan dan keberanian Melayu di Kepulauan Riau.</p>
-            <p>Benteng Bukit Kursi sering menjadi tujuan wisata sejarah bagi pengunjung dari berbagai penjuru negeri.</p>
-          </div>
-        </article>
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/benteng-bukit-kursi.png" alt="Benteng Bukit Kursi">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Benteng Bukit Kursi</h3>
+              <p class="lokasi-tempat lokasi-situs">Tanjung Pinang</p>
+              <div class="tag-grup">
+                <span class="tag">Benteng</span>
+                <span class="tag">Peninggalan Pertahanan</span>
+              </div>
+              <p>Benteng Bukit Kursi adalah peninggalan pertahanan yang berdiri di kawasan Pulau Penyengat. Dari bukit ini, pengunjung bisa melihat laut dan kawasan sekitarnya dengan jelas. Benteng ini menjadi saksi masa ketika wilayah Riau berada dalam perhatian kekuatan kolonial. Kawasannya cocok dikunjungi sambil menikmati suasana pulau yang tenang.</p>
+            </div>
+          </article>
 
-        <article class="situs-bersejarah-item dibalik">
-          <div class="situs-bersejarah-gambar">
-            <img src="../assets/images/situs-bersejarah/kompleks_makam_raja_abdurahman.jpeg" alt="Kompleks Makam Raja Abdurahman">
-          </div>
-          <div class="situs-bersejarah-teks">
-            <span class="nomor">04</span>
-            <h3>Kompleks Makam Raja Abdurahman</h3>
-            <p class="jenis">Arsitektur Melayu</p>
-            <p class="lokasi-situs">Lokasi: Pulau Penyengat, Kota Tanjungpinang, Kepulauan Riau</p>
-            <span class="tag">Makam, Sejarah, Lokal</span>
-            <p>Kompleks Makam Raja Abdurahman adalah situs sejarah yang menjadi situs pemakaman Raja Abdurahman, seorang pemimpin Melayu yang berkontribusi besar dalam sejarah Kepulauan Riau. Arsitekturnya menggabungkan elemen arsitektur Melayu dan tradisional, menciptakan kesan estetika yang unik.</p>
-            <p>Kompleks Makam Raja Abdurahman sering menjadi tujuan wisata sejarah bagi pengunjung dari berbagai penjuru negeri.</p>
-          </div>
-        </article>
+          <article class="situs-bersejarah-item tempat-bersejarah-item">
+            <div class="situs-bersejarah-gambar tempat-bersejarah-gambar">
+              <img src="../assets/images/situs-bersejarah/makan-raja-ali-haji.png" alt="Kompleks Makam Raja Abdurahman">
+            </div>
+            <div class="situs-bersejarah-teks tempat-bersejarah-teks">
+              <h3>Makam Raja Ali Haji</h3>
+              <p class="lokasi-tempat lokasi-situs">Pulau Penyengat</p>
+              <div class="tag-grup">
+                <span class="tag">Makam</span>
+                <span class="tag">Tokoh Sejarah</span>
+              </div>
+              <p>Makam Raja Ali Haji terletak di Pulau Penyengat, tempat pujangga besar Melayu itu dimakamkan. Banyak pengunjung datang untuk mengenang jasa Raja Ali Haji, terutama lewat karya-karyanya yang membentuk bahasa Melayu. Lokasinya tenang dan sering dijadikan bagian dari perjalanan wisata sejarah di Penyengat.</p>
+            </div>
+          </article>
+        </div>
 
         <div class="penutup">
           <div class="garis-aksen" aria-hidden="true"></div>
@@ -125,16 +142,6 @@
           <p>situs Melayu adalah bagian dari sejarah melayu kita di Kepulauan Riau. Dengan mempelajari dan mendatangi langsung untuk melihatnya kita ikut menjaga sejarah ini agar tetap hidup untuk generasi berikutnya.</p>
         </div>
       </div>
-    </section>
-
-    <!-- Bagian Sumber -->
-    <section class="sumber">
-      <div class="garis-aksen" aria-hidden="true"></div>
-      <h3>Sumber Referensi</h3>
-      <ul>
-        <li>Dokumentasi &amp; catatan sejarah Kesultanan Riau-Lingga dan warisan budaya Kepulauan Riau.</li>
-        <li>Profil cagar budaya &amp; destinasi sejarah Kota Tanjungpinang dan Provinsi Kepulauan Riau.</li>
-      </ul>
     </section>
   </main>
 
