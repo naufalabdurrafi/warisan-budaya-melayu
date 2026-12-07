@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mengenal lebih dekat ragam sajian kuliner khas Kepulauan Riau yang sarat nilai sejarah dan kehangatan tradisi Melayu.">
+  <title>Kuliner | Lestari Melayu Kepri</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/kuliner.css">
+  <script src="../js/script.js" defer></script>
+  <script src="../js/kuliner.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="../index.html">Lestari Melayu Kepri</a>
+    <button id="tombol-menu">Menu</button>
+    <nav id="menu">
+      <a href="../index.html">Beranda</a>
+      <a href="sejarah-tokoh.html">Tokoh &amp; Sejarah</a>
+      <a href="kesenian.html">Kesenian</a>
+      <a href="kuliner.html">Kuliner</a>
+      <a href="tempat-bersejarah.html">Situs Bersejarah</a>
+      <a href="sastra.html">Sastra</a>
+      <a href="kuis-saran.html">Kuis &amp; Saran</a>
+    </nav>
+  </header>
+
+  <main class="kuliner">
+    <!-- Hero Section -->
+    <section class="hero-kuliner">
+      <img
+        class="hero-kuliner-foto"
+        src="../assets/images/beranda/gambar-hero-section/welcome-section.png"
+        alt="Para penari perempuan Melayu berpakaian adat dengan mahkota emas memberi hormat"
+      >
+      <div class="hero-kuliner-isi">
+        <h1>Kuliner</h1>
+        <p class="hero-kuliner-subjudul">Mengenal lebih dekat ragam sajian khas Kepulauan Riau yang sarat nilai sejarah dan kehangatan tradisi Melayu.</p>
+      </div>
+    </section>
+
+    <!-- Daftar Galeri Kuliner -->
+    <section class="bagian-kuliner" aria-labelledby="judul-kuliner-kepri">
+      <div class="wadah-kuliner">
+        <div class="garis-aksen" aria-hidden="true"></div>
+        <h2 id="judul-kuliner-kepri">Kuliner Di Kepulauan Riau</h2>
+        <p class="kuliner-pengantar">Cita rasa autentik Melayu Kepulauan Riau yang kaya akan perpaduan rempah nusantara dan kesegaran hasil laut pesisir. Dari hidangan berkuah gurih hingga kudapan tradisional warisan leluhur yang wajib dicoba.</p>
+
+        <div id="galeri-kuliner" class="galeri-kuliner" data-jalur-aset="../" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pop-Up Modal Detail Kuliner -->
+  <div id="modal-kuliner" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-judul" hidden>
+    <div id="modal-kartu" class="modal-kartu">
+      <button type="button" id="tombol-tutup-modal" class="modal-tutup" aria-label="Tutup detail kuliner">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" />
+        </svg>
+      </button>
+
+      <div class="modal-badan">
+        <div class="modal-kiri">
+          <span class="modal-badge">Kuliner Khas Kepri</span>
+          <h2 id="modal-judul" class="modal-judul"></h2>
+          <div class="modal-garis-aksen" aria-hidden="true"></div>
+
+          <h3 class="modal-subjudul">Asal Usul</h3>
+          <p id="modal-asal-usul" class="modal-asal-usul"></p>
+
+          <div class="modal-resep-grid">
+            <div class="modal-kolom">
+              <h4 id="modal-judul-kolom1" class="modal-kolom-judul"></h4>
+              <ul id="modal-isi-kolom1" class="modal-daftar"></ul>
+            </div>
+            <div class="modal-kolom">
+              <h4 id="modal-judul-kolom2" class="modal-kolom-judul"></h4>
+              <ul id="modal-isi-kolom2" class="modal-daftar"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-kanan">
+          <img id="modal-gambar" class="modal-gambar" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-atas">
+      <div class="footer-merek">
+        <a class="footer-nama" href="../index.html">LESTARI MELAYU KEPRI</a>
+        <p>Merawat ingatan sejarah dan merayakan keelokan budaya Bumi Segantang Lada untuk generasi masa kini.</p>
+      </div>
+      <div class="footer-menu">
+        <a href="../index.html">Beranda</a>
+        <a href="sejarah-tokoh.html">Tokoh &amp; Sejarah</a>
+        <a href="kesenian.html">Kesenian</a>
+        <a href="kuliner.html">Kuliner</a>
+        <a href="tempat-bersejarah.html">Situs Bersejarah</a>
+        <a href="sastra.html">Sastra</a>
+        <a href="kuis-saran.html">Kuis &amp; Saran</a>
+      </div>
+    </div>
+    <div class="footer-bawah">
+      <p>&copy; 2026 Kelompok 2<br>Perancangan Web - Kelas A</p>
+    </div>
+  </footer>
+
+</body>
+</html>

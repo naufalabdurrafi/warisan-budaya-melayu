@@ -1,4 +1,4 @@
-/* kuis.css : gaya khusus halaman Kuis dan Saran (html/kuis.html) */
+/* kuis-saran.css : gaya khusus halaman Kuis dan Saran (html/kuis-saran.html) */
 /* Memakai variabel global dari css/style.css bila ada, dengan nilai cadangan */
 
 main.kuis-halaman {
@@ -172,22 +172,93 @@ main.kuis-halaman {
   box-shadow: 0 12px 40px rgba(0,0,0,.3);
   animation: kz-muncul .25s ease-out;
 }
-@keyframes kz-muncul { from { transform: scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .kuis-halaman .popup { animation: none; } }
-.kuis-halaman .tutup { position: absolute; top: 10px; right: 12px; border: 0; background: none; font-size: 1.4rem; line-height: 1; cursor: pointer; color: var(--kz-ink); }
-.kuis-halaman .chip { display: inline-block; background: var(--kz-gold); color: var(--kz-ink); font-size: .62rem; font-weight: 600; padding: 2px 10px; border-radius: 99px; }
-.kuis-halaman .skor { margin: 6px 0 0; font-size: 3.2rem; font-weight: 700; color: var(--kz-blue); line-height: 1.1; }
-.kuis-halaman .garis { width: 40px; height: 3px; background: var(--kz-gold); margin: 8px 0 12px; border: 0; }
-.kuis-halaman .terima { margin: 0 0 14px; font-size: 1.1rem; font-weight: 600; color: var(--kz-blue-dark); }
-.kuis-halaman .rekap { display: flex; gap: 10px; margin-bottom: 16px; }
-.kuis-halaman .rekap div { flex: 1; background: var(--kz-white); color: var(--kz-ink); border-radius: 8px; padding: 8px 10px; font-size: .78rem; }
-.kuis-halaman .rekap b { display: block; font-size: 1.4rem; }
+@keyframes kz-muncul {
+  from { transform: scale(.92); opacity: 0; }
+  to   { transform: none; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kuis-halaman .popup { animation: none; }
+}
+
+.kuis-halaman .tutup {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: 0;
+  background: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--kz-ink);
+}
+
+.kuis-halaman .chip {
+  display: inline-block;
+  background: var(--kz-gold);
+  color: var(--kz-ink);
+  font-size: .62rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 99px;
+}
+
+.kuis-halaman .skor {
+  margin: 6px 0 0;
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: var(--kz-blue);
+  line-height: 1.1;
+}
+
+.kuis-halaman .garis {
+  width: 40px;
+  height: 3px;
+  background: var(--kz-gold);
+  margin: 8px 0 12px;
+  border: 0;
+}
+
+.kuis-halaman .terima {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--kz-blue-dark);
+}
+
+.kuis-halaman .rekap {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.kuis-halaman .rekap div {
+  flex: 1;
+  background: var(--kz-white);
+  color: var(--kz-ink);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: .78rem;
+}
+.kuis-halaman .rekap b {
+  display: block;
+  font-size: 1.4rem;
+}
 .kuis-halaman .rekap .b b { color: var(--kz-ok); }
 .kuis-halaman .rekap .s b { color: var(--kz-bad); }
-.kuis-halaman .aksi { display: flex; gap: 8px; }
+
+.kuis-halaman .aksi {
+  display: flex;
+  gap: 8px;
+}
 .kuis-halaman .aksi .btn { padding: 9px; }
-.kuis-halaman .btn.alt { background: transparent; color: var(--kz-blue); border: 2px solid var(--kz-blue); }
-.kuis-halaman .btn.alt:hover { background: rgba(47,109,181,.1); }
+
+.kuis-halaman .btn.alt {
+  background: transparent;
+  color: var(--kz-blue);
+  border: 2px solid var(--kz-blue);
+}
+.kuis-halaman .btn.alt:hover {
+  background: rgba(47,109,181,.1);
+}
 
 /* ---------- Form saran ---------- */
 .kuis-halaman .kotak-saran {
@@ -227,3 +298,4 @@ main.kuis-halaman {
   .bagian-kuis { padding: 32px 0 40px; }
   .kuis-halaman #kuis { padding: 12px; }
 }
+

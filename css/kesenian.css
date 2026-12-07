@@ -1,0 +1,257 @@
+/* kesenian.css : gaya khusus halaman Kesenian (html/kesenian.html) */
+/* Memakai variabel global dari css/style.css bila ada, dengan nilai cadangan */
+
+main.kesenian {
+  max-width: none;
+  padding: 0;
+  text-align: left;
+}
+
+/* ---------- Hero ---------- */
+.hero-kesenian {
+  position: relative;
+  min-height: clamp(320px, 30vw, 420px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--teks, #222);
+}
+
+.hero-kesenian-foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-kesenian::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 20, 26, 0.74),
+    rgba(16, 20, 26, 0.56) 55%,
+    rgba(16, 20, 26, 0.74)
+  );
+}
+
+.hero-kesenian-isi {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 680px;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.hero-kesenian h1 {
+  margin: 0 0 10px;
+  font-size: clamp(3rem, 5.2vw, 4.6rem);
+  font-weight: 600;
+  color: var(--kuning, #ffd86b);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.hero-kesenian-subjudul {
+  margin: 0 auto;
+  max-width: 600px;
+  font-size: clamp(0.9rem, 1.15vw, 1.05rem);
+  font-weight: 500;
+  line-height: 1.55;
+  color: #ffffff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- Bagian utama ---------- */
+.bagian-kesenian {
+  background-color: var(--krem, #f7f1d0);
+  padding: 56px 0 64px;
+}
+
+.wadah-kesenian {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 6.5vw, 96px);
+  text-align: left;
+}
+
+.garis-aksen {
+  width: 56px;
+  height: 5px;
+  margin-bottom: 10px;
+  background-color: var(--kuning, #f5c842);
+  border-radius: 3px;
+}
+
+.wadah-kesenian > h2 {
+  margin: 0 0 10px;
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem);
+  font-weight: 600;
+  color: var(--biru, #2f6db5);
+}
+
+.kesenian-pengantar {
+  margin: 0 0 36px;
+  max-width: 920px;
+  font-size: clamp(0.9rem, 1.05vw, 1rem);
+  line-height: 1.6;
+  color: var(--teks, #222);
+}
+
+/* ---------- Item kesenian (dua kolom, tanpa kartu) ---------- */
+.seni-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 36px 0;
+  border-bottom: 1px solid #d8c9a0;
+  text-align: left;
+}
+
+.seni-item.dibalik .seni-gambar {
+  order: 2;
+}
+
+.seni-gambar {
+  width: 100%;
+  min-width: 0;
+}
+
+.seni-gambar img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(34, 34, 34, 0.12);
+}
+
+.seni-teks {
+  text-align: left;
+  min-width: 0;
+}
+
+.seni-teks .nomor {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 10px;
+  background-color: var(--kuning, #f5c842);
+  color: var(--teks, #222);
+  font-size: 0.76rem;
+  font-weight: 700;
+  border-radius: 4px;
+}
+
+.seni-teks h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-script, cursive);
+  font-size: clamp(1.8rem, 2.4vw, 2.2rem);
+  font-weight: 600;
+  color: var(--biru, #2f6db5);
+  line-height: 1.2;
+}
+
+.seni-teks .jenis {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+}
+
+.seni-teks .tag {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 4px 14px;
+  background-color: var(--kuning, #f5c842);
+  font-size: 0.76rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.seni-teks p {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* ---------- Penutup ---------- */
+.penutup {
+  max-width: 620px;
+  margin: 48px auto 0;
+  text-align: center;
+}
+
+.penutup .garis-aksen {
+  margin: 0 auto 12px;
+}
+
+.penutup h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-script, cursive);
+  font-size: 1.6rem;
+  color: var(--biru, #2f6db5);
+}
+
+.penutup p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ---------- Sumber ---------- */
+.sumber {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 32px clamp(20px, 6.5vw, 96px);
+  text-align: left;
+}
+
+/* ---------- Responsif ---------- */
+@media (max-width: 960px) {
+  .seni-item {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-kesenian {
+    min-height: 220px;
+  }
+
+  .hero-kesenian-isi {
+    padding: 28px 20px;
+  }
+
+  .hero-kesenian h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-kesenian-subjudul {
+    font-size: 0.84rem;
+  }
+
+  .bagian-kesenian {
+    padding: 32px 0 40px;
+  }
+
+  .wadah-kesenian,
+  .sumber {
+    padding: 0 20px;
+  }
+
+  .seni-item {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 28px 0;
+  }
+
+  .seni-item.dibalik .seni-gambar {
+    order: 0;
+  }
+}

@@ -4,11 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kuis dan Saran | Warisan Budaya Melayu</title>
-
   <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/kuis.css">
-  <script src="../js/script.js" defer></script>
-  <script src="../js/kuis.js" defer></script>
+  <link rel="stylesheet" href="../css/kuis-saran.css">
 </head>
 <body>
 
@@ -22,7 +19,7 @@
       <a href="seni-pertunjukan.html">Seni Pertunjukan</a>
       <a href="kuliner.html">Kuliner</a>
       <a href="bahasa-pantun.html">Bahasa dan Pantun</a>
-      <a href="kuis.html">Kuis</a>
+      <a href="kuis-saran.html">Kuis dan Saran</a>
     </nav>
   </header>
 
@@ -63,6 +60,20 @@
     </div>
     </section>
 
+    <section class="sumber">
+      <h2>Sumber</h2>
+      <h3>Teks</h3>
+      <ul>
+        <li>Soal kuliner (Lakse, Gonggong, Tabel Mando) disusun dari data kuliner pada halaman Kuliner website Warisan Budaya Melayu Kepulauan Riau (Proyek Perancangan Web UMRAH, 2026).</li>
+        <li>Soal lainnya disusun dari halaman Sejarah dan Tokoh, Tempat Bersejarah, Seni Pertunjukan, serta Bahasa dan Pantun pada website yang sama.</li>
+        <!-- Tambahkan rujukan luar kalau ada. Format: Nama penulis atau lembaga. Tahun. Judul. Tautan. -->
+      </ul>
+      <h3>Foto</h3>
+      <ul>
+        <li>Halaman ini tidak memakai foto.</li>
+      </ul>
+    </section>
+
     <!-- Pop-up hasil kuis -->
     <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="skorTeks">
       <div class="popup">
@@ -70,7 +81,7 @@
         <span class="chip">Skor Anda</span>
         <p class="skor" id="skorTeks">0/100</p>
         <hr class="garis">
-        <p class="terima">Terimakasih Sudah Menjawab Kuis Kami</p>
+        <p class="terima">Terima Kasih Sudah Menjawab Kuis dan Saran Kami</p>
         <div class="rekap">
           <div class="b"><b id="jmlBenar">0</b>Jawaban benar</div>
           <div class="s"><b id="jmlSalah">0</b>Jawaban salah</div>
@@ -87,5 +98,6 @@
     <p>Warisan Budaya Melayu Kepulauan Riau - Proyek Perancangan Web UMRAH 2026</p>
   </footer>
 
+  <script src="../js/kuis-saran.js"></script>
 </body>
 </html>
