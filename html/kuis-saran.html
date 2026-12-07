@@ -3,12 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nama Halaman | Warisan Budaya Melayu</title>
-
+  <title>Kuis dan Saran | Warisan Budaya Melayu</title>
   <link rel="stylesheet" href="../css/style.css">
-  <!-- <link rel="stylesheet" href="../css/halaman.css"> -->
-  <script src="../js/script.js" defer></script>
-  <!-- <script src="../js/halaman.js" defer></script> -->
+  <link rel="stylesheet" href="../css/kuis-saran.css">
 </head>
 <body>
 
@@ -22,18 +19,85 @@
       <a href="seni-pertunjukan.html">Seni Pertunjukan</a>
       <a href="kuliner.html">Kuliner</a>
       <a href="bahasa-pantun.html">Bahasa dan Pantun</a>
-      <a href="kuis.html">Kuis</a>
+      <a href="kuis-saran.html">Kuis dan Saran</a>
     </nav>
   </header>
 
-  <main>
-    <h1>Judul Halaman</h1>
-    <p>Isi halaman ditulis di sini.</p>
+  <main class="kuis-halaman">
+
+    <section class="hero-kuis">
+      <!-- Mau pakai foto? Hapus tanda komentar dan ganti nama filenya:
+      <img class="hero-kuis-foto" src="../assets/images/NAMA-FOTO.jpg" alt=""> -->
+      <div class="hero-kuis-isi">
+        <h1>Kuis dan Saran</h1>
+        <p class="hero-kuis-subjudul">Seberapa jauh Anda mengenal Bumi Segantang Lada? Ikuti kuis interaktifnya atau kirimkan saran terbaik Anda di sini.</p>
+      </div>
+    </section>
+
+    <section class="bagian-kuis">
+    <div class="wadah-kuis">
+
+    <h2 class="judul">Kuis</h2>
+    <p class="sub">Uji pengetahuanmu tentang Kepulauan Riau melalui rangkaian soal interaktif berikut.</p>
+
+    <form id="kuis" novalidate>
+      <div id="daftarSoal"></div>
+      <p class="pesan" id="pesan" role="alert"></p>
+      <button type="submit" class="btn">Jawab</button>
+    </form>
+
+    <h2 class="judul saran-judul">Saran</h2>
+    <p class="sub">Berikan saran, kritik, atau masukan membangun untuk membantu kami menyempurnakan konten dan tampilan website Warisan Budaya Melayu Kepulauan Riau.</p>
+    <form id="formSaran" class="kotak-saran" novalidate>
+      <label for="namaSaran">Nama</label>
+      <input type="text" id="namaSaran" placeholder="Masukkan nama kamu (Opsional)">
+      <label for="isiSaran">Saran</label>
+      <textarea id="isiSaran" rows="5"></textarea>
+      <p class="pesan" id="pesanSaran" role="alert"></p>
+      <button type="submit" class="btn">Kirim</button>
+    </form>
+
+    </div>
+    </section>
+
+    <section class="sumber">
+      <h2>Sumber</h2>
+      <h3>Teks</h3>
+      <ul>
+        <li>Soal kuliner (Lakse, Gonggong, Tabel Mando) disusun dari data kuliner pada halaman Kuliner website Warisan Budaya Melayu Kepulauan Riau (Proyek Perancangan Web UMRAH, 2026).</li>
+        <li>Soal lainnya disusun dari halaman Sejarah dan Tokoh, Tempat Bersejarah, Seni Pertunjukan, serta Bahasa dan Pantun pada website yang sama.</li>
+        <!-- Tambahkan rujukan luar kalau ada. Format: Nama penulis atau lembaga. Tahun. Judul. Tautan. -->
+      </ul>
+      <h3>Foto</h3>
+      <ul>
+        <li>Halaman ini tidak memakai foto.</li>
+      </ul>
+    </section>
+
+    <!-- Pop-up hasil kuis -->
+    <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="skorTeks">
+      <div class="popup">
+        <button class="tutup" id="tutup" aria-label="Tutup">&times;</button>
+        <span class="chip">Skor Anda</span>
+        <p class="skor" id="skorTeks">0/100</p>
+        <hr class="garis">
+        <p class="terima">Terima Kasih Sudah Menjawab Kuis dan Saran Kami</p>
+        <div class="rekap">
+          <div class="b"><b id="jmlBenar">0</b>Jawaban benar</div>
+          <div class="s"><b id="jmlSalah">0</b>Jawaban salah</div>
+        </div>
+        <div class="aksi">
+          <button class="btn alt" id="ulang" type="button">Ulangi</button>
+          <button class="btn" id="lihat" type="button">Lihat jawaban</button>
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer>
     <p>Warisan Budaya Melayu Kepulauan Riau - Proyek Perancangan Web UMRAH 2026</p>
   </footer>
 
+  <script src="../js/kuis-saran.js"></script>
 </body>
 </html>
