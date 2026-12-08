@@ -257,11 +257,11 @@
   }
 
   .garis-kuning {
-    margin-bottom: 24px;
+    margin-bottom: 10px;
   }
 
   .isi-sastra h2 {
-    font-size: 2.5rem;
+    font-size: 33.6px;
   }
 
   .sub-sastra {
@@ -270,7 +270,7 @@
 
   .isi-sastra h3 {
     margin-top: 32px;
-    font-size: 1.5rem;
+    font-size: 23px;
   }
 
   .penjelasan {
@@ -355,4 +355,13 @@
   .pengenalan-bahasa .fakta p {
     text-align: left;
   }
+}
+
+/* Transisi halus saat pantun acak berganti */
+.pantun-utama .pantun-isi,
+.pantun-utama .tag { transition: opacity .15s ease; }
+.pantun-utama.berganti .pantun-isi,
+.pantun-utama.berganti .tag { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .pantun-utama .pantun-isi, .pantun-utama .tag { transition: none; }
 }
