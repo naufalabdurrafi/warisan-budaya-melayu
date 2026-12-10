@@ -85,17 +85,28 @@ main.situs-bersejarah {
 }
 
 /* ---------- Kepala daftar, search bar & contoh filter ---------- */
-.kepala-daftar-tempat {
-  margin-bottom: 20px;
+.kepala-daftar-tempat .garis-aksen {
+  display: none;
 }
 
 .judul-daftar-tempat {
+  position: relative;
   margin: 0 0 4px;
   font-family: var(--font-script, cursive);
   font-size: clamp(1.9rem, 2.8vw, 2.5rem);
   font-weight: 600;
   color: var(--biru, #2f6db5);
   line-height: 1.25;
+}
+
+.judul-daftar-tempat::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 5px;
+  margin-bottom: 10px;
+  background-color: var(--kuning, #f5c842);
+  border-radius: 3px;
 }
 
 .subjudul-daftar-tempat {
