@@ -291,6 +291,48 @@ footer {
   color: var(--kuning);
 }
 
+/* Penanda menu aktif */
+#menu a {
+  position: relative;
+  z-index: 1;
+  transition: color 0.35s ease;
+}
+
+.penanda-nav {
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  background-color: #263B4F;
+  border-radius: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: left 0.35s ease, top 0.35s ease, width 0.35s ease, height 0.35s ease, opacity 0.2s ease;
+}
+
+.penanda-nav.tampil {
+  opacity: 1;
+}
+
+/* Teks kuning muncul setelah pil sampai di tautan aktif */
+#menu.nav-aktif a[aria-current="page"] {
+  color: var(--kuning);
+}
+
+/* Cadangan kalau penanda tidak tampil (misalnya menu tertutup di HP) */
+#menu:not(.nav-geser) a[aria-current="page"] {
+  color: var(--kuning);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .penanda-nav,
+  #menu a {
+    transition: none;
+  }
+}
+
 @media (min-width: 800px) {
   .footer-atas {
     flex-direction: row;

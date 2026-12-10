@@ -15,7 +15,7 @@ main.beranda {
 }
 
 .bagian {
-  padding: 48px 0;
+  padding: 28px 0;
 }
 
 .garis-kuning {
@@ -46,7 +46,7 @@ main.beranda {
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  min-height: 460px;
+  min-height: clamp(320px, 30vw, 420px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -67,7 +67,12 @@ main.beranda {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(34, 34, 34, 0.85), rgba(34, 34, 34, 0.55) 60%, rgba(34, 34, 34, 0.7));
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 20, 26, 0.74),
+    rgba(16, 20, 26, 0.56) 55%,
+    rgba(16, 20, 26, 0.74)
+  );
 }
 
 .hero-isi {
@@ -231,7 +236,7 @@ main.beranda {
   height: 14px;
   margin-top: 6px;
   margin-left: 3px;
-  background-color: var(--krem);
+  background-color: #FADA7A;
   border: 3px solid var(--biru);
   border-radius: 50%;
 }
@@ -313,48 +318,65 @@ main.beranda {
 }
 
 /* ---------- Kesenian ---------- */
-.seni {
+.tag + .tag {
+  margin-left: 4px;
+}
+
+.daftar-seni {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px;
-  padding: 24px 0;
-  border-bottom: 1px solid var(--biru);
+  gap: 20px;
 }
 
-.seni:last-child {
-  border-bottom: none;
-}
-
-.seni img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1.8 / 1;
-  object-fit: cover;
+.kartu-seni {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--biru);
   border-radius: var(--radius);
 }
 
-.seni-isi {
-  align-self: center;
+.kartu-seni img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
 
-.seni-isi .nama {
-  margin-top: 8px;
+.kartu-seni .isi-kartu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px;
+}
+
+.kartu-seni .nama {
+  margin: 8px 0 2px;
+  font-family: var(--font-script);
   font-size: 1.7rem;
-  font-weight: 500;
+  font-weight: 400;
+  color: var(--biru);
 }
 
-.seni-isi .jenis {
+.kartu-seni .jenis {
   margin: 0 0 8px;
+  font-size: 0.85rem;
+}
+
+.deskripsi-seni {
   font-size: 0.9rem;
 }
 
-.seni-isi p {
-  margin: 0 0 10px;
+.selengkapnya {
+  margin: 20px 0 0;
+  text-align: right;
+  font-size: 0.85rem;
 }
 
-.tag + .tag {
-  margin-left: 4px;
+.selengkapnya a {
+  color: var(--biru);
 }
 
 /* ---------- Kuliner ---------- */
@@ -429,11 +451,11 @@ main.beranda {
 /* ---------- Layar lebar ---------- */
 @media (min-width: 800px) {
   .bagian {
-    padding: 64px 0;
+    padding: 40px 0;
   }
 
   .hero {
-    min-height: clamp(520px, 42vw, 760px);
+    min-height: clamp(320px, 30vw, 420px);
   }
 
   .hero-sapaan {
@@ -441,15 +463,17 @@ main.beranda {
   }
 
   .hero h1 {
-    font-size: clamp(3rem, 5.4vw, 6rem);
+    font-size: clamp(3rem, 5.2vw, 4.6rem);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
   }
 
   .hero-teks {
     font-size: clamp(0.9rem, 1.05vw, 1.1rem);
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
   }
 
   .pembuka {
-    padding: 64px 0;
+    padding: 40px 0;
   }
 
   .pembuka blockquote {
@@ -514,22 +538,21 @@ main.beranda {
     font-size: clamp(0.85rem, 1.05vw, 1.05rem);
   }
 
-  .seni {
-    grid-template-columns: 1fr 1fr;
-    gap: 5%;
-    align-items: center;
+    .daftar-seni {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
   }
 
-  .seni-balik img {
-    order: 2;
+  .kartu-seni .isi-kartu {
+    padding: 20px;
   }
 
-  .seni-isi .nama {
+  .kartu-seni .nama {
     font-size: clamp(1.7rem, 2.4vw, 2.6rem);
   }
 
-  .seni-isi p {
-    font-size: clamp(0.95rem, 1.1vw, 1.1rem);
+  .deskripsi-seni {
+    font-size: clamp(0.9rem, 1.05vw, 1.05rem);
   }
 
   /* kuliner sedikit menjorok ke dalam, seperti di wireframe */
