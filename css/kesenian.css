@@ -138,17 +138,17 @@ main.kesenian {
 /* ---------- Kartu kesenian ---------- */
 .daftar-kesenian {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
-  gap: 28px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
   margin-bottom: 48px;
 }
 
 .seni-item {
   display: flex;
   flex-direction: column;
-  background-color: #fffdf3;
-  border-radius: 16px;
-  box-shadow: 0 6px 20px rgba(34, 34, 34, 0.1);
+  background-color: var(--krem, #f7f1d0);
+  border: 1px solid rgba(47, 109, 181, 0.45);
+  border-radius: 10px;
   overflow: hidden;
 }
 
@@ -171,26 +171,27 @@ main.kesenian {
 }
 
 .seni-teks {
-  padding: 20px 22px 24px;
+  flex: 1;
+  padding: 16px 18px 20px;
   text-align: left;
   min-width: 0;
 }
 
 .seni-teks .nomor {
   display: inline-block;
-  margin-bottom: 8px;
-  padding: 2px 10px;
+  margin-bottom: 6px;
+  padding: 1px 8px;
   background-color: var(--kuning, #f5c842);
   color: var(--teks, #222);
-  font-size: 0.76rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  border-radius: 4px;
+  border-radius: 3px;
 }
 
 .seni-teks h3 {
-  margin: 0 0 4px;
+  margin: 0 0 2px;
   font-family: var(--font-script, cursive);
-  font-size: clamp(1.7rem, 2.2vw, 2rem);
+  font-size: clamp(1.4rem, 1.8vw, 1.7rem);
   font-weight: 600;
   color: var(--biru, #2f6db5);
   line-height: 1.2;
@@ -198,23 +199,24 @@ main.kesenian {
 
 .seni-teks .jenis {
   margin: 0 0 8px;
-  font-size: 0.85rem;
+  font-size: 0.78rem;
+  color: var(--teks, #222);
 }
 
 .seni-teks .tag {
   display: inline-block;
-  margin-bottom: 14px;
-  padding: 4px 14px;
+  margin-bottom: 12px;
+  padding: 3px 12px;
   background-color: var(--kuning, #f5c842);
-  font-size: 0.76rem;
+  font-size: 0.68rem;
   font-weight: 600;
   border-radius: 999px;
 }
 
 .seni-teks p {
-  margin: 0 0 12px;
-  font-size: 0.92rem;
-  line-height: 1.6;
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+  line-height: 1.55;
   text-align: left;
 }
 
