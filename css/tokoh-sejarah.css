@@ -46,7 +46,7 @@ main.tokoh-sejarah {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.45));
+  background: rgba(0, 0, 0, 0.58);
 }
 
 .hero-sejarah-isi {
@@ -204,9 +204,9 @@ main.tokoh-sejarah {
 
 .kartu-tokoh img {
   display: block;
-  width: 100%;
+  width: 65%;
   aspect-ratio: 6 / 5;
-  object-fit: cover;
+  object-fit: contain;
   object-position: top;
 }
 
@@ -363,7 +363,7 @@ main.tokoh-sejarah {
     font-size: 0.7rem;
   }
 
-  /* Kartu tokoh: foto kiri (3:4), teks kanan */
+  /* Kartu tokoh: foto kiri, teks kanan */
   .daftar-tokoh {
     gap: 28px;
   }
@@ -373,9 +373,13 @@ main.tokoh-sejarah {
   }
 
   .kartu-tokoh img {
-    flex: 0 0 23%;
-    width: 23%;
-    aspect-ratio: 0.762;
+    flex: 0 0 300px;
+    width: 300px;
+    height: auto;
+    align-self: stretch;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: top;
   }
 
   .isi-tokoh {
