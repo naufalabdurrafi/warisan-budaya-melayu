@@ -64,6 +64,13 @@ main.situs-bersejarah {
 }
 
 /* ---------- Bagian utama ---------- */
+button.aktif,
+button[aria-pressed="true"] {
+  background-color: var(--biru, #2f6db5);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(47, 109, 181, 0.28);
+}
+
 .bagian-situs-bersejarah {
   background-color: var(--krem, #f7f1d0);
   padding: 56px 0 64px;
@@ -85,17 +92,28 @@ main.situs-bersejarah {
 }
 
 /* ---------- Kepala daftar, search bar & contoh filter ---------- */
-.kepala-daftar-tempat {
-  margin-bottom: 20px;
+.kepala-daftar-tempat .garis-aksen {
+  display: none;
 }
 
 .judul-daftar-tempat {
+  position: relative;
   margin: 0 0 4px;
   font-family: var(--font-script, cursive);
   font-size: clamp(1.9rem, 2.8vw, 2.5rem);
   font-weight: 600;
   color: var(--biru, #2f6db5);
   line-height: 1.25;
+}
+
+.judul-daftar-tempat::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 5px;
+  margin-bottom: 10px;
+  background-color: var(--kuning, #f5c842);
+  border-radius: 3px;
 }
 
 .subjudul-daftar-tempat {
@@ -367,4 +385,17 @@ main.situs-bersejarah {
   .tempat-bersejarah-teks {
     padding: 14px 16px 16px;
   }
+}
+
+/* ---------- Tambahan visibilitas kartu & gambar ---------- */
+.situs-bersejarah-item:not([style*="display: none"]),
+.tempat-bersejarah-item:not([style*="display: none"]) {
+  visibility: visible;
+  opacity: 1;
+}
+
+.situs-bersejarah-gambar img,
+.tempat-bersejarah-gambar img {
+  visibility: visible;
+  opacity: 1;
 }
