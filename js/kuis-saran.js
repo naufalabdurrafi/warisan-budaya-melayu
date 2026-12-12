@@ -1,174 +1,163 @@
-/* kuis-saran.js : logika kuis dan form saran (html/kuis-saran.html) */
+/* kuis-saran.js : logika kuis dan form saran (html/kuis-saran.html)
+   Soal ditulis langsung di HTML. Tiap .soal punya atribut data-benar
+   berisi nomor pilihan yang benar (mulai dari 0). */
 
-/* ---------- Data soal ----------
-   q = pertanyaan, o = pilihan jawaban, k = nomor jawaban benar (mulai dari 0) */
-const SOAL = [
-  {
-    q: "Siapa penulis Gurindam Dua Belas?",
-    o: ["Raja Ali Haji", "Sultan Mahmud Riayat Syah", "Raja Haji Fisabilillah"],
-    k: 0
-  },
-  {
-    q: "Pada tahun berapa Kesultanan Riau-Lingga resmi berdiri setelah Traktat London?",
-    o: ["1911", "1722", "1824"],
-    k: 2
-  },
-  {
-    q: "Raja Haji Fisabilillah, Yang Dipertuan Muda Riau IV, gugur saat melawan Belanda di...",
-    o: ["Batavia", "Banda Aceh", "Teluk Ketapang"],
-    k: 2
-  },
-  {
-    q: "Pulau Penyengat diberikan oleh Sultan Mahmud Riayat Syah kepada Engku Puteri Raja Hamidah sebagai...",
-    o: ["Mas kawin", "Tanda persahabatan dagang", "Hadiah kemenangan perang"],
-    k: 0
-  },
-  {
-    q: "Kuliner khas Kepulauan Riau yang terbuat dari mi sagu kenyal dengan kuah kari ikan bersantan adalah...",
-    o: ["Gulai Ikan", "Otak-Otak", "Lakse"],
-    k: 2
-  },
-  {
-    q: "Gonggong, hidangan khas Kepulauan Riau, adalah olahan dari...",
-    o: ["Siput laut", "Ubur-ubur", "Udang galah"],
-    k: 0
-  },
-  {
-    q: 'Hidangan khas Natuna dari sagu butir yang dipanggang pipih dan dijuluki "pizza ala Natuna" adalah...',
-    o: ["Luti Gendang", "Tabel Mando", "Mie Lendir"],
-    k: 1
-  },
-  {
-    q: "Tarian Melayu yang dipengaruhi budaya Arab dan diiringi gambus serta marwas adalah...",
-    o: ["Zapin", "Kecak", "Saman"],
-    k: 0
-  },
-  {
-    q: "Satu bait pantun terdiri atas sampiran dan...",
-    o: ["Isi", "Refrain", "Prolog"],
-    k: 0
-  },
-  {
-    q: "Apa julukan puitis yang sering disematkan untuk Provinsi Kepulauan Riau?",
-    o: ["Serambi Mekkah", "Bumi Segantang Lada", "Bumi Lancang Kuning"],
-    k: 1
-  }
-];
+(function () {
+  "use strict";
 
-/* ---------- Elemen halaman ---------- */
-const $ = id => document.getElementById(id);
+  var formKuis = document.getElementById("kuis");
+  var daftarSoal = document.querySelectorAll(".soal");
+  var pesanKuis = document.getElementById("pesanKuis");
+  var tombolJawab = document.getElementById("tombolJawab");
+  var overlay = document.getElementById("overlay");
+  var tombolTutup = document.getElementById("tutup");
+  var teksSkor = document.getElementById("skor");
+  var sudahDijawab = false;
 
-const daftar = $("daftarSoal");
-const pesan = $("pesanKuis");
-const overlay = $("overlay");
+  /* ---------- Kuis ---------- */
 
-/* ---------- Tampilkan soal ---------- */
-function render() {
-  daftar.innerHTML = SOAL.map((s, i) =>
-    `<div class="soal" id="s${i}">` +
-      `<p>${s.q}</p>` +
-      s.o.map((t, j) =>
-        `<label><input type="radio" name="q${i}" value="${j}">${t}</label>`
-      ).join("") +
-      `<div class="kunci"></div>` +
-    `</div>`
-  ).join("");
+  function resetKuis() {
+    formKuis.reset();
 
-  pesan.textContent = "";
-}
+    daftarSoal.forEach(function (soal) {
+      soal.classList.remove("benar", "salah");
+      soal.querySelector(".kunci").textContent = "";
+    });
 
-render();
-
-/* ---------- Tombol Jawab ---------- */
-$("kuis").addEventListener("submit", e => {
-  e.preventDefault();
-
-  const jawab = SOAL.map((_, i) =>
-    document.querySelector(`input[name=q${i}]:checked`)
-  );
-
-  // Semua soal harus dijawab dulu
-  if (jawab.some(j => !j)) {
-    pesan.className = "pesan";
-    pesan.textContent = "Jawab semua soal dulu sebelum menekan Jawab.";
-    return;
+    pesanKuis.textContent = "";
+    tombolJawab.textContent = "Jawab";
+    sudahDijawab = false;
   }
 
-  // Periksa jawaban satu per satu
-  let benar = 0;
+  // Tandai soal yang belum dijawab, lalu gulir ke soal pertama yang terlewat.
+  // Mengembalikan jumlah soal yang belum dijawab.
+  function tandaiBelumDijawab() {
+    var pertama = null;
+    var jumlah = 0;
 
-  SOAL.forEach((s, i) => {
-    const ok = +jawab[i].value === s.k;
-    const el = $("s" + i);
+    daftarSoal.forEach(function (soal) {
+      if (soal.querySelector("input:checked") === null) {
+        jumlah++;
+        soal.classList.add("salah");
+        soal.querySelector(".kunci").textContent = "Soal ini belum dijawab.";
+        if (pertama === null) {
+          pertama = soal;
+        }
+      }
+    });
 
-    el.classList.remove("benar", "salah");
-    el.classList.add(ok ? "benar" : "salah");
+    if (pertama !== null) {
+      pertama.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
 
-    el.querySelector(".kunci").textContent = ok
-      ? "Jawaban kamu benar."
-      : "Jawaban yang benar: " + s.o[s.k];
+    return jumlah;
+  }
 
-    if (ok) benar++;
+  // Saat soal yang ditandai dijawab, hapus tandanya
+  formKuis.addEventListener("change", function (e) {
+    var soal = e.target.closest(".soal");
+
+    if (soal && !sudahDijawab) {
+      soal.classList.remove("salah");
+      soal.querySelector(".kunci").textContent = "";
+    }
   });
 
-  // Hitung skor dan isi pop-up
-  const skor = Math.round(benar / SOAL.length * 100);
+  function periksaJawaban() {
+    var jumlahBenar = 0;
 
-  $("skor").textContent = skor;
-  $("nBenar").textContent = benar;
-  $("nSalah").textContent = SOAL.length - benar;
+    daftarSoal.forEach(function (soal) {
+      var kunci = Number(soal.dataset.benar);
+      var dipilih = Number(soal.querySelector("input:checked").value);
+      var benar = dipilih === kunci;
+      var teksKunci = soal.querySelectorAll("label span")[kunci].textContent;
 
-  $("terima").textContent =
-    skor === 100 ? "Luar biasa, sempurna!" :
-    skor >= 50 ? "Bagus, terus belajar ya!" :
-    "Ayo coba lagi!";
+      soal.classList.remove("benar", "salah");
+      soal.classList.add(benar ? "benar" : "salah");
+      soal.querySelector(".kunci").textContent = benar
+        ? "Jawaban kamu benar."
+        : "Jawaban yang benar: " + teksKunci;
 
-  pesan.textContent = "";
-  overlay.classList.add("buka");
-  $("lihat").focus();
-});
+      if (benar) {
+        jumlahBenar++;
+      }
+    });
 
-/* ---------- Pop-up hasil ---------- */
-const tutup = () => overlay.classList.remove("buka");
-
-$("tutup").onclick = tutup;
-
-$("lihat").onclick = () => {
-  tutup();
-  $("s0").scrollIntoView({ behavior: "smooth", block: "start" });
-};
-
-$("ulang").onclick = () => {
-  tutup();
-  render();
-  $("kuis").scrollIntoView({ behavior: "smooth" });
-};
-
-// Klik area gelap di luar pop-up untuk menutup
-overlay.addEventListener("click", e => {
-  if (e.target === overlay) tutup();
-});
-
-// Tekan Esc untuk menutup
-document.addEventListener("keydown", e => {
-  if (e.key === "Escape") tutup();
-});
-
-/* ---------- Form saran ---------- */
-$("formSaran").addEventListener("submit", e => {
-  e.preventDefault();
-
-  const p = $("pesanSaran");
-
-  if (!$("saran").value.trim()) {
-    p.className = "pesan";
-    p.textContent = "Tulis saran kamu dulu sebelum menekan Kirim.";
-    return;
+    return Math.round((jumlahBenar / daftarSoal.length) * 100);
   }
 
-  p.className = "pesan sukses";
-  p.textContent = "Terima kasih, saran kamu sudah terkirim.";
+  formKuis.addEventListener("submit", function (e) {
+    e.preventDefault();
 
-  $("nama").value = "";
-  $("saran").value = "";
-});
+    // Setelah dijawab, tombol berubah menjadi "Ulangi Kuis"
+    if (sudahDijawab) {
+      resetKuis();
+      formKuis.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+
+    var belum = tandaiBelumDijawab();
+
+    if (belum > 0) {
+      pesanKuis.textContent =
+        "Masih ada " + belum + " soal yang belum dijawab. Jawab semua soal dulu agar skor muncul.";
+      return;
+    }
+
+    var skor = periksaJawaban();
+
+    pesanKuis.textContent = "";
+    teksSkor.textContent = skor + "/100";
+    tombolJawab.textContent = "Ulangi Kuis";
+    sudahDijawab = true;
+
+    overlay.classList.add("buka");
+    tombolTutup.focus();
+  });
+
+  /* ---------- Pop-up skor ---------- */
+
+  function tutupPopup() {
+    overlay.classList.remove("buka");
+  }
+
+  tombolTutup.addEventListener("click", tutupPopup);
+
+  // Klik area gelap di luar pop-up untuk menutup
+  overlay.addEventListener("click", function (e) {
+    if (e.target === overlay) {
+      tutupPopup();
+    }
+  });
+
+  // Tekan Esc untuk menutup
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      tutupPopup();
+    }
+  });
+
+  /* ---------- Form saran ---------- */
+
+  var formSaran = document.getElementById("formSaran");
+  var pesanSaran = document.getElementById("pesanSaran");
+
+  formSaran.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    var inputNama = document.getElementById("nama");
+    var inputSaran = document.getElementById("saran");
+
+    if (inputSaran.value.trim() === "") {
+      pesanSaran.className = "pesan";
+      pesanSaran.textContent = "Tulis saran kamu dulu sebelum menekan Kirim.";
+      return;
+    }
+
+    pesanSaran.className = "pesan sukses";
+    pesanSaran.textContent = "Terima kasih, saran kamu sudah terkirim.";
+
+    inputNama.value = "";
+    inputSaran.value = "";
+  });
+})();
