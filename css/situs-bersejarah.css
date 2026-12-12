@@ -64,6 +64,13 @@ main.situs-bersejarah {
 }
 
 /* ---------- Bagian utama ---------- */
+button.aktif,
+button[aria-pressed="true"] {
+  background-color: var(--biru, #2f6db5);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(47, 109, 181, 0.28);
+}
+
 .bagian-situs-bersejarah {
   background-color: var(--krem, #f7f1d0);
   padding: 56px 0 64px;
@@ -378,4 +385,17 @@ main.situs-bersejarah {
   .tempat-bersejarah-teks {
     padding: 14px 16px 16px;
   }
+}
+
+/* ---------- Tambahan visibilitas kartu & gambar ---------- */
+.situs-bersejarah-item:not([style*="display: none"]),
+.tempat-bersejarah-item:not([style*="display: none"]) {
+  visibility: visible;
+  opacity: 1;
+}
+
+.situs-bersejarah-gambar img,
+.tempat-bersejarah-gambar img {
+  visibility: visible;
+  opacity: 1;
 }
